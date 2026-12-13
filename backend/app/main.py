@@ -6,7 +6,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api import auth, admin, video, mentoria, historico, cronograma, turmas, pergunte_ia, primeira_fase, segunda_fase
+from app.api import auth, admin, video, mentoria, historico, cronograma, turmas, pergunte_ia, primeira_fase, segunda_fase, plano
 from app.migrate import run_migrations
 
 import sys
@@ -130,6 +130,7 @@ app.include_router(cronograma.router, prefix="/api/cronograma",  tags=["cronogra
 app.include_router(turmas.router,     prefix="/api/turmas",      tags=["turmas"])
 app.include_router(pergunte_ia.router, prefix="/api/pergunte-ia", tags=["tira-dúvidas"])
 app.include_router(segunda_fase.router, prefix="/api/oab/segunda-fase", tags=["2ª fase"])
+app.include_router(plano.router,       prefix="/api/oab",       tags=["plano e caderno de erros"])
 app.include_router(primeira_fase.router, prefix="/api/oab",       tags=["1ª fase"])
 
 

@@ -161,3 +161,23 @@ CREATE TABLE IF NOT EXISTS oab_2f_respostas (
 CREATE INDEX IF NOT EXISTS idx_2f_resp_usuario ON oab_2f_respostas(usuario_id, atualizado_em DESC);
 CREATE INDEX IF NOT EXISTS idx_2f_resp_status  ON oab_2f_respostas(status);
 CREATE UNIQUE INDEX IF NOT EXISTS uq_2f_resp_sim_ordem ON oab_2f_respostas(simulado_id, ordem) WHERE simulado_id IS NOT NULL;
+
+-- ═══════════════════════ Plano de estudos e caderno de erros ═══════════════════════
+CREATE TABLE IF NOT EXISTS oab_plano_tarefas (
+    usuario_id   UUID NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+    plano        TEXT NOT NULL,
+    tarefa_id    TEXT NOT NULL,
+    concluida_em TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    PRIMARY KEY (usuario_id, plano, tarefa_id)
+);
+
+-- Questões erradas: voltam em revisão 1, 3 e 7 dias depois do erro
+CREATE TABLE IF NOT EXISTS oab_caderno (
+    usuario_id     UUID NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+    questao_id     UUID NOT NULL REFERENCES oab_questoes(id) ON DELETE CASCADE,
+    primeiro_erro  TIMESTAMPTZ NOT NULL,
+    revisoes       SMALLINT NOT NULL DEFAULT 0,
+    ultima_revisao TIMESTAMPTZ,
+    anotacao       TEXT,
+    PRIMARY KEY (usuario_id, questao_id)
+);

@@ -1,0 +1,774 @@
+{
+ "slug": "oab49",
+ "titulo": "Plano de estudos — 49º Exame de Ordem",
+ "data_prova": "2027-05-09",
+ "data_2fase": "2027-07-04",
+ "meta": "Chegar aos simulados finais entre 48 e 52 acertos (a aprovação é com 40), para ter margem contra imprevistos e anulações.",
+ "ritmo": [
+  "Segunda a sexta: 2 horas por dia. Se render mais, o extra vai para questões, não para matéria nova.",
+  "Sábado: bloco de questões ou simulado, conforme a semana.",
+  "Domingo: descanso. Na reta final, o simulado pode ir para domingo, no horário da prova (nos últimos exames, 13h às 18h).",
+  "Cada sessão: 20 min revisando os erros, 60 min de teoria e lei seca, 40 min de questões comentadas do tema.",
+  "Meta: 15 a 20 questões por dia de estudo, além dos simulados."
+ ],
+ "regras": [
+  "Questão errada não se apaga: entra no caderno de erros e volta em revisão com 1, 3 e 7 dias.",
+  "Simulado só vale com tempo e sem consulta. Corrigir leva quase o mesmo tempo de fazer.",
+  "Não deixar questão em branco: errar não desconta ponto.",
+  "Na prova, começar por Ética e pelas matérias de maior domínio, marcar as difíceis e voltar depois. Média de 3 min 45 s por questão.",
+  "Se uma semana atrasar, cortar teoria nova, nunca questões e revisão de erros.",
+  "A área da 2ª fase é escolhida já na inscrição (29/01 a 05/02). A preparação da peça começa logo depois da 1ª fase, com a 2ª fase prevista para 04/07/2027."
+ ],
+ "fonte": "Plano enviado pelo usuário, revisado. Datas do calendário da OAB (21/05/2026), sujeitas ao edital.",
+ "semanas": [
+  {
+   "semana": 1,
+   "fase": "Núcleo pesado",
+   "carga": "normal",
+   "inicio": "2026-12-14",
+   "fim": "2026-12-20",
+   "foco": "Diagnóstico e Ética (Estatuto, prerrogativas e incompatibilidades)",
+   "tarefas": [
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo de diagnóstico, com tempo e sem consulta",
+     "id": "s1t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "etica",
+     "texto": "Ética: Estatuto da OAB e inscrição",
+     "topico": "inscrição na OAB e requisitos",
+     "id": "s1t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "etica",
+     "texto": "Ética: direitos e prerrogativas do advogado",
+     "topico": "direitos e prerrogativas do advogado",
+     "id": "s1t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "etica",
+     "texto": "Ética: incompatibilidades e impedimentos",
+     "topico": "incompatibilidades e impedimentos",
+     "id": "s1t4"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Sexta: revisar o caderno de erros",
+     "id": "s1t5"
+    }
+   ]
+  },
+  {
+   "semana": 2,
+   "fase": "Núcleo pesado",
+   "carga": "leve",
+   "inicio": "2026-12-21",
+   "fim": "2026-12-27",
+   "foco": "Natal — Ética: infrações, penalidades, honorários e Código de Ética",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "etica",
+     "texto": "Ética: infrações e sanções disciplinares",
+     "topico": "infrações e sanções disciplinares",
+     "id": "s2t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "etica",
+     "texto": "Ética: honorários advocatícios",
+     "topico": "honorários advocatícios",
+     "id": "s2t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "etica",
+     "texto": "Ética: publicidade, sigilo e Código de Ética",
+     "topico": "publicidade na advocacia",
+     "id": "s2t3"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Questões curtas e caderno de erros nos dias úteis",
+     "id": "s2t4"
+    }
+   ]
+  },
+  {
+   "semana": 3,
+   "fase": "Núcleo pesado",
+   "carga": "leve",
+   "inicio": "2026-12-28",
+   "fim": "2027-01-03",
+   "foco": "Ano Novo — Constitucional: direitos fundamentais e remédios",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "constitucional",
+     "texto": "Constitucional: direitos e garantias fundamentais",
+     "topico": "direitos e garantias fundamentais",
+     "id": "s3t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "constitucional",
+     "texto": "Constitucional: remédios constitucionais",
+     "topico": "remédios constitucionais",
+     "id": "s3t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "constitucional",
+     "texto": "Constitucional: nacionalidade e direitos políticos",
+     "topico": "nacionalidade",
+     "id": "s3t3"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Sexta: revisar o caderno de erros",
+     "id": "s3t4"
+    }
+   ]
+  },
+  {
+   "semana": 4,
+   "fase": "Núcleo pesado",
+   "carga": "normal",
+   "inicio": "2027-01-04",
+   "fim": "2027-01-10",
+   "foco": "Constitucional: controle, organização do Estado e processo legislativo",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "constitucional",
+     "texto": "Controle de constitucionalidade",
+     "topico": "controle de constitucionalidade",
+     "id": "s4t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "constitucional",
+     "texto": "Organização do Estado e competências",
+     "topico": "organização do Estado e competências",
+     "id": "s4t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "constitucional",
+     "texto": "Processo legislativo",
+     "topico": "processo legislativo",
+     "id": "s4t3"
+    },
+    {
+     "tipo": "marco",
+     "texto": "Domingo 10/01: 1ª fase do 48º Exame (guardar a prova para o simulado)",
+     "id": "s4t4"
+    }
+   ]
+  },
+  {
+   "semana": 5,
+   "fase": "Núcleo pesado",
+   "carga": "normal",
+   "inicio": "2027-01-11",
+   "fim": "2027-01-17",
+   "foco": "Simulado com a prova do 48º e Civil: obrigações e contratos",
+   "tarefas": [
+    {
+     "tipo": "simulado",
+     "texto": "Simulado com a prova do 48º Exame, depois do gabarito",
+     "id": "s5t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "civil",
+     "texto": "Civil: obrigações",
+     "topico": "obrigações",
+     "id": "s5t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "civil",
+     "texto": "Civil: contratos em espécie",
+     "topico": "contratos em espécie",
+     "id": "s5t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "civil",
+     "texto": "Civil: parte geral e prescrição",
+     "topico": "prescrição e decadência",
+     "id": "s5t4"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Sexta: revisar o caderno de erros",
+     "id": "s5t5"
+    }
+   ]
+  },
+  {
+   "semana": 6,
+   "fase": "Núcleo pesado",
+   "carga": "normal",
+   "inicio": "2027-01-18",
+   "fim": "2027-01-24",
+   "foco": "Civil: reais, família, sucessões e responsabilidade civil",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "civil",
+     "texto": "Civil: direitos reais, posse e usucapião",
+     "topico": "direitos reais e posse",
+     "id": "s6t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "civil",
+     "texto": "Civil: família e alimentos",
+     "topico": "família: casamento, união estável e regimes de bens",
+     "id": "s6t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "civil",
+     "texto": "Civil: sucessões",
+     "topico": "sucessões: herança, testamento e partilha",
+     "id": "s6t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "civil",
+     "texto": "Civil: responsabilidade civil",
+     "topico": "responsabilidade civil",
+     "id": "s6t4"
+    },
+    {
+     "tipo": "marco",
+     "texto": "22/01: edital previsto do 49º — conferir datas e regras oficiais",
+     "id": "s6t5"
+    }
+   ]
+  },
+  {
+   "semana": 7,
+   "fase": "Núcleo pesado",
+   "carga": "normal",
+   "inicio": "2027-01-25",
+   "fim": "2027-01-31",
+   "foco": "Processo Civil: tutelas, procedimentos especiais, execução e cumprimento",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-civil",
+     "texto": "Tutela provisória",
+     "topico": "tutela provisória",
+     "id": "s7t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-civil",
+     "texto": "Procedimentos especiais",
+     "topico": "procedimentos especiais",
+     "id": "s7t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-civil",
+     "texto": "Cumprimento de sentença e execução",
+     "topico": "cumprimento de sentença",
+     "id": "s7t3"
+    },
+    {
+     "tipo": "marco",
+     "texto": "29/01: abrem as inscrições — inscrever-se nos primeiros dias e escolher a área da 2ª fase na inscrição",
+     "id": "s7t4"
+    }
+   ]
+  },
+  {
+   "semana": 8,
+   "fase": "Núcleo pesado",
+   "carga": "normal",
+   "inicio": "2027-02-01",
+   "fim": "2027-02-07",
+   "foco": "Processo Civil: recursos (apelação e agravo)",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-civil",
+     "texto": "Recursos: apelação, agravo e embargos",
+     "topico": "recursos (apelação, agravo, embargos)",
+     "id": "s8t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-civil",
+     "texto": "Competência, prazos e petição inicial",
+     "topico": "competência",
+     "id": "s8t2"
+    },
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo",
+     "id": "s8t3"
+    },
+    {
+     "tipo": "marco",
+     "texto": "05/02: último dia de inscrição — confirmar pagamento antes",
+     "id": "s8t4"
+    }
+   ]
+  },
+  {
+   "semana": 9,
+   "fase": "Núcleo pesado (fim)",
+   "carga": "normal",
+   "inicio": "2027-02-08",
+   "fim": "2027-02-14",
+   "foco": "Penal: teoria do crime, crimes contra a vida e o patrimônio, concurso e extinção da punibilidade",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "penal",
+     "texto": "Teoria do crime e excludentes",
+     "topico": "teoria do crime: tipicidade, ilicitude e culpabilidade",
+     "id": "s9t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "penal",
+     "texto": "Crimes contra a pessoa",
+     "topico": "crimes contra a pessoa",
+     "id": "s9t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "penal",
+     "texto": "Crimes contra o patrimônio",
+     "topico": "crimes contra o patrimônio",
+     "id": "s9t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "penal",
+     "texto": "Concurso de crimes e extinção da punibilidade",
+     "topico": "extinção da punibilidade e prescrição",
+     "id": "s9t4"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Sexta: revisar o caderno de erros",
+     "id": "s9t5"
+    }
+   ]
+  },
+  {
+   "semana": 10,
+   "fase": "Núcleo pesado (fim)",
+   "carga": "normal",
+   "inicio": "2027-02-15",
+   "fim": "2027-02-21",
+   "foco": "Processo Penal: ação penal, provas, prisões, competência e recursos",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-penal",
+     "texto": "Inquérito e ação penal",
+     "topico": "ação penal",
+     "id": "s10t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-penal",
+     "texto": "Prisões e medidas cautelares",
+     "topico": "prisões e medidas cautelares",
+     "id": "s10t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-penal",
+     "texto": "Provas e competência",
+     "topico": "provas",
+     "id": "s10t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-penal",
+     "texto": "Recursos (apelação e RESE)",
+     "topico": "recursos (apelação, RESE)",
+     "id": "s10t4"
+    },
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo",
+     "id": "s10t5"
+    }
+   ]
+  },
+  {
+   "semana": 11,
+   "fase": "Bloco intermediário",
+   "carga": "normal",
+   "inicio": "2027-02-22",
+   "fim": "2027-02-28",
+   "foco": "Administrativo: agentes, atos, poderes, Lei 14.133/21, contratos, improbidade e responsabilidade",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "administrativo",
+     "texto": "Agentes públicos",
+     "topico": "servidores públicos",
+     "id": "s11t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "administrativo",
+     "texto": "Atos e poderes administrativos",
+     "topico": "atos administrativos",
+     "id": "s11t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "administrativo",
+     "texto": "Licitações (Lei 14.133/2021) e contratos",
+     "topico": "licitações (Lei 14.133/2021)",
+     "id": "s11t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "administrativo",
+     "texto": "Improbidade e responsabilidade do Estado",
+     "topico": "improbidade administrativa",
+     "id": "s11t4"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Sexta: revisar o caderno de erros",
+     "id": "s11t5"
+    }
+   ]
+  },
+  {
+   "semana": 12,
+   "fase": "Bloco intermediário",
+   "carga": "normal",
+   "inicio": "2027-03-01",
+   "fim": "2027-03-07",
+   "foco": "Tributário: competência, limitações e imunidades, obrigação, crédito e extinção",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "tributario",
+     "texto": "Limitações ao poder de tributar e imunidades",
+     "topico": "limitações ao poder de tributar",
+     "id": "s12t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "tributario",
+     "texto": "Obrigação e responsabilidade tributária",
+     "topico": "responsabilidade tributária",
+     "id": "s12t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "tributario",
+     "texto": "Crédito tributário: lançamento, suspensão e extinção",
+     "topico": "suspensão, extinção e exclusão do crédito",
+     "id": "s12t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "tributario",
+     "texto": "Impostos em espécie (o tema que mais cai)",
+     "topico": "impostos da União, Estados e Municípios",
+     "id": "s12t4"
+    }
+   ]
+  },
+  {
+   "semana": 13,
+   "fase": "Bloco intermediário",
+   "carga": "normal",
+   "inicio": "2027-03-08",
+   "fim": "2027-03-14",
+   "foco": "Trabalho e Processo do Trabalho",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "trabalho",
+     "texto": "Trabalho: contrato, remuneração e jornada",
+     "topico": "contrato de trabalho e suas modalidades",
+     "id": "s13t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "trabalho",
+     "texto": "Trabalho: extinção do contrato",
+     "topico": "rescisão do contrato e verbas",
+     "id": "s13t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-trabalho",
+     "texto": "Processo do Trabalho: audiência e execução",
+     "topico": "audiência e revelia",
+     "id": "s13t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "processo-trabalho",
+     "texto": "Processo do Trabalho: recursos",
+     "topico": "recursos trabalhistas e depósito recursal",
+     "id": "s13t4"
+    },
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo",
+     "id": "s13t5"
+    }
+   ]
+  },
+  {
+   "semana": 14,
+   "fase": "Bloco intermediário",
+   "carga": "normal",
+   "inicio": "2027-03-15",
+   "fim": "2027-03-21",
+   "foco": "Empresarial e início das matérias de 2 questões (Consumidor e ECA)",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "empresarial",
+     "texto": "Empresarial: teoria da empresa e sociedades",
+     "topico": "sociedades limitadas",
+     "id": "s14t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "empresarial",
+     "texto": "Títulos de crédito",
+     "topico": "títulos de crédito",
+     "id": "s14t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "empresarial",
+     "texto": "Falência e recuperação",
+     "topico": "falência",
+     "id": "s14t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "consumidor",
+     "texto": "Consumidor: fato x vício",
+     "topico": "vício do produto e do serviço",
+     "id": "s14t4"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "eca",
+     "texto": "ECA: medidas de proteção e socioeducativas",
+     "topico": "ato infracional e medidas socioeducativas",
+     "id": "s14t5"
+    }
+   ]
+  },
+  {
+   "semana": 15,
+   "fase": "Matérias de 2 questões",
+   "carga": "normal",
+   "inicio": "2027-03-22",
+   "fim": "2027-03-28",
+   "foco": "Direitos Humanos, Filosofia do Direito e Internacional",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "direitos-humanos",
+     "texto": "Direitos Humanos: sistema interamericano",
+     "topico": "sistema interamericano de direitos humanos",
+     "id": "s15t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "filosofia",
+     "texto": "Filosofia: positivismo e justiça",
+     "topico": "positivismo jurídico (Kelsen, Hart)",
+     "id": "s15t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "internacional",
+     "texto": "Internacional: Lei de Migração e LINDB",
+     "topico": "nacionalidade e estrangeiros (Lei de Migração)",
+     "id": "s15t3"
+    },
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo",
+     "id": "s15t4"
+    }
+   ]
+  },
+  {
+   "semana": 16,
+   "fase": "Matérias de 2 questões",
+   "carga": "normal",
+   "inicio": "2027-03-29",
+   "fim": "2027-04-04",
+   "foco": "Eleitoral, Financeiro, Previdenciário e Ambiental",
+   "tarefas": [
+    {
+     "tipo": "estudo",
+     "disciplina": "eleitoral",
+     "texto": "Eleitoral: elegibilidade e propaganda",
+     "topico": "condições de elegibilidade",
+     "id": "s16t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "financeiro",
+     "texto": "Financeiro: leis orçamentárias e LRF",
+     "topico": "orçamento público (PPA, LDO, LOA)",
+     "id": "s16t2"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "previdenciario",
+     "texto": "Previdenciário: segurados e benefícios",
+     "topico": "segurados e dependentes do RGPS",
+     "id": "s16t3"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "ambiental",
+     "texto": "Ambiental: licenciamento e responsabilidade por dano",
+     "topico": "licenciamento ambiental",
+     "id": "s16t4"
+    }
+   ]
+  },
+  {
+   "semana": 17,
+   "fase": "Revisão",
+   "carga": "normal",
+   "inicio": "2027-04-05",
+   "fim": "2027-04-11",
+   "foco": "Primeira revisão geral do núcleo pesado pelos erros e pelos temas que mais caem",
+   "tarefas": [
+    {
+     "tipo": "revisao",
+     "texto": "Revisar o caderno de erros do núcleo pesado",
+     "id": "s17t1"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Treinar os temas da página Dicas para passar",
+     "id": "s17t2"
+    },
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo (a partir daqui, toda semana)",
+     "id": "s17t3"
+    }
+   ]
+  },
+  {
+   "semana": 18,
+   "fase": "Reta final",
+   "carga": "reta final",
+   "inicio": "2027-04-12",
+   "fim": "2027-04-18",
+   "foco": "Simulado e correção",
+   "tarefas": [
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo",
+     "id": "s18t1"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Corrigir o simulado e voltar só aos temas dos erros",
+     "id": "s18t2"
+    }
+   ]
+  },
+  {
+   "semana": 19,
+   "fase": "Reta final",
+   "carga": "reta final",
+   "inicio": "2027-04-19",
+   "fim": "2027-04-25",
+   "foco": "Simulado, Ética e matérias de 2 questões",
+   "tarefas": [
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: simulado completo (de preferência prova recente ainda não feita)",
+     "id": "s19t1"
+    },
+    {
+     "tipo": "estudo",
+     "disciplina": "etica",
+     "texto": "Revisão de Ética",
+     "topico": null,
+     "id": "s19t2"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Revisar as matérias de 2 questões pelos erros",
+     "id": "s19t3"
+    }
+   ]
+  },
+  {
+   "semana": 20,
+   "fase": "Reta final",
+   "carga": "reta final",
+   "inicio": "2027-04-26",
+   "fim": "2027-05-02",
+   "foco": "Último simulado em condições reais",
+   "tarefas": [
+    {
+     "tipo": "simulado",
+     "texto": "Sábado: último simulado completo, no horário da prova (nos últimos exames, 13h às 18h), sem celular",
+     "id": "s20t1"
+    },
+    {
+     "tipo": "revisao",
+     "texto": "Depois: só caderno de erros",
+     "id": "s20t2"
+    }
+   ]
+  },
+  {
+   "semana": 21,
+   "fase": "Semana da prova",
+   "carga": "prova",
+   "inicio": "2027-05-03",
+   "fim": "2027-05-09",
+   "foco": "Revisão leve, descanso e prova",
+   "tarefas": [
+    {
+     "tipo": "revisao",
+     "texto": "Segunda a quinta: caderno de erros e resumos, sem matéria nova",
+     "id": "s21t1"
+    },
+    {
+     "tipo": "marco",
+     "texto": "Sexta: conferir local de prova, documento com foto e caneta preta transparente",
+     "id": "s21t2"
+    },
+    {
+     "tipo": "marco",
+     "texto": "Domingo 09/05: 1ª fase do 49º Exame",
+     "id": "s21t3"
+    }
+   ]
+  }
+ ]
+}

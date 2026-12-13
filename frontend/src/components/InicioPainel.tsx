@@ -80,7 +80,9 @@ export default function InicioPainel() {
         <div className="card" style={{ marginTop: 0 }}>
           <div className="section-title">Atalhos</div>
           <div className="stack">
-            <Link href="/dicas" className="btn primary block">🎯 Dicas para passar (o que mais cai)</Link>
+            <Link href="/plano" className="btn primary block">🗓️ Meu plano da semana (OAB 49)</Link>
+            <Link href="/caderno" className="btn block">📒 Revisar o caderno de erros</Link>
+            <Link href="/dicas" className="btn block">🎯 Dicas para passar (o que mais cai)</Link>
             <Link href="/simulado" className="btn block">🏁 Fazer um simulado da 1ª fase</Link>
             <Link href="/segunda-fase" className="btn block">⚖️ Treinar peça ou discursiva</Link>
             <Link href="/pergunte-ia" className="btn block">💬 Tirar uma dúvida</Link>

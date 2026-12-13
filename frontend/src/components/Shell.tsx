@@ -5,11 +5,13 @@ import Link from 'next/link';
 
 const NAV_BASE = [
   { href: '/', label: 'Início', icon: 'home', exact: true },
+  { href: '/plano', label: 'Plano OAB 49', icon: 'cal' },
   { href: '/dicas', label: 'Dicas para passar', icon: 'target' },
   { href: '/primeira-fase', label: '1ª fase — Matérias', icon: 'book' },
   { href: '/simulado', label: 'Simulados', icon: 'clock' },
   { href: '/segunda-fase', label: '2ª fase — Peças', icon: 'file' },
   { href: '/mentoria', label: 'Mentoria ao vivo', icon: 'video' },
+  { href: '/caderno', label: 'Caderno de erros', icon: 'file' },
   { href: '/historico', label: 'Histórico', icon: 'chart' },
   { href: '/pergunte-ia', label: 'Tira-dúvidas', icon: 'chat' },
 ];
