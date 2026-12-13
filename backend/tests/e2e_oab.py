@@ -268,6 +268,29 @@ Gabarito: a
             check(r.status_code == 200, "mentor apaga simulado do aluno da turma")
             r = await c.delete(f"/api/admin/usuarios/{uid}/historico", headers=admin)
             check(r.status_code == 200, "admin zera histórico")
+            print("Dicas para passar (preditivo)")
+            provas = ""
+            for ex in ("XL Exame", "XLII Exame", "44º Exame"):
+                provas += f"""DISCIPLINA: constitucional
+EXAME: {ex}
+1. O Governador do Estado Alfa sancionou lei estadual que cria novo crime de trânsito com pena de detenção ({ex}). Sobre a constitucionalidade da lei estadual, assinale a afirmativa correta.
+A) A lei é constitucional por tratar de segurança viária.
+B) A lei é inconstitucional porque compete privativamente à União legislar sobre direito penal.
+C) A lei é constitucional se aprovada por maioria absoluta.
+D) A lei é constitucional por ser matéria de interesse local.
+GABARITO: B
+FUNDAMENTO: art. 22, I, da CF
+"""
+            r = await c.post("/api/oab/questoes/importar", json={"texto": provas, "fonte": "fgv"}, headers=mentor)
+            check(r.json()["salvas"] == 3, f"importa 3 provas {r.json()}")
+            r = await c.get("/api/oab/dicas", headers=aluno)
+            d = r.json()
+            check(r.status_code == 200 and len(d["disciplinas"]) == 20 and d["apostas"], "dicas responde")
+            check(d["base"]["provas_importadas"] == 3 and d["base"]["exames_importados"] == [40, 42, 44], f"exames {d['base']}")
+            check(any(g["vezes"] == 3 for g in d["repetidas"]), "detecta questão repetida em 3 exames")
+            check(all(abs(sum(t["participacao"] for t in x["temas"]) - 100) < 1 for x in d["disciplinas"]), "participações somam 100%")
+            check(len(d["segunda_fase"]) == 7 and all(a["area_id"] for a in d["segunda_fase"]), "peças da 2ª fase por área")
+            check(d["artigos_mais_cobrados"] and d["artigos_mais_cobrados"][0]["vezes"] == 3, f"artigos {d['artigos_mais_cobrados'][:2]}")
             r = await c.get("/api/pergunte-ia/historico", headers=aluno)
             check(r.status_code == 200, "tira-dúvidas aberto ao aluno")
 

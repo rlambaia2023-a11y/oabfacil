@@ -1,0 +1,110 @@
+{
+ "fonte": "Conselho Federal da OAB, notícia de 21/05/2026 (oab.org.br/noticia/64207). Datas sujeitas a alteração.",
+ "eventos": [
+  {
+   "exame": 48,
+   "titulo": "Reaproveitamento da 1ª fase do 47º (inscrição)",
+   "inicio": "2026-11-23",
+   "fim": "2026-11-30",
+   "tipo": "inscricao"
+  },
+  {
+   "exame": 48,
+   "titulo": "1ª fase — prova objetiva",
+   "inicio": "2027-01-10",
+   "fim": null,
+   "tipo": "prova1"
+  },
+  {
+   "exame": 48,
+   "titulo": "2ª fase — prova prático-profissional",
+   "inicio": "2027-02-28",
+   "fim": null,
+   "tipo": "prova2"
+  },
+  {
+   "exame": 49,
+   "titulo": "Edital de abertura",
+   "inicio": "2027-01-22",
+   "fim": null,
+   "tipo": "edital"
+  },
+  {
+   "exame": 49,
+   "titulo": "Inscrições",
+   "inicio": "2027-01-29",
+   "fim": "2027-02-05",
+   "tipo": "inscricao"
+  },
+  {
+   "exame": 49,
+   "titulo": "Reaproveitamento da 1ª fase (edital complementar)",
+   "inicio": "2027-03-22",
+   "fim": null,
+   "tipo": "edital"
+  },
+  {
+   "exame": 49,
+   "titulo": "Reaproveitamento (inscrição)",
+   "inicio": "2027-03-30",
+   "fim": "2027-04-06",
+   "tipo": "inscricao"
+  },
+  {
+   "exame": 49,
+   "titulo": "1ª fase — prova objetiva",
+   "inicio": "2027-05-09",
+   "fim": null,
+   "tipo": "prova1"
+  },
+  {
+   "exame": 49,
+   "titulo": "2ª fase — prova prático-profissional",
+   "inicio": "2027-07-04",
+   "fim": null,
+   "tipo": "prova2"
+  },
+  {
+   "exame": 50,
+   "titulo": "Edital de abertura",
+   "inicio": "2027-05-31",
+   "fim": null,
+   "tipo": "edital"
+  },
+  {
+   "exame": 50,
+   "titulo": "Inscrições",
+   "inicio": "2027-06-07",
+   "fim": "2027-06-14",
+   "tipo": "inscricao"
+  },
+  {
+   "exame": 50,
+   "titulo": "1ª fase — prova objetiva",
+   "inicio": "2027-09-12",
+   "fim": null,
+   "tipo": "prova1"
+  },
+  {
+   "exame": 50,
+   "titulo": "2ª fase — prova prático-profissional",
+   "inicio": "2027-10-31",
+   "fim": null,
+   "tipo": "prova2"
+  },
+  {
+   "exame": 50,
+   "titulo": "Reaproveitamento (edital complementar)",
+   "inicio": "2027-11-13",
+   "fim": null,
+   "tipo": "edital"
+  },
+  {
+   "exame": 50,
+   "titulo": "Reaproveitamento (inscrição)",
+   "inicio": "2027-11-23",
+   "fim": "2027-11-30",
+   "tipo": "inscricao"
+  }
+ ]
+}

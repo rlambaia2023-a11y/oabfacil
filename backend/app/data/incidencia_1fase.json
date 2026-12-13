@@ -1,0 +1,668 @@
+{
+ "fonte": "Trilhante — incidência de assuntos na 1ª fase, Exames 35 a 45 (publicado em 11/03/2026)",
+ "exames_analisados": 11,
+ "temas": [
+  {
+   "disciplina": "etica",
+   "tema": "Direitos e prerrogativas do advogado",
+   "ocorrencias": 12,
+   "topicos": [
+    "direitos e prerrogativas do advogado",
+    "sigilo profissional"
+   ]
+  },
+  {
+   "disciplina": "etica",
+   "tema": "Sociedade de advogados",
+   "ocorrencias": 10,
+   "topicos": [
+    "sociedade de advogados"
+   ]
+  },
+  {
+   "disciplina": "etica",
+   "tema": "Publicidade e honorários",
+   "ocorrencias": null,
+   "topicos": [
+    "publicidade na advocacia",
+    "honorários advocatícios"
+   ]
+  },
+  {
+   "disciplina": "filosofia",
+   "tema": "Positivismo jurídico",
+   "ocorrencias": 5,
+   "topicos": [
+    "positivismo jurídico (Kelsen, Hart)",
+    "Bobbio e a teoria do ordenamento"
+   ]
+  },
+  {
+   "disciplina": "filosofia",
+   "tema": "Kant, contratualismo, hermenêutica, direito e justiça",
+   "ocorrencias": null,
+   "topicos": [
+    "justiça em Aristóteles",
+    "Rawls e a justiça como equidade",
+    "hermenêutica e interpretação",
+    "jusnaturalismo"
+   ]
+  },
+  {
+   "disciplina": "constitucional",
+   "tema": "Organização do Estado e competências",
+   "ocorrencias": 18,
+   "topicos": [
+    "organização do Estado e competências",
+    "intervenção federal"
+   ]
+  },
+  {
+   "disciplina": "constitucional",
+   "tema": "Controle de constitucionalidade",
+   "ocorrencias": 17,
+   "topicos": [
+    "controle de constitucionalidade"
+   ]
+  },
+  {
+   "disciplina": "constitucional",
+   "tema": "Processo legislativo",
+   "ocorrencias": 14,
+   "topicos": [
+    "processo legislativo"
+   ]
+  },
+  {
+   "disciplina": "constitucional",
+   "tema": "Direitos e garantias fundamentais",
+   "ocorrencias": 11,
+   "topicos": [
+    "direitos e garantias fundamentais",
+    "remédios constitucionais",
+    "nacionalidade",
+    "direitos políticos"
+   ]
+  },
+  {
+   "disciplina": "eleitoral",
+   "tema": "Registro de candidatura e elegibilidade",
+   "ocorrencias": 5,
+   "topicos": [
+    "condições de elegibilidade",
+    "inelegibilidades (LC 64/90)"
+   ]
+  },
+  {
+   "disciplina": "eleitoral",
+   "tema": "Propaganda eleitoral e direito de resposta",
+   "ocorrencias": 4,
+   "topicos": [
+    "propaganda eleitoral"
+   ]
+  },
+  {
+   "disciplina": "direitos-humanos",
+   "tema": "Sistema interamericano de proteção",
+   "ocorrencias": 7,
+   "topicos": [
+    "sistema interamericano de direitos humanos",
+    "Convenção Americana (Pacto de San José)",
+    "Corte Interamericana"
+   ]
+  },
+  {
+   "disciplina": "direitos-humanos",
+   "tema": "Povos indígenas e comunidades tradicionais",
+   "ocorrencias": 5,
+   "topicos": [
+    "direitos humanos e grupos vulneráveis"
+   ]
+  },
+  {
+   "disciplina": "direitos-humanos",
+   "tema": "Refugiados e migrantes",
+   "ocorrencias": 3,
+   "topicos": [
+    "direitos humanos e grupos vulneráveis"
+   ]
+  },
+  {
+   "disciplina": "direitos-humanos",
+   "tema": "Sistema global da ONU",
+   "ocorrencias": 2,
+   "topicos": [
+    "sistema global da ONU"
+   ]
+  },
+  {
+   "disciplina": "direitos-humanos",
+   "tema": "Mecanismos nacionais (CNDH e PGR)",
+   "ocorrencias": 2,
+   "topicos": [
+    "incorporação de tratados de direitos humanos"
+   ]
+  },
+  {
+   "disciplina": "internacional",
+   "tema": "Lei de Migração",
+   "ocorrencias": 8,
+   "topicos": [
+    "nacionalidade e estrangeiros (Lei de Migração)"
+   ]
+  },
+  {
+   "disciplina": "internacional",
+   "tema": "LINDB",
+   "ocorrencias": 6,
+   "topicos": [
+    "LINDB e conflito de leis"
+   ]
+  },
+  {
+   "disciplina": "internacional",
+   "tema": "Competência e jurisdição internacional",
+   "ocorrencias": 5,
+   "topicos": [
+    "homologação de sentença estrangeira",
+    "cooperação jurídica internacional",
+    "imunidade de jurisdição"
+   ]
+  },
+  {
+   "disciplina": "financeiro",
+   "tema": "Leis orçamentárias (PPA, LDO, LOA)",
+   "ocorrencias": 8,
+   "topicos": [
+    "orçamento público (PPA, LDO, LOA)"
+   ]
+  },
+  {
+   "disciplina": "financeiro",
+   "tema": "Lei de Responsabilidade Fiscal",
+   "ocorrencias": 3,
+   "topicos": [
+    "Lei de Responsabilidade Fiscal"
+   ]
+  },
+  {
+   "disciplina": "financeiro",
+   "tema": "Precatórios e RPV",
+   "ocorrencias": 2,
+   "topicos": [
+    "precatórios"
+   ]
+  },
+  {
+   "disciplina": "financeiro",
+   "tema": "Transferências e emendas",
+   "ocorrencias": 2,
+   "topicos": [
+    "receita pública"
+   ]
+  },
+  {
+   "disciplina": "financeiro",
+   "tema": "Execução da despesa",
+   "ocorrencias": 1,
+   "topicos": [
+    "despesa pública"
+   ]
+  },
+  {
+   "disciplina": "tributario",
+   "tema": "Impostos em espécie",
+   "ocorrencias": 18,
+   "topicos": [
+    "impostos da União, Estados e Municípios",
+    "reforma tributária (IBS, CBS e Imposto Seletivo)"
+   ]
+  },
+  {
+   "disciplina": "tributario",
+   "tema": "Crédito tributário",
+   "ocorrencias": 13,
+   "topicos": [
+    "crédito tributário: constituição e lançamento",
+    "suspensão, extinção e exclusão do crédito",
+    "responsabilidade tributária"
+   ]
+  },
+  {
+   "disciplina": "tributario",
+   "tema": "Limitações ao poder de tributar",
+   "ocorrencias": 12,
+   "topicos": [
+    "limitações ao poder de tributar",
+    "imunidades tributárias"
+   ]
+  },
+  {
+   "disciplina": "administrativo",
+   "tema": "Agentes públicos",
+   "ocorrencias": 14,
+   "topicos": [
+    "servidores públicos"
+   ]
+  },
+  {
+   "disciplina": "administrativo",
+   "tema": "Licitações e contratos administrativos",
+   "ocorrencias": 12,
+   "topicos": [
+    "licitações (Lei 14.133/2021)",
+    "contratos administrativos"
+   ]
+  },
+  {
+   "disciplina": "administrativo",
+   "tema": "Improbidade administrativa e Lei Anticorrupção",
+   "ocorrencias": 11,
+   "topicos": [
+    "improbidade administrativa"
+   ]
+  },
+  {
+   "disciplina": "ambiental",
+   "tema": "Licenciamento ambiental e estudos de impacto",
+   "ocorrencias": 8,
+   "topicos": [
+    "licenciamento ambiental",
+    "competência ambiental"
+   ]
+  },
+  {
+   "disciplina": "ambiental",
+   "tema": "Responsabilidade por danos ambientais",
+   "ocorrencias": 6,
+   "topicos": [
+    "responsabilidade ambiental (civil, penal e administrativa)"
+   ]
+  },
+  {
+   "disciplina": "civil",
+   "tema": "Parte geral",
+   "ocorrencias": 12,
+   "topicos": [
+    "parte geral: pessoas e capacidade",
+    "negócio jurídico e defeitos",
+    "prescrição e decadência"
+   ]
+  },
+  {
+   "disciplina": "civil",
+   "tema": "Família",
+   "ocorrencias": 12,
+   "topicos": [
+    "família: casamento, união estável e regimes de bens",
+    "alimentos"
+   ]
+  },
+  {
+   "disciplina": "civil",
+   "tema": "Direito das coisas",
+   "ocorrencias": 11,
+   "topicos": [
+    "direitos reais e posse",
+    "usucapião"
+   ]
+  },
+  {
+   "disciplina": "civil",
+   "tema": "Sucessões",
+   "ocorrencias": 11,
+   "topicos": [
+    "sucessões: herança, testamento e partilha"
+   ]
+  },
+  {
+   "disciplina": "civil",
+   "tema": "Obrigações",
+   "ocorrencias": 10,
+   "topicos": [
+    "obrigações"
+   ]
+  },
+  {
+   "disciplina": "civil",
+   "tema": "Contratos",
+   "ocorrencias": 8,
+   "topicos": [
+    "contratos em espécie"
+   ]
+  },
+  {
+   "disciplina": "civil",
+   "tema": "Responsabilidade civil",
+   "ocorrencias": 8,
+   "topicos": [
+    "responsabilidade civil"
+   ]
+  },
+  {
+   "disciplina": "eca",
+   "tema": "Adoção e convivência familiar",
+   "ocorrencias": 6,
+   "topicos": [
+    "adoção e família substituta"
+   ]
+  },
+  {
+   "disciplina": "eca",
+   "tema": "Ato infracional e medidas socioeducativas",
+   "ocorrencias": 5,
+   "topicos": [
+    "ato infracional e medidas socioeducativas"
+   ]
+  },
+  {
+   "disciplina": "eca",
+   "tema": "Conselho Tutelar",
+   "ocorrencias": 4,
+   "topicos": [
+    "Conselho Tutelar"
+   ]
+  },
+  {
+   "disciplina": "eca",
+   "tema": "Prevenção e autorização de viagem",
+   "ocorrencias": 3,
+   "topicos": [
+    "direitos fundamentais da criança e do adolescente"
+   ]
+  },
+  {
+   "disciplina": "eca",
+   "tema": "Direitos à educação, saúde e liberdade",
+   "ocorrencias": 2,
+   "topicos": [
+    "direitos fundamentais da criança e do adolescente"
+   ]
+  },
+  {
+   "disciplina": "eca",
+   "tema": "Guarda e tutela",
+   "ocorrencias": 2,
+   "topicos": [
+    "guarda e tutela"
+   ]
+  },
+  {
+   "disciplina": "consumidor",
+   "tema": "Responsabilidade por fato e vício",
+   "ocorrencias": 9,
+   "topicos": [
+    "responsabilidade pelo fato do produto e do serviço",
+    "vício do produto e do serviço"
+   ]
+  },
+  {
+   "disciplina": "consumidor",
+   "tema": "Proteção contratual",
+   "ocorrencias": 5,
+   "topicos": [
+    "cláusulas abusivas",
+    "direito de arrependimento",
+    "superendividamento"
+   ]
+  },
+  {
+   "disciplina": "consumidor",
+   "tema": "Práticas comerciais",
+   "ocorrencias": 4,
+   "topicos": [
+    "práticas abusivas",
+    "publicidade enganosa e abusiva"
+   ]
+  },
+  {
+   "disciplina": "empresarial",
+   "tema": "Direito societário",
+   "ocorrencias": 18,
+   "topicos": [
+    "sociedades limitadas",
+    "sociedades anônimas"
+   ]
+  },
+  {
+   "disciplina": "empresarial",
+   "tema": "Falência e recuperação judicial",
+   "ocorrencias": 12,
+   "topicos": [
+    "recuperação judicial e extrajudicial",
+    "falência"
+   ]
+  },
+  {
+   "disciplina": "empresarial",
+   "tema": "Títulos de crédito",
+   "ocorrencias": 10,
+   "topicos": [
+    "títulos de crédito"
+   ]
+  },
+  {
+   "disciplina": "empresarial",
+   "tema": "Teoria geral e estabelecimento",
+   "ocorrencias": 8,
+   "topicos": [
+    "empresário e EIRELI/SLU",
+    "estabelecimento empresarial"
+   ]
+  },
+  {
+   "disciplina": "processo-civil",
+   "tema": "Recursos",
+   "ocorrencias": 16,
+   "topicos": [
+    "recursos (apelação, agravo, embargos)"
+   ]
+  },
+  {
+   "disciplina": "processo-civil",
+   "tema": "Procedimento comum",
+   "ocorrencias": 14,
+   "topicos": [
+    "petição inicial e resposta do réu",
+    "provas",
+    "sentença e coisa julgada",
+    "prazos processuais"
+   ]
+  },
+  {
+   "disciplina": "processo-civil",
+   "tema": "Execução e cumprimento de sentença",
+   "ocorrencias": 12,
+   "topicos": [
+    "cumprimento de sentença",
+    "execução de título extrajudicial"
+   ]
+  },
+  {
+   "disciplina": "processo-civil",
+   "tema": "Tutelas provisórias",
+   "ocorrencias": 10,
+   "topicos": [
+    "tutela provisória"
+   ]
+  },
+  {
+   "disciplina": "processo-civil",
+   "tema": "Competência e intervenção de terceiros",
+   "ocorrencias": 9,
+   "topicos": [
+    "competência",
+    "intervenção de terceiros"
+   ]
+  },
+  {
+   "disciplina": "processo-civil",
+   "tema": "Procedimentos especiais",
+   "ocorrencias": 8,
+   "topicos": [
+    "procedimentos especiais"
+   ]
+  },
+  {
+   "disciplina": "penal",
+   "tema": "Crimes contra o patrimônio",
+   "ocorrencias": 14,
+   "topicos": [
+    "crimes contra o patrimônio"
+   ]
+  },
+  {
+   "disciplina": "penal",
+   "tema": "Teoria do crime (parte geral)",
+   "ocorrencias": 12,
+   "topicos": [
+    "teoria do crime: tipicidade, ilicitude e culpabilidade",
+    "tentativa e consumação",
+    "concurso de pessoas",
+    "excludentes de ilicitude",
+    "aplicação da lei penal"
+   ]
+  },
+  {
+   "disciplina": "penal",
+   "tema": "Crimes contra a pessoa, legislação especial, teoria da pena, extinção da punibilidade e crimes contra a Administração",
+   "ocorrencias": 10,
+   "topicos": [
+    "crimes contra a pessoa",
+    "Lei de Drogas",
+    "penas e dosimetria",
+    "extinção da punibilidade e prescrição",
+    "crimes contra a administração pública",
+    "concurso de crimes"
+   ]
+  },
+  {
+   "disciplina": "processo-penal",
+   "tema": "Recursos",
+   "ocorrencias": 16,
+   "topicos": [
+    "recursos (apelação, RESE)",
+    "habeas corpus e revisão criminal"
+   ]
+  },
+  {
+   "disciplina": "processo-penal",
+   "tema": "Prisões e medidas cautelares",
+   "ocorrencias": 14,
+   "topicos": [
+    "prisões e medidas cautelares"
+   ]
+  },
+  {
+   "disciplina": "processo-penal",
+   "tema": "Procedimentos (comum e Tribunal do Júri)",
+   "ocorrencias": 12,
+   "topicos": [
+    "procedimento comum e júri",
+    "Juizados Especiais Criminais"
+   ]
+  },
+  {
+   "disciplina": "processo-penal",
+   "tema": "Ação penal e inquérito policial",
+   "ocorrencias": 10,
+   "topicos": [
+    "ação penal",
+    "inquérito policial",
+    "acordo de não persecução penal e juiz das garantias"
+   ]
+  },
+  {
+   "disciplina": "previdenciario",
+   "tema": "Benefícios em espécie",
+   "ocorrencias": 6,
+   "topicos": [
+    "aposentadorias após a EC 103/2019",
+    "auxílio por incapacidade e pensão por morte",
+    "salário-maternidade",
+    "benefício de prestação continuada (BPC/LOAS)"
+   ]
+  },
+  {
+   "disciplina": "previdenciario",
+   "tema": "Segurados e dependentes (RGPS)",
+   "ocorrencias": 5,
+   "topicos": [
+    "segurados e dependentes do RGPS",
+    "carência"
+   ]
+  },
+  {
+   "disciplina": "trabalho",
+   "tema": "Extinção do contrato de trabalho",
+   "ocorrencias": 12,
+   "topicos": [
+    "rescisão do contrato e verbas",
+    "estabilidades provisórias"
+   ]
+  },
+  {
+   "disciplina": "trabalho",
+   "tema": "Remuneração e salário",
+   "ocorrencias": 11,
+   "topicos": [
+    "remuneração e salário",
+    "FGTS"
+   ]
+  },
+  {
+   "disciplina": "trabalho",
+   "tema": "Jornada de trabalho",
+   "ocorrencias": 10,
+   "topicos": [
+    "jornada e horas extras",
+    "férias"
+   ]
+  },
+  {
+   "disciplina": "trabalho",
+   "tema": "Contrato de trabalho",
+   "ocorrencias": 10,
+   "topicos": [
+    "relação de emprego e requisitos",
+    "contrato de trabalho e suas modalidades",
+    "terceirização",
+    "teletrabalho"
+   ]
+  },
+  {
+   "disciplina": "processo-trabalho",
+   "tema": "Recursos trabalhistas",
+   "ocorrencias": 15,
+   "topicos": [
+    "recursos trabalhistas e depósito recursal"
+   ]
+  },
+  {
+   "disciplina": "processo-trabalho",
+   "tema": "Execução trabalhista",
+   "ocorrencias": 11,
+   "topicos": [
+    "execução trabalhista"
+   ]
+  },
+  {
+   "disciplina": "processo-trabalho",
+   "tema": "Competência da Justiça do Trabalho",
+   "ocorrencias": 10,
+   "topicos": [
+    "competência da Justiça do Trabalho"
+   ]
+  },
+  {
+   "disciplina": "processo-trabalho",
+   "tema": "Procedimentos de audiência e provas",
+   "ocorrencias": 9,
+   "topicos": [
+    "audiência e revelia",
+    "provas no processo do trabalho",
+    "reclamação trabalhista e rito sumaríssimo"
+   ]
+  }
+ ]
+}

@@ -479,6 +479,35 @@ async def resultado(sid: str, usuario=Depends(get_usuario_atual)):
             "por_disciplina": por_disc, "itens": itens}
 
 
+# ─────────────────────────── dicas para passar ───────────────────────────
+
+@router.get("/dicas")
+async def dicas(usuario=Depends(get_usuario_atual)):
+    """Previsão do que mais deve cair, cruzando o histórico de provas com as provas da FGV importadas."""
+    from app.services.predicao import calcular
+    pool = await _pool()
+    return await calcular(pool, usuario["id"])
+
+
+@router.get("/calendario")
+async def calendario(usuario=Depends(get_usuario_atual)):
+    """Próximas datas do Exame de Ordem (calendário oficial), com contagem regressiva."""
+    from datetime import date
+    from app.services.oab import DATA_DIR
+    dados = json.loads((DATA_DIR / "calendario_oab.json").read_text(encoding="utf-8"))
+    hoje = datetime.now(timezone(timedelta(hours=-3))).date()
+    eventos = []
+    for e in dados["eventos"]:
+        ini = date.fromisoformat(e["inicio"])
+        fim = date.fromisoformat(e["fim"]) if e["fim"] else ini
+        if fim < hoje:
+            continue
+        eventos.append({**e, "dias": (ini - hoje).days, "em_andamento": ini <= hoje <= fim})
+    eventos.sort(key=lambda e: e["inicio"])
+    proxima = next((e for e in eventos if e["tipo"] == "prova1"), None)
+    return {"fonte": dados["fonte"], "hoje": hoje.isoformat(), "eventos": eventos, "proxima_prova": proxima}
+
+
 # ─────────────────────────── banco (professores) ───────────────────────────
 
 @router.get("/questoes")
@@ -610,6 +639,10 @@ def interpretar_texto(texto: str, disciplina: Optional[int], exame: Optional[str
         m = re.match(r"^EXAME\s*:\s*(.+)$", l, re.I)
         if m:
             exame_atual = m.group(1).strip()
+            continue
+        m = re.match(r"^(T[ÓO]PICO|ASSUNTO)\s*:\s*(.+)$", l, re.I)
+        if m and atual is not None:
+            atual["topico"] = m.group(2).strip()
             continue
         m = re.match(r"^(?:QUEST[ÃA]O\s*)?(\d{1,3})\s*[\.\)\-–]\s*(.+)$", l, re.I)
         if m and (atual is None or atual.get("gabarito") or campo in (None, "explicacao", "fundamento")):

@@ -1,0 +1,336 @@
+{
+ "fonte": "Trilhante — estatísticas das peças da 2ª fase (período não informado pela fonte); peças do 42º Exame: Damásio",
+ "ultimo_exame": "42º Exame (fev/2025)",
+ "areas": [
+  {
+   "area": "administrativo",
+   "ultima_peca": "Apelação",
+   "pecas": [
+    {
+     "peca": "Ação ordinária",
+     "ocorrencias": 9
+    },
+    {
+     "peca": "Mandado de segurança",
+     "ocorrencias": 6
+    },
+    {
+     "peca": "Contestação",
+     "ocorrencias": 4
+    },
+    {
+     "peca": "Agravo de instrumento",
+     "ocorrencias": 4
+    },
+    {
+     "peca": "Apelação",
+     "ocorrencias": 4
+    },
+    {
+     "peca": "Recurso ordinário em mandado de segurança",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Ação popular",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Ação anulatória",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Apelação em mandado de segurança",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação civil pública",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação de responsabilidade civil",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação de desapropriação indireta",
+     "ocorrencias": 1
+    }
+   ]
+  },
+  {
+   "area": "constitucional",
+   "ultima_peca": "Reclamação constitucional",
+   "pecas": [
+    {
+     "peca": "Mandado de segurança",
+     "ocorrencias": 8
+    },
+    {
+     "peca": "Ação direta de inconstitucionalidade (ADI)",
+     "ocorrencias": 7
+    },
+    {
+     "peca": "Ação popular",
+     "ocorrencias": 6
+    },
+    {
+     "peca": "Recurso ordinário constitucional",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Recurso extraordinário",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Mandado de injunção coletivo",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Ação civil pública",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "ADPF",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "ADO",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Habeas data",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Reclamação constitucional",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Mandado de segurança coletivo",
+     "ocorrencias": 1
+    }
+   ]
+  },
+  {
+   "area": "civil",
+   "ultima_peca": "Apelação",
+   "pecas": [
+    {
+     "peca": "Apelação",
+     "ocorrencias": 7
+    },
+    {
+     "peca": "Agravo de instrumento",
+     "ocorrencias": 4
+    },
+    {
+     "peca": "Embargos de terceiro",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Contestação",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Ação de alimentos",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação de consignação em pagamento",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Recurso especial",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Embargos à execução",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação indenizatória",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Ação de despejo",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Ação de usucapião especial urbana",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Ação rescisória",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Ação de reintegração de posse",
+     "ocorrencias": 1
+    }
+   ]
+  },
+  {
+   "area": "empresarial",
+   "ultima_peca": "Pedido de recuperação judicial",
+   "pecas": [
+    {
+     "peca": "Agravo de instrumento",
+     "ocorrencias": 4
+    },
+    {
+     "peca": "Execução por quantia certa",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Ação de dissolução parcial",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação renovatória",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Habilitação de crédito retardatária",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Impugnação à relação de credores",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Pedido de falência",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação monitória",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Pedido de recuperação judicial",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Contestação",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Embargos à execução",
+     "ocorrencias": 1
+    }
+   ]
+  },
+  {
+   "area": "penal",
+   "ultima_peca": "Resposta à acusação",
+   "pecas": [
+    {
+     "peca": "Apelação",
+     "ocorrencias": 9
+    },
+    {
+     "peca": "Memoriais",
+     "ocorrencias": 9
+    },
+    {
+     "peca": "Recurso em sentido estrito",
+     "ocorrencias": 6
+    },
+    {
+     "peca": "Resposta à acusação",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Agravo em execução",
+     "ocorrencias": 3
+    },
+    {
+     "peca": "Contrarrazões de apelação",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Relaxamento de prisão",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Queixa-crime",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Revisão criminal",
+     "ocorrencias": 1
+    }
+   ]
+  },
+  {
+   "area": "trabalho",
+   "ultima_peca": "Contestação",
+   "pecas": [
+    {
+     "peca": "Contestação",
+     "ocorrencias": 13
+    },
+    {
+     "peca": "Recurso ordinário",
+     "ocorrencias": 11
+    },
+    {
+     "peca": "Reclamação trabalhista",
+     "ocorrencias": 8
+    },
+    {
+     "peca": "Ação de consignação em pagamento",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Contestação e reconvenção",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Embargos à execução",
+     "ocorrencias": 1
+    }
+   ]
+  },
+  {
+   "area": "tributario",
+   "ultima_peca": "Ação anulatória",
+   "pecas": [
+    {
+     "peca": "Mandado de segurança",
+     "ocorrencias": 7
+    },
+    {
+     "peca": "Apelação",
+     "ocorrencias": 6
+    },
+    {
+     "peca": "Ação de repetição de indébito",
+     "ocorrencias": 6
+    },
+    {
+     "peca": "Agravo de instrumento",
+     "ocorrencias": 5
+    },
+    {
+     "peca": "Embargos à execução fiscal",
+     "ocorrencias": 5
+    },
+    {
+     "peca": "Ação anulatória",
+     "ocorrencias": 4
+    },
+    {
+     "peca": "Exceção de pré-executividade",
+     "ocorrencias": 2
+    },
+    {
+     "peca": "Ação declaratória de inexistência de relação jurídica",
+     "ocorrencias": 1
+    },
+    {
+     "peca": "Ação de consignação em pagamento",
+     "ocorrencias": 1
+    }
+   ]
+  }
+ ]
+}

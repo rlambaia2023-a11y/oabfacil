@@ -31,6 +31,10 @@ export default function Materia() {
 
   useEffect(() => {
     carregar();
+    try {
+      const t = new URLSearchParams(window.location.search).get("topico");
+      if (t) { setTopicoTreino(t); setAba("treino"); }
+    } catch {}
     try { setDocente(["admin", "professor", "mentor"].includes(JSON.parse(localStorage.getItem("mt_user") || "{}").role)); } catch {}
   }, [carregar]);
 

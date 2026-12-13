@@ -6,6 +6,7 @@ import { apiGet } from "@/lib/tego-api";
 import { Historico } from "@/lib/historico-types";
 import { EstadoSimulado, corTaxa } from "@/lib/oab";
 import Cronograma from "@/components/Cronograma";
+import CalendarioOAB from "@/components/CalendarioOAB";
 
 function KpiCard({ label, value, sub, color = "" }: { label: string; value: React.ReactNode; sub?: string; color?: string }) {
   return (
@@ -79,12 +80,17 @@ export default function InicioPainel() {
         <div className="card" style={{ marginTop: 0 }}>
           <div className="section-title">Atalhos</div>
           <div className="stack">
-            <Link href="/simulado" className="btn primary block">🏁 Fazer um simulado da 1ª fase</Link>
+            <Link href="/dicas" className="btn primary block">🎯 Dicas para passar (o que mais cai)</Link>
+            <Link href="/simulado" className="btn block">🏁 Fazer um simulado da 1ª fase</Link>
             <Link href="/segunda-fase" className="btn block">⚖️ Treinar peça ou discursiva</Link>
             <Link href="/pergunte-ia" className="btn block">💬 Tirar uma dúvida</Link>
             <Link href="/mentoria" className="btn block">🎥 Entrar na mentoria ao vivo</Link>
           </div>
         </div>
+      </div>
+
+      <div style={{ marginTop: 14 }}>
+        <CalendarioOAB compacto />
       </div>
 
       <div style={{ marginTop: 14 }}>
