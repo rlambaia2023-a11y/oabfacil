@@ -1,0 +1,165 @@
+[
+{"area":"administrativo","tipo":"peca","titulo":"Candidata aprovada dentro das vagas e não nomeada",
+"enunciado":"Helena foi aprovada em 2º lugar em concurso público do Município de Rio Claro para o cargo de Analista Administrativo. O edital previa 3 vagas e validade de dois anos, sem prorrogação. O resultado foi homologado em 10/03/2024, e o prazo de validade terminou em 10/03/2026 sem que nenhum aprovado fosse nomeado. Em 20/03/2026, o Prefeito publicou decreto declarando que não haverá nomeações 'por conveniência administrativa', sem apontar qualquer fato superveniente, imprevisível e grave. No mesmo mês, o Município contratou temporariamente três pessoas para exercer as mesmas funções do cargo. Helena reuniu o edital, a homologação, o decreto e os contratos temporários. Como advogado(a) de Helena, elabore a peça processual adequada, que permita a tutela imediata do direito com prova pré-constituída, considerando que hoje é 15/04/2026.",
+"peca_esperada":"Mandado de segurança individual com pedido liminar (art. 5º, LXIX, da CF e Lei 12.016/2009), dirigido ao Juízo da Vara da Fazenda Pública da Comarca, contra ato do Prefeito",
+"espelho":[
+{"item":"Endereçamento ao Juízo da Vara da Fazenda Pública (ou Vara Cível) da Comarca de Rio Claro","pontos":0.10,"palavras_chave":["Vara da Fazenda Pública","Comarca"]},
+{"item":"Qualificação da impetrante, indicação do Prefeito como autoridade coatora e do Município como pessoa jurídica interessada (art. 6º da Lei 12.016/2009)","pontos":0.40,"palavras_chave":["autoridade coatora","Prefeito","pessoa jurídica"]},
+{"item":"Cabimento: direito líquido e certo comprovado por prova pré-constituída (art. 5º, LXIX, da CF e art. 1º da Lei 12.016/2009)","pontos":0.40,"palavras_chave":["direito líquido e certo","art. 5º, LXIX","art. 1º"]},
+{"item":"Tempestividade: impetração dentro de 120 dias da ciência do ato (art. 23 da Lei 12.016/2009)","pontos":0.30,"palavras_chave":["120 dias","art. 23"]},
+{"item":"Tese: o candidato aprovado dentro do número de vagas tem direito subjetivo à nomeação (STF, RE 598.099, Tema 161), e a recusa só se admite por situação superveniente, imprevisível, grave e necessária, o que não houve","pontos":1.20,"palavras_chave":["direito subjetivo","RE 598.099","dentro do número de vagas"]},
+{"item":"Contratação temporária para as mesmas funções durante/logo após a validade demonstra a necessidade do serviço e a preterição arbitrária (art. 37, II e IV, da CF)","pontos":0.50,"palavras_chave":["contratação temporária","preterição","art. 37"]},
+{"item":"Violação aos princípios da boa-fé, da segurança jurídica, da vinculação ao edital e da motivação","pontos":0.20,"palavras_chave":["boa-fé","segurança jurídica","vinculação ao edital"]},
+{"item":"Pedido liminar com demonstração do fundamento relevante e do risco de ineficácia da medida (art. 7º, III, da Lei 12.016/2009)","pontos":0.60,"palavras_chave":["liminar","art. 7º, III","periculum"]},
+{"item":"Pedidos: notificação da autoridade coatora para informações e ciência ao órgão de representação judicial do Município (art. 7º, I e II); oitiva do MP (art. 12); concessão da segurança para determinar a nomeação","pontos":0.80,"palavras_chave":["notificação","art. 7º, I e II","Ministério Público","nomeação"]},
+{"item":"Juntada da prova documental pré-constituída (edital, homologação, decreto e contratos)","pontos":0.20,"palavras_chave":["prova pré-constituída","documentos"]},
+{"item":"Valor da causa e fechamento (local, data, advogado, OAB)","pontos":0.30,"palavras_chave":["valor da causa","OAB"]}
+]},
+{"area":"administrativo","tipo":"discursiva","titulo":"Revogação de permissão de uso e indenização",
+"enunciado":"O Município X concedeu a João, por prazo indeterminado, permissão de uso de um quiosque em praça pública, ato que João usa há três anos. Por conveniência, o Município decidiu revogar a permissão para ampliar a praça. João alega que tem direito adquirido ao uso e que só a Justiça poderia extinguir a permissão. Responda: A) A Administração pode extinguir a permissão por revogação? Fundamente. B) Que efeitos tem a revogação e qual a natureza da permissão de uso?",
+"espelho":[
+{"item":"A) Sim. A permissão de uso é ato administrativo unilateral, discricionário e precário, que pode ser revogado pela própria Administração por conveniência e oportunidade, sem necessidade de decisão judicial (autotutela, Súmula 473 do STF)","pontos":0.65,"palavras_chave":["precário","discricionário","revogação","Súmula 473"]},
+{"item":"B) A revogação produz efeitos ex nunc (não retroage), respeitando os efeitos já produzidos; por ser precária e sem prazo, em regra não gera direito adquirido nem indenização, ressalvados eventuais prejuízos comprovados se houver prazo ou investimentos autorizados","pontos":0.60,"palavras_chave":["ex nunc","não retroage","direito adquirido"]}
+]},
+{"area":"administrativo","tipo":"discursiva","titulo":"Improbidade e prescrição após a Lei 14.230/2021",
+"enunciado":"Em 2026, o MP ajuizou ação de improbidade contra Marcos, ex-secretário municipal, por ter dispensado indevidamente licitação em 2017, causando prejuízo ao erário. Marcos deixou o cargo em 2018. A petição inicial descreve conduta negligente, sem indicar dolo. Responda: A) É possível a condenação de Marcos com base na conduta descrita? B) Como fica a pretensão de ressarcimento ao erário?",
+"espelho":[
+{"item":"A) Não. Após a Lei 14.230/2021, só a conduta dolosa configura improbidade (art. 1º, §§1º a 3º, e art. 10 da Lei 8.429/92); o STF (Tema 1.199) afirmou a necessidade de dolo e aplicou a extinção da modalidade culposa aos processos sem trânsito em julgado","pontos":0.65,"palavras_chave":["dolo","Lei 14.230","Tema 1.199","culposa"]},
+{"item":"B) A pretensão de ressarcimento fundada em ato doloso de improbidade é imprescritível (art. 37, §5º, da CF; STF, Tema 897); sem dolo, o ressarcimento por ilícito civil comum segue prazo prescricional (Tema 666), podendo ser buscado por ação própria","pontos":0.60,"palavras_chave":["imprescritível","art. 37, §5º","Tema 897"]}
+]},
+{"area":"administrativo","tipo":"discursiva","titulo":"Responsabilidade do Estado por morte de preso",
+"enunciado":"Ricardo, preso provisório em presídio estadual, foi morto por outro detento durante briga em pátio sem vigilância. A família quer indenização. O Estado alega que a morte foi causada por terceiro. Responda: A) O Estado responde? Com que fundamento? B) Contra quem a ação deve ser proposta e qual o tipo de responsabilidade?",
+"espelho":[
+{"item":"A) Sim. O Estado tem dever específico de proteção da integridade física do preso (art. 5º, XLIX, da CF); em caso de inobservância desse dever, responde pela morte do detento (STF, RE 841.526, Tema 592)","pontos":0.65,"palavras_chave":["art. 5º, XLIX","dever de proteção","Tema 592"]},
+{"item":"B) A ação deve ser proposta contra o Estado, cuja responsabilidade é objetiva (art. 37, §6º, da CF), assegurado o regresso contra agentes em caso de dolo ou culpa (Tema 940)","pontos":0.60,"palavras_chave":["objetiva","art. 37, §6º","regresso"]}
+]},
+{"area":"administrativo","tipo":"discursiva","titulo":"Contratação direta e modalidade na Lei 14.133/2021",
+"enunciado":"Um município precisa contratar, com urgência, a reconstrução de uma ponte que desabou após enchentes, colocando em risco o abastecimento da cidade. O prefeito pretende usar a modalidade tomada de preços. Responda: A) A modalidade escolhida é possível? B) Há fundamento para contratar sem licitação e qual o prazo máximo do contrato?",
+"espelho":[
+{"item":"A) Não. A Lei 14.133/2021 não prevê tomada de preços; as modalidades são pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28), sendo vedada a criação de outras ou a combinação (art. 28, §2º)","pontos":0.60,"palavras_chave":["art. 28","tomada de preços","modalidades"]},
+{"item":"B) Sim, é caso de dispensa por emergência ou calamidade (art. 75, VIII), para obras e serviços concluídos no prazo máximo de um ano, vedadas prorrogação e recontratação da mesma empresa","pontos":0.65,"palavras_chave":["dispensa","emergência","art. 75, VIII","um ano"]}
+]},
+
+{"area":"civil","tipo":"peca","titulo":"Ação de alimentos para filho menor",
+"enunciado":"Laura, com 6 anos, vive com a mãe, Beatriz, em Campinas/SP. O pai, Sérgio, reconheceu a paternidade no registro de nascimento, mas desde que se separou de Beatriz, há oito meses, não contribui com nenhuma despesa da filha. Sérgio é engenheiro empregado, com salário mensal de R$ 12.000,00. As despesas mensais de Laura com escola, saúde e alimentação somam R$ 3.000,00. Beatriz está desempregada e não tem condições de pagar custas processuais. Como advogado(a) de Laura, elabore a peça processual adequada para garantir o sustento da criança com a maior rapidez possível.",
+"peca_esperada":"Petição inicial de ação de alimentos pelo rito da Lei 5.478/68, com pedido de alimentos provisórios, no Juízo da Vara de Família de Campinas",
+"espelho":[
+{"item":"Endereçamento ao Juízo da Vara de Família (e Sucessões) da Comarca de Campinas/SP (art. 53, II, do CPC: foro do domicílio do alimentando)","pontos":0.20,"palavras_chave":["Vara de Família","Campinas","art. 53, II"]},
+{"item":"Qualificação da autora Laura, menor, representada pela mãe Beatriz, e do réu Sérgio","pontos":0.30,"palavras_chave":["representada","qualificação"]},
+{"item":"Indicação do rito especial da Lei 5.478/68 (prova pré-constituída do parentesco pela certidão de nascimento)","pontos":0.30,"palavras_chave":["Lei 5.478","certidão de nascimento"]},
+{"item":"Pedido de gratuidade da justiça (art. 98 do CPC e art. 1º, §2º, da Lei 5.478/68)","pontos":0.30,"palavras_chave":["gratuidade","art. 98"]},
+{"item":"Fundamento: dever de sustento dos pais (art. 229 da CF; arts. 1.634, 1.694 e 1.696 do CC; art. 22 do ECA)","pontos":0.80,"palavras_chave":["dever de sustento","art. 229","art. 1.694"]},
+{"item":"Binômio (trinômio) necessidade-possibilidade-proporcionalidade, com as despesas da criança e a renda do réu (art. 1.694, §1º, do CC)","pontos":0.80,"palavras_chave":["necessidade","possibilidade","art. 1.694, §1º"]},
+{"item":"Pedido de alimentos provisórios desde o despacho inicial (art. 4º da Lei 5.478/68)","pontos":0.60,"palavras_chave":["alimentos provisórios","art. 4º"]},
+{"item":"Pedido de desconto em folha de pagamento (art. 529 do CPC) e expedição de ofício ao empregador","pontos":0.30,"palavras_chave":["desconto em folha","art. 529"]},
+{"item":"Pedidos: citação, intimação do Ministério Público (art. 178, II, do CPC), procedência para fixação definitiva dos alimentos","pontos":0.70,"palavras_chave":["citação","Ministério Público","procedência"]},
+{"item":"Provas e valor da causa correspondente a 12 prestações pedidas (art. 292, III, do CPC)","pontos":0.50,"palavras_chave":["valor da causa","12 prestações","art. 292, III"]},
+{"item":"Fechamento (local, data, advogado, OAB)","pontos":0.20,"palavras_chave":["OAB"]}
+]},
+{"area":"civil","tipo":"discursiva","titulo":"Vício redibitório entre particulares",
+"enunciado":"Rosa comprou de Marta, sem intermediação comercial, um piano usado. Três meses após a entrega, descobriu rachadura interna que já existia na venda e que só se revelou com o uso. Rosa quer desfazer o negócio. Responda: A) Qual o instituto aplicável e que opções Rosa tem? B) Qual o prazo para Rosa reclamar?",
+"espelho":[
+{"item":"A) Vício redibitório (art. 441 do CC): defeito oculto que torna a coisa imprópria ou lhe diminui o valor; Rosa pode redibir o contrato (ação redibitória) ou pedir abatimento do preço (ação estimatória/quanti minoris, art. 442), com perdas e danos se a vendedora conhecia o vício (art. 443)","pontos":0.65,"palavras_chave":["vício redibitório","art. 441","art. 442","abatimento"]},
+{"item":"B) Para bem móvel, o prazo decadencial é de 30 dias; quando o vício só puder ser conhecido mais tarde, conta-se do momento em que dele tiver ciência, até o máximo de 180 dias (art. 445, caput e §1º, do CC)","pontos":0.60,"palavras_chave":["30 dias","art. 445","180 dias"]}
+]},
+{"area":"civil","tipo":"discursiva","titulo":"Bem de família e fiança em locação",
+"enunciado":"Paulo foi fiador de contrato de locação residencial. O locatário não pagou os aluguéis, e o locador penhorou o único imóvel de Paulo, onde ele mora com a família. Responda: A) O imóvel de Paulo é impenhorável? B) A resposta mudaria se a locação fosse comercial?",
+"espelho":[
+{"item":"A) Não. A impenhorabilidade do bem de família (Lei 8.009/90) não se aplica à obrigação decorrente de fiança em contrato de locação (art. 3º, VII), e o STF declarou constitucional a penhora","pontos":0.65,"palavras_chave":["Lei 8.009","art. 3º, VII","fiança"]},
+{"item":"B) Não. O STF (Tema 1.127) fixou que é constitucional a penhora do bem de família do fiador tanto na locação residencial quanto na comercial; o STJ tem o mesmo entendimento (Súmula 549)","pontos":0.60,"palavras_chave":["Tema 1.127","comercial","Súmula 549"]}
+]},
+{"area":"civil","tipo":"discursiva","titulo":"Doação inoficiosa",
+"enunciado":"Otávio, com dois filhos, doou em vida todo o seu patrimônio a uma amiga. Após a morte dele, os filhos questionam a doação. Responda: A) A doação é válida? B) Qual a medida cabível e qual o efeito?",
+"espelho":[
+{"item":"A) É nula a doação na parte que exceder aquela de que o doador poderia dispor em testamento no momento da liberalidade (doação inoficiosa, art. 549 do CC), pois metade dos bens pertence aos herdeiros necessários (art. 1.846)","pontos":0.65,"palavras_chave":["inoficiosa","art. 549","legítima","art. 1.846"]},
+{"item":"B) Os herdeiros podem ajuizar ação de redução (anulatória da parte inoficiosa), para que o excesso volte ao patrimônio e seja partilhado; a doação permanece válida quanto à parte disponível","pontos":0.60,"palavras_chave":["ação de redução","excesso","parte disponível"]}
+]},
+{"area":"civil","tipo":"discursiva","titulo":"Revisão de contrato por onerosidade excessiva",
+"enunciado":"Uma empresa contratou, por cinco anos, o fornecimento de insumos com preço fixo. Por evento extraordinário e imprevisível, o custo da matéria-prima triplicou, tornando o contrato extremamente oneroso para o fornecedor, com vantagem exagerada para o comprador. Responda: A) Qual a teoria aplicável e o que o fornecedor pode pedir? B) Como o comprador pode evitar a resolução?",
+"espelho":[
+{"item":"A) Teoria da imprevisão / onerosidade excessiva (art. 478 do CC): nos contratos de execução continuada ou diferida, o devedor pode pedir a resolução do contrato diante de acontecimentos extraordinários e imprevisíveis","pontos":0.65,"palavras_chave":["onerosidade excessiva","art. 478","imprevisível"]},
+{"item":"B) A resolução pode ser evitada se o réu se oferecer a modificar equitativamente as condições do contrato (art. 479 do CC); também é possível a revisão (art. 317)","pontos":0.60,"palavras_chave":["art. 479","modificar equitativamente","art. 317"]}
+]},
+
+{"area":"constitucional","tipo":"peca","titulo":"Negativa de acesso a dados pessoais em órgão federal",
+"enunciado":"Carlos, servidor aposentado, desconfia que um registro desabonador em seu nome no banco de dados de uma autarquia federal (de caráter público) impediu sua contratação por empresa privada. Em 05/02/2026, ele protocolou pedido administrativo de acesso às informações a seu respeito, mas o Superintendente Regional da autarquia, em Belo Horizonte/MG, indeferiu o pedido em 20/02/2026, alegando que os dados são de uso interno. Carlos tem cópia do pedido e da decisão. Como advogado(a) de Carlos, elabore a medida judicial adequada para garantir o acesso às informações.",
+"peca_esperada":"Habeas data (art. 5º, LXXII, a, da CF e Lei 9.507/97), dirigido ao Juízo Federal da Seção Judiciária de Minas Gerais",
+"espelho":[
+{"item":"Endereçamento ao Juízo Federal da Seção Judiciária de Minas Gerais (art. 109, VIII, da CF; art. 20, I, d, da Lei 9.507/97)","pontos":0.20,"palavras_chave":["Juízo Federal","Seção Judiciária","art. 109"]},
+{"item":"Qualificação do impetrante e indicação da autoridade coatora (Superintendente Regional) e da autarquia","pontos":0.30,"palavras_chave":["autoridade coatora","autarquia"]},
+{"item":"Cabimento: assegurar o conhecimento de informações relativas à pessoa do impetrante em registro de entidade governamental ou de caráter público (art. 5º, LXXII, a, da CF; art. 7º, I, da Lei 9.507/97)","pontos":0.80,"palavras_chave":["art. 5º, LXXII","art. 7º, I","conhecimento"]},
+{"item":"Interesse de agir: prova da recusa ao acesso (art. 8º, parágrafo único, I, da Lei 9.507/97; Súmula 2 do STJ)","pontos":0.70,"palavras_chave":["recusa","art. 8º","Súmula 2"]},
+{"item":"Caráter público do banco de dados (art. 1º, parágrafo único, da Lei 9.507/97) e direito à autodeterminação informativa / proteção de dados (art. 5º, LXXIX, da CF)","pontos":0.50,"palavras_chave":["caráter público","art. 1º","proteção de dados"]},
+{"item":"Gratuidade da ação (art. 5º, LXXVII, da CF; art. 21 da Lei 9.507/97)","pontos":0.40,"palavras_chave":["gratuita","art. 21","LXXVII"]},
+{"item":"Pedido de notificação da autoridade coatora para prestar informações em 10 dias (art. 9º da Lei 9.507/97)","pontos":0.50,"palavras_chave":["notificação","10 dias","art. 9º"]},
+{"item":"Oitiva do Ministério Público (art. 12 da Lei 9.507/97)","pontos":0.30,"palavras_chave":["Ministério Público","art. 12"]},
+{"item":"Pedido de procedência para que a autoridade apresente as informações ao impetrante (art. 13, I, da Lei 9.507/97)","pontos":0.60,"palavras_chave":["procedência","art. 13"]},
+{"item":"Juntada dos documentos (pedido administrativo e decisão de indeferimento)","pontos":0.50,"palavras_chave":["documentos","prova"]},
+{"item":"Valor da causa e fechamento","pontos":0.20,"palavras_chave":["valor da causa","OAB"]}
+]},
+{"area":"constitucional","tipo":"discursiva","titulo":"Lei municipal sobre horário de funcionamento do comércio",
+"enunciado":"O Município Y editou lei fixando o horário de funcionamento das farmácias locais. Uma rede de farmácias alega que a matéria é de competência da União, por envolver direito comercial. Responda: A) A lei municipal é constitucional? B) Qual o fundamento constitucional da competência?",
+"espelho":[
+{"item":"A) Sim. É competente o Município para fixar o horário de funcionamento de estabelecimento comercial (Súmula Vinculante 38)","pontos":0.65,"palavras_chave":["Súmula Vinculante 38","Município","horário"]},
+{"item":"B) Trata-se de assunto de interesse local (art. 30, I, da CF), e não de direito comercial (art. 22, I)","pontos":0.60,"palavras_chave":["interesse local","art. 30, I"]}
+]},
+{"area":"constitucional","tipo":"discursiva","titulo":"Comissão Parlamentar de Inquérito e quebra de sigilo",
+"enunciado":"Uma CPI da Assembleia Legislativa determinou a quebra do sigilo bancário de um investigado e, na mesma sessão, decretou sua prisão preventiva. Responda: A) A CPI pode quebrar o sigilo bancário? Com que requisitos? B) A CPI pode decretar a prisão preventiva?",
+"espelho":[
+{"item":"A) Sim. As CPIs têm poderes de investigação próprios das autoridades judiciais (art. 58, §3º, da CF) e podem quebrar sigilos bancário, fiscal e de dados, por decisão fundamentada e aprovada pela maioria de seus membros; o STF estende esse poder às CPIs estaduais (ACO 730)","pontos":0.65,"palavras_chave":["art. 58, §3º","fundamentada","sigilo bancário"]},
+{"item":"B) Não. A decretação de prisão (salvo flagrante) está sujeita à reserva de jurisdição (art. 5º, LXI), assim como a interceptação telefônica e a busca domiciliar","pontos":0.60,"palavras_chave":["reserva de jurisdição","art. 5º, LXI","flagrante"]}
+]},
+{"area":"constitucional","tipo":"discursiva","titulo":"Mandado de injunção e efeitos da decisão",
+"enunciado":"Servidores de uma autarquia não conseguem exercer o direito à aposentadoria especial por falta de lei regulamentadora. Responda: A) Qual a ação cabível e quem julga, se a omissão for do Presidente da República? B) Que efeitos a decisão pode ter?",
+"espelho":[
+{"item":"A) Mandado de injunção (art. 5º, LXXI, da CF; Lei 13.300/2016), de competência originária do STF quando a elaboração da norma for atribuição do Presidente da República (art. 102, I, q)","pontos":0.60,"palavras_chave":["mandado de injunção","art. 102, I, q","Lei 13.300"]},
+{"item":"B) Reconhecida a mora, o tribunal determina prazo para a edição da norma e estabelece as condições para o exercício do direito; a decisão tem eficácia subjetiva limitada às partes, podendo ter eficácia ultra partes ou erga omnes (art. 8º e art. 9º, §1º, da Lei 13.300/2016); a SV 33 manda aplicar as regras do RGPS sobre aposentadoria especial","pontos":0.65,"palavras_chave":["art. 8º","art. 9º","erga omnes","Súmula Vinculante 33"]}
+]},
+{"area":"constitucional","tipo":"discursiva","titulo":"Arguição de descumprimento de preceito fundamental",
+"enunciado":"Um partido político com representação no Congresso quer questionar no STF uma lei municipal anterior à Constituição de 1988 que considera violar preceitos fundamentais. Responda: A) Qual a ação cabível? B) O partido tem legitimidade?",
+"espelho":[
+{"item":"A) ADPF (art. 102, §1º, da CF; Lei 9.882/99), cabível contra lei ou ato normativo municipal, inclusive anterior à Constituição, quando não houver outro meio eficaz (art. 1º, parágrafo único, I, e art. 4º, §1º, da Lei 9.882/99)","pontos":0.65,"palavras_chave":["ADPF","Lei 9.882","municipal","anterior"]},
+{"item":"B) Sim. Os legitimados da ADPF são os mesmos da ADI (art. 2º, I, da Lei 9.882/99 c/c art. 103, VIII, da CF), incluindo partido político com representação no Congresso Nacional","pontos":0.60,"palavras_chave":["art. 103, VIII","legitimados","partido"]}
+]},
+
+{"area":"empresarial","tipo":"peca","titulo":"Cheque prescrito: cobrança do valor",
+"enunciado":"Em 10/01/2023, Fábio emitiu, em favor de Gabriela, em Curitiba/PR, cheque de R$ 18.000,00 para pagamento da compra de um carro usado. Apresentado no prazo, o cheque foi devolvido por insuficiência de fundos. Gabriela tentou receber amigavelmente, sem sucesso, e só procurou advogado agora, em abril de 2026, quando já se passou o prazo da ação executiva e da ação de enriquecimento sem causa prevista na Lei do Cheque. Gabriela tem o cheque original e a declaração de devolução do banco. Como advogado(a) de Gabriela, elabore a peça processual mais adequada para cobrar o crédito pela via mais célere.",
+"peca_esperada":"Petição inicial de ação monitória (arts. 700 e seguintes do CPC), com base no cheque prescrito, no Juízo Cível de Curitiba",
+"espelho":[
+{"item":"Endereçamento ao Juízo da Vara Cível da Comarca de Curitiba/PR","pontos":0.10,"palavras_chave":["Vara Cível","Curitiba"]},
+{"item":"Qualificação das partes","pontos":0.30,"palavras_chave":["qualificação"]},
+{"item":"Cabimento da ação monitória com prova escrita sem eficácia de título executivo (art. 700, I, do CPC)","pontos":0.60,"palavras_chave":["ação monitória","art. 700","prova escrita"]},
+{"item":"O cheque prescrito é documento hábil à ação monitória (Súmula 299 do STJ)","pontos":0.70,"palavras_chave":["Súmula 299","cheque prescrito"]},
+{"item":"Prazo de cinco anos para a monitória, contado do dia seguinte à data de emissão (Súmula 503 do STJ)","pontos":0.60,"palavras_chave":["Súmula 503","cinco anos"]},
+{"item":"Desnecessidade de menção à origem da dívida (causa debendi) (Súmula 531 do STJ)","pontos":0.50,"palavras_chave":["Súmula 531","origem da dívida"]},
+{"item":"Memória de cálculo com a importância devida atualizada (art. 700, §2º, I, do CPC)","pontos":0.40,"palavras_chave":["memória de cálculo","art. 700, §2º"]},
+{"item":"Pedido de expedição de mandado de pagamento em 15 dias, com honorários de 5% (art. 701 do CPC) e advertência de constituição do título executivo","pontos":0.80,"palavras_chave":["mandado de pagamento","15 dias","5%","art. 701"]},
+{"item":"Pedido de citação do réu","pontos":0.30,"palavras_chave":["citação"]},
+{"item":"Valor da causa correspondente à importância pretendida (art. 700, §3º)","pontos":0.30,"palavras_chave":["valor da causa"]},
+{"item":"Provas (cheque original e declaração do banco) e fechamento","pontos":0.40,"palavras_chave":["provas","OAB"]}
+]},
+{"area":"empresarial","tipo":"discursiva","titulo":"Desconsideração da personalidade jurídica",
+"enunciado":"Credora de uma sociedade limitada sem bens quer atingir o patrimônio dos sócios, alegando apenas que a empresa está insolvente. Responda: A) A insolvência basta para a desconsideração? B) Qual o procedimento processual?",
+"espelho":[
+{"item":"A) Não. O Código Civil adota a teoria maior: exige abuso da personalidade, caracterizado por desvio de finalidade ou confusão patrimonial (art. 50 do CC); a mera insolvência ou inexistência de bens não basta","pontos":0.65,"palavras_chave":["art. 50","desvio de finalidade","confusão patrimonial","teoria maior"]},
+{"item":"B) Incidente de desconsideração (arts. 133 a 137 do CPC), com citação dos sócios para manifestação em 15 dias, ou pedido na própria petição inicial (art. 134, §2º)","pontos":0.60,"palavras_chave":["incidente","art. 133","15 dias"]}
+]},
+{"area":"empresarial","tipo":"discursiva","titulo":"Exclusão extrajudicial de sócio minoritário",
+"enunciado":"Em uma sociedade limitada, os sócios majoritários querem excluir um sócio minoritário que vem praticando atos graves que põem em risco a continuidade da empresa. O contrato social prevê exclusão por justa causa. Responda: A) É possível a exclusão extrajudicial? B) Quais os requisitos?",
+"espelho":[
+{"item":"A) Sim. A maioria dos sócios, representativa de mais da metade do capital, pode excluir extrajudicialmente o sócio que põe em risco a continuidade da empresa por atos de inegável gravidade, se o contrato prevê exclusão por justa causa (art. 1.085 do CC)","pontos":0.65,"palavras_chave":["art. 1.085","mais da metade do capital","justa causa"]},
+{"item":"B) A exclusão deve ser determinada em reunião ou assembleia convocada especialmente para esse fim, com ciência do acusado em tempo hábil para comparecer e exercer o direito de defesa (art. 1.085, parágrafo único); dispensada a reunião se houver só dois sócios","pontos":0.60,"palavras_chave":["reunião ou assembleia","direito de defesa","parágrafo único"]}
+]},
+{"area":"empresarial","tipo":"discursiva","titulo":"Aval sem outorga conjugal",
+"enunciado":"Roberto, casado no regime da comunhão parcial, deu aval em nota promissória sem autorização da esposa. A esposa quer anular a garantia. Responda: A) A outorga conjugal é exigida para o aval em nota promissória? B) Fundamente.",
+"espelho":[
+{"item":"A) Não. O STJ entende que a exigência de outorga conjugal do art. 1.647, III, do CC não se aplica aos títulos de crédito típicos ou nominados, regidos por legislação especial, como a nota promissória","pontos":0.65,"palavras_chave":["art. 1.647, III","títulos típicos","nota promissória"]},
+{"item":"B) A nota promissória é regida pela Lei Uniforme de Genebra (Decreto 57.663/66), que não exige outorga; a regra do art. 1.647, III, vale para títulos atípicos (art. 903 do CC), preservando a circulação do crédito","pontos":0.60,"palavras_chave":["Lei Uniforme","art. 903","circulação"]}
+]},
+{"area":"empresarial","tipo":"discursiva","titulo":"Efeitos do pedido de recuperação judicial",
+"enunciado":"Deferido o processamento da recuperação judicial de uma indústria, um credor quer prosseguir com execução contra a devedora e contra o avalista do título. Responda: A) O que ocorre com as execuções contra a devedora? B) E contra o avalista?",
+"espelho":[
+{"item":"A) O deferimento do processamento suspende as execuções contra o devedor pelo prazo de 180 dias (stay period), prorrogável uma vez por igual período (art. 6º, II e §4º, da Lei 11.101/2005)","pontos":0.65,"palavras_chave":["art. 6º","180 dias","suspensão"]},
+{"item":"B) A suspensão não alcança os coobrigados, fiadores e avalistas: o credor conserva seus direitos contra eles (art. 49, §1º, da Lei 11.101/2005; Súmula 581 do STJ)","pontos":0.60,"palavras_chave":["Súmula 581","art. 49, §1º","avalista"]}
+]}
+]

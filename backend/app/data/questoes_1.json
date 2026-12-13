@@ -1,0 +1,542 @@
+[
+ {
+  "disciplina": "etica",
+  "topico": "infrações e sanções disciplinares",
+  "dificuldade": "facil",
+  "enunciado": "Contra o advogado Paulo foi oferecida representação por infração disciplinar. Ele alega que o fato ocorreu há muitos anos e que a pretensão punitiva já estaria prescrita. Segundo o Estatuto da Advocacia, a pretensão à punibilidade das infrações disciplinares prescreve em",
+  "alternativas": [
+   "cinco anos, contados da data do trânsito em julgado da ação penal correspondente.",
+   "dez anos, contados da data do fato.",
+   "três anos, contados da data do fato.",
+   "cinco anos, contados da data da constatação oficial do fato."
+  ],
+  "gabarito": "D",
+  "explicacao": "O art. 43 do EAOAB fixa a prescrição em cinco anos, contados da constatação oficial do fato, e não da data em que ele ocorreu. O prazo de três anos (art. 43, §1º) é o da prescrição intercorrente, quando o processo fica paralisado aguardando despacho ou julgamento.",
+  "fundamento": "Art. 43, caput e §1º, da Lei 8.906/94"
+ },
+ {
+  "disciplina": "etica",
+  "topico": "incompatibilidades e impedimentos",
+  "dificuldade": "facil",
+  "enunciado": "Mariana, escrivã de polícia civil, foi aprovada no Exame de Ordem e quer se inscrever na OAB para advogar, ao menos em causa própria, sem deixar o cargo. Sobre a situação, assinale a afirmativa correta.",
+  "alternativas": [
+   "Ela pode advogar em causa própria, já que a incompatibilidade só alcança causas de terceiros.",
+   "Ela está apenas impedida de advogar contra a Fazenda Pública que a remunera.",
+   "O exercício do cargo é incompatível com a advocacia, que fica proibida inclusive em causa própria.",
+   "Ela pode advogar livremente, pois a incompatibilidade alcança apenas delegados de polícia."
+  ],
+  "gabarito": "C",
+  "explicacao": "Ocupantes de cargos vinculados, direta ou indiretamente, à atividade policial de qualquer natureza exercem atividade incompatível com a advocacia (art. 28, V). Incompatibilidade é proibição total, mesmo em causa própria (art. 28, caput). O impedimento contra a Fazenda que remunera é hipótese do art. 30, I, para outros servidores.",
+  "fundamento": "Arts. 27, 28, V, e 30, I, da Lei 8.906/94"
+ },
+ {
+  "disciplina": "etica",
+  "topico": "advogado empregado",
+  "dificuldade": "medio",
+  "enunciado": "Rafael é advogado empregado de uma empresa e atuou em ação judicial na qual a empregadora foi vencedora, com fixação de honorários de sucumbência. A diretoria entende que esses honorários pertencem à empresa. De acordo com o Estatuto da Advocacia,",
+  "alternativas": [
+   "os honorários só pertencem ao advogado se houver cláusula expressa no contrato de trabalho.",
+   "os honorários de sucumbência são devidos aos advogados empregados.",
+   "os honorários de sucumbência são divididos em partes iguais entre empresa e advogado.",
+   "os honorários de sucumbência pertencem à empregadora, já que o advogado recebe salário."
+  ],
+  "gabarito": "B",
+  "explicacao": "Nas causas em que for parte o empregador, os honorários de sucumbência são devidos aos advogados empregados (art. 21 do EAOAB). A regra geral do art. 23 também diz que os honorários de sucumbência pertencem ao advogado.",
+  "fundamento": "Arts. 21 e 23 da Lei 8.906/94"
+ },
+ {
+  "disciplina": "etica",
+  "topico": "publicidade na advocacia",
+  "dificuldade": "medio",
+  "enunciado": "A advogada Lúcia quer usar seu perfil no Instagram para publicar vídeos curtos explicando direitos do consumidor. Segundo as normas da OAB sobre publicidade, é correto afirmar que",
+  "alternativas": [
+   "ela pode publicar conteúdo jurídico informativo, de forma sóbria, sem captação de clientela nem mercantilização da profissão.",
+   "é vedado ao advogado manter perfil profissional em redes sociais.",
+   "ela pode impulsionar anúncios com preços promocionais de consultas para atrair clientes.",
+   "ela pode prometer resultados aos seguidores, desde que não cite nomes de clientes."
+  ],
+  "gabarito": "A",
+  "explicacao": "O Provimento 205/2021 do Conselho Federal admite o marketing jurídico de conteúdo, inclusive em redes sociais, desde que informativo, discreto e sem captação de clientela ou mercantilização. São vedadas a divulgação de preços e a promessa de resultados.",
+  "fundamento": "Provimento 205/2021 do CFOAB; arts. 39 a 41 do Código de Ética e Disciplina"
+ },
+ {
+  "disciplina": "etica",
+  "topico": "mandato e substabelecimento",
+  "dificuldade": "medio",
+  "enunciado": "O advogado Hugo substabeleceu, com reserva de poderes, a procuração que recebeu de seu cliente ao colega Tiago, que passou a atuar no processo. Quanto aos honorários de Tiago, o Código de Ética e Disciplina determina que",
+  "alternativas": [
+   "Tiago pode cobrá-los diretamente do cliente, sem participação de Hugo.",
+   "Tiago não tem direito a honorários, porque o substabelecimento foi com reserva.",
+   "os honorários de Tiago serão fixados pelo Tribunal de Ética da seccional.",
+   "Tiago deve ajustar antecipadamente seus honorários com Hugo, que substabeleceu."
+  ],
+  "gabarito": "D",
+  "explicacao": "No substabelecimento com reserva, o substabelecido deve ajustar antecipadamente seus honorários com o substabelecente (art. 26, §2º, do CED). Só no substabelecimento sem reserva exige-se prévio e inequívoco conhecimento do cliente (art. 26, §1º).",
+  "fundamento": "Art. 26, §§1º e 2º, do Código de Ética e Disciplina"
+ },
+ {
+  "disciplina": "etica",
+  "topico": "mandato e substabelecimento",
+  "dificuldade": "facil",
+  "enunciado": "Insatisfeito com a cliente, o advogado Marcos renunciou ao mandato e notificou-a no dia 2. A cliente ainda não constituiu outro advogado. Segundo o Estatuto da Advocacia,",
+  "alternativas": [
+   "Marcos deve permanecer no processo até a sentença, pois a renúncia depende de homologação judicial.",
+   "Marcos deve continuar no processo por trinta dias, prazo para a cliente constituir novo advogado.",
+   "Marcos continua a representar a cliente durante os dez dias seguintes à notificação, salvo se for substituído antes.",
+   "a renúncia produz efeitos imediatos, e Marcos não responde por nenhum ato a partir da notificação."
+  ],
+  "gabarito": "C",
+  "explicacao": "O advogado que renuncia continua, durante os dez dias seguintes à notificação, a representar o mandante, salvo se for substituído antes do fim desse prazo (art. 5º, §3º, do EAOAB; art. 112, §1º, do CPC).",
+  "fundamento": "Art. 5º, §3º, da Lei 8.906/94; art. 112 do CPC"
+ },
+ {
+  "disciplina": "etica",
+  "topico": "sociedade de advogados",
+  "dificuldade": "medio",
+  "enunciado": "A advogada Renata é sócia de uma sociedade de advogados com sede em Salvador e quer também constituir uma sociedade unipessoal de advocacia com sede em Feira de Santana, ambas na área do Conselho Seccional da Bahia. Segundo o Estatuto da Advocacia,",
+  "alternativas": [
+   "é permitido, desde que a sociedade unipessoal não atenda clientes da outra sociedade.",
+   "é vedado integrar, simultaneamente, uma sociedade de advogados e uma sociedade unipessoal com sede ou filial na mesma área territorial do Conselho Seccional.",
+   "é permitido, porque as sedes ficam em municípios diferentes.",
+   "é vedado apenas se as duas sociedades tiverem o mesmo nome."
+  ],
+  "gabarito": "B",
+  "explicacao": "Nenhum advogado pode integrar mais de uma sociedade de advogados, constituir mais de uma sociedade unipessoal ou integrar, ao mesmo tempo, uma sociedade de advogados e uma unipessoal com sede ou filial na mesma área territorial do respectivo Conselho Seccional (art. 15, §4º).",
+  "fundamento": "Art. 15, §4º, da Lei 8.906/94"
+ },
+ {
+  "disciplina": "etica",
+  "topico": "direitos e prerrogativas do advogado",
+  "dificuldade": "facil",
+  "enunciado": "O advogado Caio, sem procuração, foi à delegacia examinar os autos de um inquérito policial em andamento, que não tramita sob sigilo. O delegado negou o acesso por falta de procuração. Pelo Estatuto da Advocacia,",
+  "alternativas": [
+   "Caio tem direito de examinar os autos, mesmo sem procuração, e de copiar peças e tomar apontamentos.",
+   "Caio só pode examinar os autos com autorização judicial.",
+   "Caio só pode examinar os autos depois de concluído o inquérito.",
+   "a recusa foi correta, porque o exame de inquérito sempre exige procuração."
+  ],
+  "gabarito": "A",
+  "explicacao": "É direito do advogado examinar, em qualquer instituição responsável por conduzir investigação, mesmo sem procuração, autos de flagrante e de investigações de qualquer natureza, findos ou em andamento, podendo copiar peças e tomar apontamentos (art. 7º, XIV). A procuração só é exigida nos autos sob sigilo (art. 7º, §10).",
+  "fundamento": "Art. 7º, XIV e §10, da Lei 8.906/94; Súmula Vinculante 14"
+ },
+ {
+  "disciplina": "filosofia",
+  "topico": "positivismo jurídico (Kelsen, Hart)",
+  "dificuldade": "medio",
+  "enunciado": "Na Teoria Pura do Direito, Hans Kelsen explica que a validade de cada norma decorre de outra norma superior, até chegar à norma fundamental. Sobre a norma fundamental (Grundnorm), é correto afirmar que ela",
+  "alternativas": [
+   "é o costume social mais antigo de uma comunidade, que se impõe ao legislador.",
+   "é uma norma de direito natural, extraída da razão humana.",
+   "é a própria Constituição escrita, aprovada pelo poder constituinte originário.",
+   "é uma norma pressuposta, não posta, que fundamenta a validade da primeira constituição."
+  ],
+  "gabarito": "D",
+  "explicacao": "Para Kelsen, a norma fundamental não é posta por nenhuma autoridade: é pressuposta pelo pensamento jurídico para fundamentar a validade da primeira constituição histórica e, por consequência, de todo o ordenamento. Não se confunde com a constituição positiva nem com o direito natural.",
+  "fundamento": "KELSEN, Teoria Pura do Direito, cap. V"
+ },
+ {
+  "disciplina": "filosofia",
+  "topico": "positivismo jurídico (Kelsen, Hart)",
+  "dificuldade": "medio",
+  "enunciado": "Em O Conceito de Direito, H. L. A. Hart descreve o direito como união de regras primárias e secundárias. Segundo o autor, a regra de reconhecimento é",
+  "alternativas": [
+   "a ordem coercitiva do soberano, habitualmente obedecida.",
+   "um princípio moral que o juiz aplica nos casos difíceis.",
+   "uma regra secundária que fornece os critérios para identificar quais normas pertencem ao sistema jurídico.",
+   "uma regra primária que impõe deveres aos cidadãos."
+  ],
+  "gabarito": "C",
+  "explicacao": "Hart classifica a regra de reconhecimento como regra secundária: ela estabelece os critérios de validade, permitindo identificar as regras primárias do sistema. A ideia de ordens do soberano é de Austin, que Hart critica; a aplicação de princípios morais nos casos difíceis é tema de Dworkin.",
+  "fundamento": "HART, O Conceito de Direito, caps. V e VI"
+ },
+ {
+  "disciplina": "constitucional",
+  "topico": "remédios constitucionais",
+  "dificuldade": "medio",
+  "enunciado": "Um sindicato de servidores, constituído e registrado há seis meses, impetrou mandado de segurança coletivo em defesa de seus filiados. O impetrado alega ilegitimidade porque a entidade não está em funcionamento há pelo menos um ano. Segundo a Constituição e o STF,",
+  "alternativas": [
+   "a alegação procede: o requisito de um ano vale para todas as entidades do art. 5º, LXX, b.",
+   "a alegação não procede: o requisito de funcionamento há pelo menos um ano aplica-se apenas às associações.",
+   "a alegação procede, porque sindicato não tem legitimidade para mandado de segurança coletivo.",
+   "o sindicato só poderia impetrar com autorização expressa de cada filiado."
+  ],
+  "gabarito": "B",
+  "explicacao": "O STF entende que a exigência de funcionamento há pelo menos um ano, prevista no art. 5º, LXX, b, refere-se só às associações, não às organizações sindicais. Também não é necessária autorização dos filiados (Súmula 629 do STF).",
+  "fundamento": "Art. 5º, LXX, da CF; Súmula 629 do STF; art. 21 da Lei 12.016/2009"
+ },
+ {
+  "disciplina": "constitucional",
+  "topico": "controle de constitucionalidade",
+  "dificuldade": "facil",
+  "enunciado": "O Conselho Seccional da OAB de um estado pretende ajuizar, no STF, ação direta de inconstitucionalidade contra lei federal. Sobre a legitimidade, assinale a afirmativa correta.",
+  "alternativas": [
+   "A legitimidade para propor ADI no STF é do Conselho Federal da OAB, não do Conselho Seccional.",
+   "Qualquer advogado inscrito pode propor ADI em nome da OAB.",
+   "O Conselho Seccional pode propor ADI apenas contra leis do próprio estado.",
+   "O Conselho Seccional é legitimado universal para propor ADI no STF."
+  ],
+  "gabarito": "A",
+  "explicacao": "O art. 103, VII, da CF confere legitimidade ao Conselho Federal da OAB, que é legitimado universal (não precisa demonstrar pertinência temática). O Conselho Seccional não consta do rol.",
+  "fundamento": "Art. 103, VII, da CF; art. 2º, VII, da Lei 9.868/99"
+ },
+ {
+  "disciplina": "constitucional",
+  "topico": "nacionalidade",
+  "dificuldade": "facil",
+  "enunciado": "Lucas nasceu na Itália, filho de mãe brasileira que não estava a serviço do Brasil, e não foi registrado em repartição brasileira. Aos 20 anos, passou a morar no Brasil. Pela Constituição, Lucas",
+  "alternativas": [
+   "é brasileiro naturalizado, se cumprir quinze anos de residência.",
+   "é brasileiro nato automaticamente, sem necessidade de opção.",
+   "nunca poderá ser brasileiro nato, pois não foi registrado ao nascer.",
+   "pode ser brasileiro nato se vier a residir no Brasil e optar, a qualquer tempo, depois da maioridade, pela nacionalidade brasileira."
+  ],
+  "gabarito": "D",
+  "explicacao": "São brasileiros natos os nascidos no estrangeiro de pai ou mãe brasileiros, desde que registrados em repartição brasileira competente ou que venham a residir no Brasil e optem, a qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira (art. 12, I, c).",
+  "fundamento": "Art. 12, I, c, da CF"
+ },
+ {
+  "disciplina": "constitucional",
+  "topico": "processo legislativo",
+  "dificuldade": "facil",
+  "enunciado": "O Presidente da República editou medida provisória que cria novo tipo penal para punir fraudes em programas sociais. Sobre essa medida provisória, é correto afirmar que",
+  "alternativas": [
+   "é válida, porque há relevância e urgência.",
+   "é inconstitucional apenas se a pena prevista for de reclusão.",
+   "é inconstitucional, pois é vedada a edição de medida provisória sobre direito penal.",
+   "é válida, desde que aprovada pelo Congresso em 120 dias."
+  ],
+  "gabarito": "C",
+  "explicacao": "O art. 62, §1º, I, b, da CF veda medida provisória sobre direito penal, processual penal e processual civil, mesmo que haja relevância e urgência.",
+  "fundamento": "Art. 62, §1º, I, b, da CF"
+ },
+ {
+  "disciplina": "constitucional",
+  "topico": "organização do Estado e competências",
+  "dificuldade": "facil",
+  "enunciado": "A Assembleia Legislativa de um estado aprovou lei estadual que define como crime a venda de bebidas alcoólicas a menores em eventos esportivos, com pena de detenção. A lei é",
+  "alternativas": [
+   "constitucional, porque os estados podem legislar sobre segurança pública.",
+   "inconstitucional, por invadir a competência privativa da União para legislar sobre direito penal.",
+   "constitucional, por se tratar de proteção à infância, matéria de competência concorrente.",
+   "constitucional, desde que a pena não ultrapasse dois anos."
+  ],
+  "gabarito": "B",
+  "explicacao": "Compete privativamente à União legislar sobre direito penal (art. 22, I). Os estados só poderiam legislar sobre questões específicas se houvesse lei complementar federal autorizando (art. 22, parágrafo único), o que não ocorre.",
+  "fundamento": "Art. 22, I e parágrafo único, da CF"
+ },
+ {
+  "disciplina": "constitucional",
+  "topico": "remédios constitucionais",
+  "dificuldade": "medio",
+  "enunciado": "Ana impetrou habeas data para obter informações a seu respeito constantes de banco de dados de órgão público, sem ter feito qualquer pedido administrativo antes. Segundo a Lei 9.507/97 e o STJ,",
+  "alternativas": [
+   "falta interesse de agir: a petição inicial deve ser instruída com prova da recusa ao acesso às informações.",
+   "o habeas data deve ser conhecido, pois a Constituição garante acesso direto ao Judiciário.",
+   "o habeas data só é cabível contra entidades privadas.",
+   "o habeas data é cabível apenas para retificar dados, e não para conhecê-los."
+  ],
+  "gabarito": "A",
+  "explicacao": "A petição do habeas data deve ser instruída com prova da recusa ao acesso às informações ou do decurso de mais de dez dias sem decisão (art. 8º, parágrafo único, da Lei 9.507/97). Sem recusa administrativa, não há interesse de agir (Súmula 2 do STJ).",
+  "fundamento": "Art. 5º, LXXII, da CF; art. 8º, parágrafo único, da Lei 9.507/97; Súmula 2 do STJ"
+ },
+ {
+  "disciplina": "eleitoral",
+  "topico": "condições de elegibilidade",
+  "dificuldade": "medio",
+  "enunciado": "Joana completará 30 anos dois meses antes da data da posse e quer concorrer ao cargo de Governadora. No dia do pedido de registro da candidatura, terá 29 anos. Sobre a situação,",
+  "alternativas": [
+   "ela pode concorrer apenas como vice-governadora.",
+   "ela não pode concorrer, pois a idade mínima para Governador é de 35 anos.",
+   "ela não pode concorrer, porque a idade mínima é verificada no pedido de registro.",
+   "ela pode concorrer, pois a idade mínima para Governador é aferida na data da posse."
+  ],
+  "gabarito": "D",
+  "explicacao": "A idade mínima para Governador é 30 anos (art. 14, §3º, VI, b, da CF) e, como regra, é verificada na data da posse (art. 11, §2º, da Lei 9.504/97). A exceção é a idade de 18 anos para vereador, aferida na data-limite do pedido de registro.",
+  "fundamento": "Art. 14, §3º, VI, da CF; art. 11, §2º, da Lei 9.504/97"
+ },
+ {
+  "disciplina": "eleitoral",
+  "topico": "inelegibilidades (LC 64/90)",
+  "dificuldade": "medio",
+  "enunciado": "Carlos é Prefeito do Município X, em primeiro mandato. Seu irmão, que nunca exerceu mandato eletivo, quer concorrer a vereador no mesmo município na eleição seguinte. Pela Constituição,",
+  "alternativas": [
+   "o irmão é elegível, porque a inelegibilidade reflexa só alcança cônjuge e filhos.",
+   "o irmão só será inelegível se o Prefeito disputar a reeleição.",
+   "o irmão é inelegível no território de jurisdição do Prefeito, salvo se já fosse titular de mandato eletivo e candidato à reeleição.",
+   "o irmão é elegível, pois a inelegibilidade reflexa vale apenas para cargos do Executivo."
+  ],
+  "gabarito": "C",
+  "explicacao": "São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins até o segundo grau (irmão é colateral de segundo grau) do Prefeito, salvo se já titulares de mandato eletivo e candidatos à reeleição (art. 14, §7º).",
+  "fundamento": "Art. 14, §7º, da CF"
+ },
+ {
+  "disciplina": "direitos-humanos",
+  "topico": "incorporação de tratados de direitos humanos",
+  "dificuldade": "medio",
+  "enunciado": "Um tratado internacional de direitos humanos foi ratificado pelo Brasil antes da EC 45/2004 e aprovado pelo Congresso por maioria simples. Segundo o entendimento do STF, esse tratado tem status",
+  "alternativas": [
+   "de lei complementar.",
+   "supralegal: abaixo da Constituição e acima das leis ordinárias.",
+   "de lei ordinária.",
+   "de emenda constitucional."
+  ],
+  "gabarito": "B",
+  "explicacao": "Os tratados de direitos humanos aprovados pelo rito do art. 5º, §3º (dois turnos, três quintos) equivalem a emendas. Os demais, como a Convenção Americana, têm status supralegal (RE 466.343), o que levou à Súmula Vinculante 25, sobre a prisão do depositário infiel.",
+  "fundamento": "Art. 5º, §§2º e 3º, da CF; RE 466.343; Súmula Vinculante 25"
+ },
+ {
+  "disciplina": "direitos-humanos",
+  "topico": "Corte Interamericana",
+  "dificuldade": "medio",
+  "enunciado": "Pedro teve um direito previsto na Convenção Americana violado pelo Estado brasileiro e quer levar o caso diretamente à Corte Interamericana de Direitos Humanos. Sobre o sistema interamericano,",
+  "alternativas": [
+   "somente os Estados-Partes e a Comissão Interamericana podem submeter casos à Corte; Pedro deve peticionar à Comissão.",
+   "o caso só pode ser levado à Corte pelo Ministério Público Federal.",
+   "Pedro deve recorrer primeiro à Corte Internacional de Justiça.",
+   "Pedro pode peticionar diretamente à Corte, sem passar por outro órgão."
+  ],
+  "gabarito": "A",
+  "explicacao": "Qualquer pessoa pode apresentar petições à Comissão Interamericana (art. 44 da Convenção), mas só os Estados-Partes e a Comissão têm direito de submeter casos à decisão da Corte (art. 61).",
+  "fundamento": "Arts. 44 e 61 da Convenção Americana sobre Direitos Humanos"
+ },
+ {
+  "disciplina": "internacional",
+  "topico": "homologação de sentença estrangeira",
+  "dificuldade": "facil",
+  "enunciado": "Maria obteve divórcio litigioso na Argentina e quer que a sentença produza efeitos no Brasil, inclusive quanto à partilha de bens. A competência para homologar a sentença estrangeira é",
+  "alternativas": [
+   "do Supremo Tribunal Federal.",
+   "do juízo de família do domicílio de Maria.",
+   "de qualquer juiz federal de primeira instância.",
+   "do Superior Tribunal de Justiça."
+  ],
+  "gabarito": "D",
+  "explicacao": "Desde a EC 45/2004, compete ao STJ homologar sentenças estrangeiras e conceder exequatur às cartas rogatórias (art. 105, I, i). A execução, depois, cabe aos juízes federais (art. 109, X). O divórcio consensual simples dispensa homologação (art. 961, §5º, do CPC), o que não é o caso.",
+  "fundamento": "Art. 105, I, i, da CF; arts. 960 a 965 do CPC"
+ },
+ {
+  "disciplina": "internacional",
+  "topico": "LINDB e conflito de leis",
+  "dificuldade": "medio",
+  "enunciado": "Um cidadão francês domiciliado no Brasil discute, em processo no Brasil, sua capacidade civil. Segundo a Lei de Introdução às Normas do Direito Brasileiro, aplica-se a lei",
+  "alternativas": [
+   "que for mais favorável ao interessado.",
+   "da nacionalidade do interessado, ou seja, a lei francesa.",
+   "do país em que a pessoa for domiciliada, ou seja, a lei brasileira.",
+   "do lugar onde o contrato foi celebrado."
+  ],
+  "gabarito": "C",
+  "explicacao": "A lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família (art. 7º da LINDB). O Brasil adota o critério do domicílio, não o da nacionalidade.",
+  "fundamento": "Art. 7º do Decreto-Lei 4.657/42 (LINDB)"
+ },
+ {
+  "disciplina": "financeiro",
+  "topico": "orçamento público (PPA, LDO, LOA)",
+  "dificuldade": "medio",
+  "enunciado": "O projeto de lei orçamentária anual de um estado incluiu dispositivo que altera o regime jurídico dos servidores públicos. À luz da Constituição, o dispositivo",
+  "alternativas": [
+   "é válido, porque a LOA pode tratar de qualquer matéria financeira.",
+   "viola o princípio da exclusividade: a LOA não pode conter dispositivo estranho à previsão da receita e à fixação da despesa.",
+   "viola apenas o princípio da anualidade.",
+   "é válido, desde que aprovado por maioria absoluta."
+  ],
+  "gabarito": "B",
+  "explicacao": "Pelo princípio da exclusividade (art. 165, §8º), a lei orçamentária não conterá dispositivo estranho à previsão da receita e à fixação da despesa. As únicas ressalvas são a autorização para créditos suplementares e para operações de crédito, ainda que por antecipação de receita.",
+  "fundamento": "Art. 165, §8º, da CF"
+ },
+ {
+  "disciplina": "financeiro",
+  "topico": "precatórios",
+  "dificuldade": "medio",
+  "enunciado": "José, de 68 anos, é titular de precatório de natureza alimentar contra o estado. Segundo a Constituição, ele",
+  "alternativas": [
+   "tem preferência sobre todos os demais débitos, até o valor equivalente ao triplo do fixado em lei para as requisições de pequeno valor.",
+   "só tem preferência se for portador de doença grave.",
+   "recebe o valor integral do precatório imediatamente, sem limite.",
+   "não tem preferência alguma, pois os precatórios seguem estritamente a ordem cronológica."
+  ],
+  "gabarito": "A",
+  "explicacao": "Os débitos alimentares cujos titulares tenham 60 anos ou mais, sejam portadores de doença grave ou pessoas com deficiência são pagos com preferência sobre todos os demais, até o triplo do valor fixado para RPV; o restante segue a ordem cronológica (art. 100, §2º).",
+  "fundamento": "Art. 100, §§1º e 2º, da CF"
+ },
+ {
+  "disciplina": "tributario",
+  "topico": "limitações ao poder de tributar",
+  "dificuldade": "medio",
+  "enunciado": "Lei federal publicada em 20 de dezembro majorou as alíquotas do Imposto de Renda da pessoa física. Quanto ao momento em que a majoração pode ser exigida,",
+  "alternativas": [
+   "somente depois de noventa dias da publicação.",
+   "imediatamente, pois o IR é exceção às duas anterioridades.",
+   "somente no exercício seguinte e depois de noventa dias.",
+   "a partir de 1º de janeiro do ano seguinte, porque o IR é exceção apenas à anterioridade nonagesimal."
+  ],
+  "gabarito": "D",
+  "explicacao": "O IR deve respeitar a anterioridade do exercício (art. 150, III, b), mas é exceção à noventena (art. 150, §1º). Assim, a majoração publicada em dezembro já pode ser exigida em 1º de janeiro.",
+  "fundamento": "Art. 150, III, b e c, e §1º, da CF"
+ },
+ {
+  "disciplina": "tributario",
+  "topico": "imunidades tributárias",
+  "dificuldade": "medio",
+  "enunciado": "Uma empresa importa leitores de livros digitais (e-readers) cuja única função é armazenar e exibir livros eletrônicos. O Fisco exige os impostos de importação. Segundo o STF,",
+  "alternativas": [
+   "a imunidade dos livros alcança apenas o papel destinado à impressão.",
+   "a imunidade alcança qualquer aparelho eletrônico, como tablets e celulares.",
+   "a imunidade alcança o livro eletrônico e os suportes exclusivamente utilizados para fixá-lo, como os leitores de livros eletrônicos.",
+   "a imunidade não alcança livros digitais, só os impressos."
+  ],
+  "gabarito": "C",
+  "explicacao": "No RE 330.817 (Tema 593), o STF decidiu que a imunidade do art. 150, VI, d, alcança o livro eletrônico e os suportes exclusivamente utilizados para fixá-lo, como os e-readers. Aparelhos multifuncionais, como tablets, não estão abrangidos.",
+  "fundamento": "Art. 150, VI, d, da CF; RE 330.817; Súmula Vinculante 57"
+ },
+ {
+  "disciplina": "tributario",
+  "topico": "crédito tributário: constituição e lançamento",
+  "dificuldade": "dificil",
+  "enunciado": "Em tributo sujeito a lançamento por homologação, o contribuinte não declarou nem pagou nada referente ao fato gerador ocorrido em março de 2020. Segundo o STJ, o prazo decadencial para o Fisco lançar de ofício conta-se",
+  "alternativas": [
+   "da data do fato gerador, nos termos do art. 150, §4º, do CTN.",
+   "do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido efetuado, nos termos do art. 173, I, do CTN.",
+   "da data em que o Fisco tomou conhecimento da falta de pagamento.",
+   "da data da inscrição em dívida ativa."
+  ],
+  "gabarito": "B",
+  "explicacao": "Quando não há declaração nem pagamento, não há o que homologar, e o prazo decadencial segue o art. 173, I, do CTN (Súmula 555 do STJ). O art. 150, §4º, só se aplica quando houve pagamento antecipado sem dolo, fraude ou simulação.",
+  "fundamento": "Arts. 150, §4º, e 173, I, do CTN; Súmula 555 do STJ"
+ },
+ {
+  "disciplina": "tributario",
+  "topico": "responsabilidade tributária",
+  "dificuldade": "medio",
+  "enunciado": "A Fazenda pede o redirecionamento da execução fiscal ao sócio-gerente porque a empresa deixou de funcionar no domicílio fiscal sem comunicar aos órgãos competentes. Segundo o STJ,",
+  "alternativas": [
+   "a dissolução irregular presume-se nesse caso e legitima o redirecionamento ao sócio-gerente.",
+   "o redirecionamento nunca é possível, pois a responsabilidade do sócio é sempre subsidiária à da empresa.",
+   "o mero inadimplemento já autoriza o redirecionamento.",
+   "o redirecionamento depende de prévia condenação criminal do sócio."
+  ],
+  "gabarito": "A",
+  "explicacao": "Presume-se dissolvida irregularmente a empresa que deixa de funcionar no domicílio fiscal sem comunicar aos órgãos competentes, o que legitima o redirecionamento ao sócio-gerente (Súmula 435 do STJ). Já o simples inadimplemento não gera responsabilidade do sócio (Súmula 430).",
+  "fundamento": "Art. 135, III, do CTN; Súmulas 430 e 435 do STJ"
+ },
+ {
+  "disciplina": "tributario",
+  "topico": "suspensão, extinção e exclusão do crédito",
+  "dificuldade": "facil",
+  "enunciado": "Assinale a hipótese que suspende a exigibilidade do crédito tributário, segundo o Código Tributário Nacional.",
+  "alternativas": [
+   "Remissão.",
+   "Compensação.",
+   "Isenção.",
+   "Depósito do seu montante integral."
+  ],
+  "gabarito": "D",
+  "explicacao": "O depósito do montante integral suspende a exigibilidade (art. 151, II). Compensação e remissão extinguem o crédito (art. 156, II e IV); isenção o exclui (art. 175, I).",
+  "fundamento": "Arts. 151, 156 e 175 do CTN"
+ },
+ {
+  "disciplina": "administrativo",
+  "topico": "responsabilidade civil do Estado",
+  "dificuldade": "medio",
+  "enunciado": "Uma viatura do município, dirigida por servidor em serviço, atingiu o carro de Bruno. Bruno quer ajuizar a ação de indenização diretamente contra o motorista. Segundo o STF,",
+  "alternativas": [
+   "Bruno deve processar o servidor e o município em litisconsórcio necessário.",
+   "a responsabilidade do município é subjetiva, e Bruno precisa provar a culpa do servidor.",
+   "a ação deve ser proposta contra o município, assegurado o direito de regresso contra o servidor em caso de dolo ou culpa.",
+   "Bruno pode escolher entre processar o município ou o servidor."
+  ],
+  "gabarito": "C",
+  "explicacao": "No Tema 940, o STF fixou que a ação deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, e não contra o agente (teoria da dupla garantia), assegurado o regresso em caso de dolo ou culpa (art. 37, §6º).",
+  "fundamento": "Art. 37, §6º, da CF; RE 1.027.633 (Tema 940)"
+ },
+ {
+  "disciplina": "administrativo",
+  "topico": "licitações (Lei 14.133/2021)",
+  "dificuldade": "facil",
+  "enunciado": "Um município quer contratar solução inovadora e realizar conversas com licitantes previamente selecionados para desenvolver alternativas, antes da apresentação das propostas finais. A modalidade adequada na Lei 14.133/2021 é",
+  "alternativas": [
+   "convite.",
+   "diálogo competitivo.",
+   "tomada de preços.",
+   "concurso."
+  ],
+  "gabarito": "B",
+  "explicacao": "O diálogo competitivo (art. 6º, XLII, e art. 32) serve a esse fim. As modalidades da Lei 14.133 são pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28); tomada de preços e convite deixaram de existir.",
+  "fundamento": "Arts. 28 e 32 da Lei 14.133/2021"
+ },
+ {
+  "disciplina": "administrativo",
+  "topico": "improbidade administrativa",
+  "dificuldade": "medio",
+  "enunciado": "Um servidor causou prejuízo ao erário por negligência, sem intenção de lesar a Administração. Após a Lei 14.230/2021, é correto afirmar que",
+  "alternativas": [
+   "não há ato de improbidade, porque a lei passou a exigir dolo para todas as modalidades.",
+   "ele responde por improbidade culposa, com as mesmas sanções da dolosa.",
+   "ele responde por improbidade, mas só com multa.",
+   "a culpa grave continua configurando improbidade que causa lesão ao erário."
+  ],
+  "gabarito": "A",
+  "explicacao": "Com a Lei 14.230/2021, só são atos de improbidade as condutas dolosas (art. 1º, §§1º e 2º, da Lei 8.429/92). A modalidade culposa foi extinta, o que não afasta eventual responsabilidade civil ou disciplinar do servidor.",
+  "fundamento": "Art. 1º, §§1º a 3º, e art. 10 da Lei 8.429/92 (redação da Lei 14.230/2021)"
+ },
+ {
+  "disciplina": "administrativo",
+  "topico": "atos administrativos",
+  "dificuldade": "medio",
+  "enunciado": "Há seis anos, a Administração Federal concedeu, por erro de interpretação da lei, uma vantagem a servidora que agiu de boa-fé. Agora, quer anular o ato. Segundo a Lei 9.784/99,",
+  "alternativas": [
+   "a anulação depende de decisão judicial.",
+   "a Administração pode anular a qualquer tempo, pois ato ilegal não gera direito.",
+   "a Administração deve revogar o ato, com efeitos retroativos.",
+   "o direito de anular decaiu, porque se passaram mais de cinco anos e não houve má-fé."
+  ],
+  "gabarito": "D",
+  "explicacao": "O direito da Administração de anular atos de que decorram efeitos favoráveis aos destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé (art. 54 da Lei 9.784/99).",
+  "fundamento": "Art. 54 da Lei 9.784/99; Súmula 473 do STF"
+ },
+ {
+  "disciplina": "administrativo",
+  "topico": "servidores públicos",
+  "dificuldade": "facil",
+  "enunciado": "Sobre a estabilidade do servidor público nomeado para cargo de provimento efetivo em virtude de concurso, a Constituição dispõe que ela é adquirida",
+  "alternativas": [
+   "após três anos, independentemente de avaliação.",
+   "após dois anos de efetivo exercício.",
+   "após três anos de efetivo exercício, sendo obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade.",
+   "no momento da posse."
+  ],
+  "gabarito": "C",
+  "explicacao": "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo efetivo em virtude de concurso (art. 41), sendo condição a avaliação especial de desempenho (art. 41, §4º).",
+  "fundamento": "Art. 41, caput e §4º, da CF"
+ },
+ {
+  "disciplina": "ambiental",
+  "topico": "responsabilidade ambiental (civil, penal e administrativa)",
+  "dificuldade": "medio",
+  "enunciado": "Roberto comprou uma fazenda e descobriu que o antigo dono havia desmatado área de reserva legal. Ele foi acionado para recompor a área e alegou que não causou o dano. Segundo o STJ,",
+  "alternativas": [
+   "Roberto responde apenas se o desmatamento tiver ocorrido há menos de cinco anos.",
+   "as obrigações ambientais têm natureza propter rem, e podem ser cobradas do proprietário ou possuidor atual, ou dos anteriores, à escolha do credor.",
+   "Roberto só responde se ficar provada sua culpa.",
+   "a obrigação é só do antigo proprietário, autor do desmatamento."
+  ],
+  "gabarito": "B",
+  "explicacao": "As obrigações ambientais acompanham o bem (propter rem) e podem ser exigidas do proprietário ou possuidor atual ou dos anteriores, à escolha do credor (Súmula 623 do STJ; art. 2º, §2º, do Código Florestal). A responsabilidade civil ambiental é objetiva e a pretensão de reparação é imprescritível (Tema 999 do STF).",
+  "fundamento": "Súmula 623 do STJ; art. 2º, §2º, da Lei 12.651/2012; art. 14, §1º, da Lei 6.938/81"
+ },
+ {
+  "disciplina": "ambiental",
+  "topico": "licenciamento ambiental",
+  "dificuldade": "medio",
+  "enunciado": "Um empreendimento de impacto local obteve licença ambiental do município. O órgão estadual exige que o empreendedor também obtenha licença estadual. Segundo a Lei Complementar 140/2011,",
+  "alternativas": [
+   "os empreendimentos e atividades são licenciados por um único ente federativo.",
+   "os empreendimentos devem ser licenciados pelos três entes federativos.",
+   "o licenciamento é sempre de competência da União.",
+   "a licença municipal só vale se confirmada pelo estado."
+  ],
+  "gabarito": "A",
+  "explicacao": "A LC 140/2011 determina que os empreendimentos e atividades são licenciados ou autorizados por um único ente federativo (art. 13). Os demais podem se manifestar de forma não vinculante no processo.",
+  "fundamento": "Art. 13 da Lei Complementar 140/2011"
+ }
+]

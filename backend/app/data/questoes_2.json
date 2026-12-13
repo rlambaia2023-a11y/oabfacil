@@ -1,0 +1,662 @@
+[
+ {
+  "disciplina": "civil",
+  "topico": "prescrição e decadência",
+  "dificuldade": "facil",
+  "enunciado": "Fernanda teve o carro danificado por um vizinho em uma manobra imprudente, sem relação de consumo entre eles. Ela quer saber o prazo para ajuizar a ação de reparação civil. Pelo Código Civil, a pretensão prescreve em",
+  "alternativas": [
+   "um ano.",
+   "cinco anos.",
+   "dez anos.",
+   "três anos."
+  ],
+  "gabarito": "D",
+  "explicacao": "Prescreve em três anos a pretensão de reparação civil (art. 206, §3º, V). O prazo geral de dez anos (art. 205) só se aplica quando a lei não fixar prazo menor.",
+  "fundamento": "Art. 206, §3º, V, do Código Civil"
+ },
+ {
+  "disciplina": "civil",
+  "topico": "parte geral: pessoas e capacidade",
+  "dificuldade": "medio",
+  "enunciado": "Sobre a capacidade civil depois do Estatuto da Pessoa com Deficiência (Lei 13.146/2015), assinale a afirmativa correta.",
+  "alternativas": [
+   "A pessoa com deficiência mental é absolutamente incapaz.",
+   "Os pródigos são absolutamente incapazes.",
+   "São absolutamente incapazes apenas os menores de 16 anos.",
+   "Os ébrios habituais são absolutamente incapazes."
+  ],
+  "gabarito": "C",
+  "explicacao": "Após a Lei 13.146/2015, o art. 3º do Código Civil considera absolutamente incapazes apenas os menores de 16 anos. Ébrios habituais, viciados em tóxico, pródigos e quem, por causa transitória ou permanente, não puder exprimir sua vontade são relativamente incapazes (art. 4º). A deficiência, por si só, não afeta a plena capacidade civil (art. 6º do Estatuto).",
+  "fundamento": "Arts. 3º e 4º do Código Civil; art. 6º da Lei 13.146/2015"
+ },
+ {
+  "disciplina": "civil",
+  "topico": "família: casamento, união estável e regimes de bens",
+  "dificuldade": "facil",
+  "enunciado": "Alice e Bruno viveram em união estável por oito anos, sem contrato escrito. Na dissolução, discute-se o regime de bens aplicável. Segundo o Código Civil,",
+  "alternativas": [
+   "aplica-se a separação total de bens.",
+   "aplica-se, no que couber, o regime da comunhão parcial de bens.",
+   "aplica-se a comunhão universal de bens.",
+   "não há regime de bens na união estável."
+  ],
+  "gabarito": "B",
+  "explicacao": "Na união estável, salvo contrato escrito entre os companheiros, aplica-se às relações patrimoniais, no que couber, o regime da comunhão parcial (art. 1.725).",
+  "fundamento": "Art. 1.725 do Código Civil"
+ },
+ {
+  "disciplina": "civil",
+  "topico": "usucapião",
+  "dificuldade": "medio",
+  "enunciado": "Sônia mora há cinco anos, sem oposição e como se fosse dona, em um imóvel urbano de 200 m², utilizando-o para moradia de sua família. Ela não é proprietária de outro imóvel. Sobre a situação,",
+  "alternativas": [
+   "Sônia preenche os requisitos da usucapião especial urbana.",
+   "Sônia só poderá usucapir após quinze anos de posse.",
+   "a usucapião depende de justo título e boa-fé, que Sônia não tem.",
+   "imóveis urbanos só podem ser usucapidos se tiverem até 125 m²."
+  ],
+  "gabarito": "A",
+  "explicacao": "A usucapião especial urbana exige área urbana de até 250 m², posse por cinco anos ininterruptos e sem oposição, utilização para moradia e que o possuidor não seja proprietário de outro imóvel (art. 183 da CF; art. 1.240 do CC). Não exige justo título nem boa-fé.",
+  "fundamento": "Art. 183 da CF; art. 1.240 do Código Civil"
+ },
+ {
+  "disciplina": "civil",
+  "topico": "sucessões: herança, testamento e partilha",
+  "dificuldade": "dificil",
+  "enunciado": "Ricardo, casado com Lia no regime da comunhão parcial, faleceu deixando dois filhos e apenas bens adquiridos onerosamente durante o casamento. Não há testamento. Segundo o Código Civil e o STJ,",
+  "alternativas": [
+   "Lia recebe a meação e ainda concorre com os filhos na herança de todos os bens.",
+   "Lia não recebe nada, porque há descendentes.",
+   "Lia fica com todos os bens, por ser cônjuge sobrevivente.",
+   "Lia recebe a meação, e a herança (a outra metade) cabe aos filhos, sem concorrência de Lia, já que não há bens particulares."
+  ],
+  "gabarito": "D",
+  "explicacao": "No regime da comunhão parcial, o cônjuge concorre com os descendentes apenas quanto aos bens particulares do falecido (art. 1.829, I; REsp 1.368.123). Sem bens particulares, Lia fica com a meação, que é dela por direito próprio, e a herança vai para os filhos.",
+  "fundamento": "Art. 1.829, I, do Código Civil; REsp 1.368.123/SP"
+ },
+ {
+  "disciplina": "civil",
+  "topico": "responsabilidade civil",
+  "dificuldade": "medio",
+  "enunciado": "Tiago, de 15 anos, que mora com os pais, quebrou a vitrine de uma loja ao brincar com uma bola. A loja quer ser indenizada. Segundo o Código Civil,",
+  "alternativas": [
+   "ninguém responde, porque Tiago é incapaz.",
+   "os pais só respondem se ficar provado que falharam na vigilância.",
+   "os pais respondem objetivamente, independentemente de culpa, pelos atos do filho menor que esteja sob sua autoridade e companhia.",
+   "só Tiago responde, com seus bens."
+  ],
+  "gabarito": "C",
+  "explicacao": "Os pais respondem pelos filhos menores que estiverem sob sua autoridade e em sua companhia (art. 932, I), ainda que não haja culpa de sua parte (art. 933). O incapaz responde apenas subsidiariamente e de forma equitativa (art. 928).",
+  "fundamento": "Arts. 928, 932, I, e 933 do Código Civil"
+ },
+ {
+  "disciplina": "eca",
+  "topico": "ato infracional e medidas socioeducativas",
+  "dificuldade": "facil",
+  "enunciado": "Um adolescente recebeu medida socioeducativa de internação. Sobre essa medida, o ECA estabelece que",
+  "alternativas": [
+   "deve ser reavaliada anualmente e dura no mínimo dois anos.",
+   "não comporta prazo determinado, sua manutenção deve ser reavaliada no máximo a cada seis meses e o período máximo não pode exceder três anos.",
+   "tem prazo determinado na sentença, de até cinco anos.",
+   "pode durar até o adolescente completar 25 anos."
+  ],
+  "gabarito": "B",
+  "explicacao": "A internação não comporta prazo determinado, deve ser reavaliada no máximo a cada seis meses e não pode exceder três anos; a liberação é compulsória aos 21 anos (art. 121, §§2º, 3º e 5º).",
+  "fundamento": "Art. 121 da Lei 8.069/90"
+ },
+ {
+  "disciplina": "eca",
+  "topico": "adoção e família substituta",
+  "dificuldade": "facil",
+  "enunciado": "Após a morte dos pais de Davi, de 6 anos, seus avós maternos, que já cuidam dele, querem adotá-lo. Segundo o ECA,",
+  "alternativas": [
+   "não podem adotar os ascendentes e os irmãos do adotando; os avós podem pedir a guarda ou a tutela.",
+   "a adoção é possível se o Ministério Público concordar.",
+   "só a avó pode adotar, pois a adoção por casal de idosos é vedada.",
+   "a adoção é possível, pois os avós são os parentes mais próximos."
+  ],
+  "gabarito": "A",
+  "explicacao": "Não podem adotar os ascendentes e os irmãos do adotando (art. 42, §1º, do ECA). Os avós podem buscar a guarda ou a tutela, formas de colocação em família substituta (art. 28).",
+  "fundamento": "Arts. 28 e 42, §1º, da Lei 8.069/90"
+ },
+ {
+  "disciplina": "consumidor",
+  "topico": "direito de arrependimento",
+  "dificuldade": "facil",
+  "enunciado": "Clara comprou um fone de ouvido por um aplicativo de compras e, ao recebê-lo, desistiu da compra, embora o produto não tivesse defeito. Pelo CDC,",
+  "alternativas": [
+   "ela não pode desistir, porque o produto não tem vício.",
+   "ela pode desistir em 30 dias, pagando multa de 10%.",
+   "ela só pode trocar o produto por outro da mesma loja.",
+   "ela pode desistir no prazo de 7 dias, contados da assinatura do contrato ou do recebimento do produto, com devolução dos valores pagos."
+  ],
+  "gabarito": "D",
+  "explicacao": "Na contratação fora do estabelecimento comercial, como pela internet, o consumidor pode desistir em 7 dias, contados da assinatura ou do recebimento do produto, com devolução imediata e corrigida dos valores pagos (art. 49).",
+  "fundamento": "Art. 49 do CDC"
+ },
+ {
+  "disciplina": "consumidor",
+  "topico": "vício do produto e do serviço",
+  "dificuldade": "medio",
+  "enunciado": "Pedro comprou uma geladeira nova que, dois meses depois, apresentou um amassado visível na porta que não tinha percebido na entrega (vício aparente). Pelo CDC, o prazo para reclamar do vício aparente em produto durável é de",
+  "alternativas": [
+   "30 dias, contados da compra.",
+   "90 dias, contados do momento em que o vício ficar evidenciado.",
+   "90 dias, contados da entrega efetiva do produto.",
+   "cinco anos, contados da compra."
+  ],
+  "gabarito": "C",
+  "explicacao": "O direito de reclamar por vícios aparentes caduca em 30 dias para produtos não duráveis e em 90 dias para duráveis, contados da entrega efetiva (art. 26, II e §1º). A contagem a partir de quando o vício se evidencia vale para o vício oculto (§3º). Cinco anos é o prazo prescricional do fato do produto (art. 27).",
+  "fundamento": "Arts. 26 e 27 do CDC"
+ },
+ {
+  "disciplina": "empresarial",
+  "topico": "sociedades limitadas",
+  "dificuldade": "facil",
+  "enunciado": "Ana e Beto constituíram uma sociedade limitada com capital de R$ 100 mil. Ana integralizou sua parte; Beto ainda não. Sobre a responsabilidade dos sócios,",
+  "alternativas": [
+   "os sócios respondem sempre de forma subsidiária e ilimitada.",
+   "a responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital social.",
+   "cada sócio responde ilimitadamente pelas dívidas da sociedade.",
+   "Ana não tem nenhuma responsabilidade pelo capital não integralizado por Beto."
+  ],
+  "gabarito": "B",
+  "explicacao": "Na limitada, a responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital social (art. 1.052).",
+  "fundamento": "Art. 1.052 do Código Civil"
+ },
+ {
+  "disciplina": "empresarial",
+  "topico": "títulos de crédito",
+  "dificuldade": "medio",
+  "enunciado": "João recebeu cheque emitido na mesma praça de pagamento. Sobre os prazos da Lei do Cheque, é correto afirmar que",
+  "alternativas": [
+   "o prazo de apresentação é de 30 dias e a ação de execução prescreve em 6 meses, contados do fim do prazo de apresentação.",
+   "o prazo de apresentação é de 60 dias e a execução prescreve em 3 anos.",
+   "o prazo de apresentação é de 30 dias e a execução prescreve em 1 ano.",
+   "o cheque pode ser apresentado a qualquer tempo e a execução prescreve em 5 anos."
+  ],
+  "gabarito": "A",
+  "explicacao": "O cheque deve ser apresentado em 30 dias quando emitido no lugar onde houver de ser pago, e em 60 dias quando emitido em outro lugar (art. 33). A ação de execução prescreve em 6 meses contados do fim do prazo de apresentação (art. 59).",
+  "fundamento": "Arts. 33 e 59 da Lei 7.357/85"
+ },
+ {
+  "disciplina": "empresarial",
+  "topico": "recuperação judicial e extrajudicial",
+  "dificuldade": "medio",
+  "enunciado": "Uma sociedade empresária registrada há um ano e meio, em dificuldade financeira, quer pedir recuperação judicial. Pela Lei 11.101/2005,",
+  "alternativas": [
+   "ela pode pedir, pois não há tempo mínimo de atividade.",
+   "ela só pode pedir recuperação extrajudicial.",
+   "ela precisa estar em atividade há pelo menos cinco anos.",
+   "ela não preenche o requisito de exercer regularmente suas atividades há mais de dois anos."
+  ],
+  "gabarito": "D",
+  "explicacao": "Pode requerer recuperação judicial o devedor que, no momento do pedido, exerça regularmente suas atividades há mais de dois anos, além dos demais requisitos (art. 48). O requisito também vale para a recuperação extrajudicial (art. 161).",
+  "fundamento": "Arts. 48 e 161 da Lei 11.101/2005"
+ },
+ {
+  "disciplina": "empresarial",
+  "topico": "falência",
+  "dificuldade": "dificil",
+  "enunciado": "Na falência de uma empresa, há créditos trabalhistas, créditos com garantia real, créditos tributários e quirografários. Pela ordem de classificação dos créditos concursais, devem ser pagos em primeiro lugar",
+  "alternativas": [
+   "os créditos quirografários.",
+   "os créditos tributários.",
+   "os créditos derivados da legislação trabalhista, limitados a 150 salários mínimos por credor, e os decorrentes de acidente de trabalho.",
+   "os créditos com garantia real, até o limite do valor do bem gravado."
+  ],
+  "gabarito": "C",
+  "explicacao": "Pelo art. 83 da Lei 11.101/2005, a ordem dos créditos concursais começa pelos trabalhistas, limitados a 150 salários mínimos por credor, e pelos de acidente de trabalho; depois vêm os com garantia real, até o valor do bem; em seguida os tributários e, depois, os quirografários. Os extraconcursais (art. 84) são pagos antes de todos.",
+  "fundamento": "Arts. 83 e 84 da Lei 11.101/2005"
+ },
+ {
+  "disciplina": "processo-civil",
+  "topico": "prazos processuais",
+  "dificuldade": "facil",
+  "enunciado": "Citado em ação de procedimento comum, o réu quer saber o prazo para contestar, já que a audiência de conciliação terminou sem acordo. Pelo CPC,",
+  "alternativas": [
+   "10 dias corridos, a partir da citação.",
+   "15 dias úteis, a partir da audiência de conciliação ou mediação.",
+   "30 dias úteis, a partir da audiência.",
+   "15 dias corridos, a partir da juntada do mandado."
+  ],
+  "gabarito": "B",
+  "explicacao": "O réu pode contestar em 15 dias, contados, em regra, da audiência de conciliação ou mediação em que não houve acordo (art. 335, I). Na contagem de prazo em dias, computam-se somente os dias úteis (art. 219).",
+  "fundamento": "Arts. 219 e 335 do CPC"
+ },
+ {
+  "disciplina": "processo-civil",
+  "topico": "recursos (apelação, agravo, embargos)",
+  "dificuldade": "medio",
+  "enunciado": "Uma sentença julgou procedente ação de cobrança e, na mesma decisão, confirmou tutela provisória antes concedida. O réu apelou. Sobre os efeitos da apelação,",
+  "alternativas": [
+   "começa a produzir efeitos imediatamente, após a publicação, a sentença que confirma, concede ou revoga tutela provisória.",
+   "o efeito suspensivo depende sempre de caução.",
+   "a apelação tem efeito suspensivo em todos os casos.",
+   "a apelação nunca tem efeito suspensivo no CPC de 2015."
+  ],
+  "gabarito": "A",
+  "explicacao": "Em regra, a apelação tem efeito suspensivo (art. 1.012), mas a sentença que confirma, concede ou revoga tutela provisória produz efeitos imediatamente (art. 1.012, §1º, V). O apelante pode pedir efeito suspensivo ao tribunal (§§3º e 4º).",
+  "fundamento": "Art. 1.012 do CPC"
+ },
+ {
+  "disciplina": "processo-civil",
+  "topico": "recursos (apelação, agravo, embargos)",
+  "dificuldade": "dificil",
+  "enunciado": "O juiz negou o pedido de reconhecimento de incompetência feito em contestação. A parte quer recorrer de imediato, porque o processo seguirá em juízo que considera incompetente. Segundo o STJ,",
+  "alternativas": [
+   "não cabe agravo de instrumento, pois a hipótese não está no rol do art. 1.015, sem exceções.",
+   "cabe mandado de segurança, e nunca agravo.",
+   "cabe agravo interno contra qualquer decisão interlocutória.",
+   "o rol do art. 1.015 é de taxatividade mitigada: cabe agravo de instrumento quando há urgência decorrente da inutilidade do julgamento da questão na apelação."
+  ],
+  "gabarito": "D",
+  "explicacao": "No Tema 988, o STJ fixou que o rol do art. 1.015 é de taxatividade mitigada, admitindo agravo de instrumento quando verificada urgência decorrente da inutilidade do julgamento da questão no recurso de apelação. A decisão sobre competência é o exemplo clássico.",
+  "fundamento": "Art. 1.015 do CPC; REsp 1.704.520 (Tema 988 do STJ)"
+ },
+ {
+  "disciplina": "processo-civil",
+  "topico": "tutela provisória",
+  "dificuldade": "medio",
+  "enunciado": "Foi concedida tutela antecipada requerida em caráter antecedente, e o réu, intimado, não interpôs recurso. Pelo CPC,",
+  "alternativas": [
+   "o processo segue obrigatoriamente até a sentença de mérito.",
+   "a tutela perde a eficácia automaticamente.",
+   "a tutela torna-se estável e o processo é extinto, podendo as partes ajuizar ação para revê-la em até dois anos.",
+   "a decisão faz coisa julgada material imediatamente."
+  ],
+  "gabarito": "C",
+  "explicacao": "A tutela antecipada antecedente torna-se estável se contra ela não for interposto recurso, e o processo é extinto (art. 304, caput e §1º). Qualquer parte pode propor ação para rever, reformar ou invalidar a tutela no prazo de dois anos (§§2º e 5º). A estabilidade não se confunde com coisa julgada (§6º).",
+  "fundamento": "Art. 304 do CPC"
+ },
+ {
+  "disciplina": "processo-civil",
+  "topico": "recursos (apelação, agravo, embargos)",
+  "dificuldade": "facil",
+  "enunciado": "Contra uma sentença omissa, a parte opôs embargos de declaração. Sobre o efeito desses embargos no prazo da apelação,",
+  "alternativas": [
+   "os embargos suspendem o prazo, que volta a correr pelo saldo restante.",
+   "os embargos interrompem o prazo para a interposição de recurso.",
+   "os embargos interrompem o prazo apenas para a parte que os opôs.",
+   "os embargos não afetam o prazo da apelação."
+  ],
+  "gabarito": "B",
+  "explicacao": "Os embargos de declaração não têm efeito suspensivo e interrompem o prazo para a interposição de recurso (art. 1.026), para ambas as partes. Depois do julgamento, o prazo recomeça por inteiro.",
+  "fundamento": "Art. 1.026 do CPC"
+ },
+ {
+  "disciplina": "processo-civil",
+  "topico": "cumprimento de sentença",
+  "dificuldade": "facil",
+  "enunciado": "Em cumprimento de sentença que condenou o réu a pagar quantia certa, o executado foi intimado para pagar. Se não pagar no prazo legal,",
+  "alternativas": [
+   "o débito será acrescido de multa de 10% e de honorários advocatícios de 10%.",
+   "o débito será acrescido de multa diária.",
+   "o juiz decretará a prisão civil do devedor.",
+   "o débito será acrescido apenas de multa de 20%."
+  ],
+  "gabarito": "A",
+  "explicacao": "O executado é intimado para pagar em 15 dias; não ocorrendo o pagamento voluntário, o débito é acrescido de multa de 10% e de honorários advocatícios de 10% (art. 523, §1º).",
+  "fundamento": "Art. 523 do CPC"
+ },
+ {
+  "disciplina": "penal",
+  "topico": "excludentes de ilicitude",
+  "dificuldade": "facil",
+  "enunciado": "Jorge foi atacado com uma faca por Rui e, para se defender, desferiu um golpe de bastão que fez Rui largar a arma, cessando a agressão. Jorge agiu em",
+  "alternativas": [
+   "estado de necessidade.",
+   "estrito cumprimento de dever legal.",
+   "exercício regular de direito.",
+   "legítima defesa, pois repeliu injusta agressão atual, usando moderadamente os meios necessários."
+  ],
+  "gabarito": "D",
+  "explicacao": "Age em legítima defesa quem, usando moderadamente dos meios necessários, repele injusta agressão, atual ou iminente, a direito seu ou de outrem (art. 25). O estado de necessidade pressupõe perigo atual não provocado por agressão humana injusta (art. 24).",
+  "fundamento": "Arts. 23, 24 e 25 do Código Penal"
+ },
+ {
+  "disciplina": "penal",
+  "topico": "tentativa e consumação",
+  "dificuldade": "medio",
+  "enunciado": "Lívia colocou veneno no café do marido. Arrependida, antes que ele morresse, levou-o ao hospital, onde foi salvo, mas ficou com lesões leves. Lívia responde",
+  "alternativas": [
+   "por homicídio consumado, com redução de pena.",
+   "por nenhum crime.",
+   "apenas pelos atos já praticados, no caso, lesão corporal, pois houve arrependimento eficaz.",
+   "por tentativa de homicídio."
+  ],
+  "gabarito": "C",
+  "explicacao": "No arrependimento eficaz, o agente, depois de esgotar a execução, impede que o resultado se produza e só responde pelos atos já praticados (art. 15 do CP). Por isso, Lívia responde pelas lesões causadas, e não por tentativa de homicídio.",
+  "fundamento": "Art. 15 do Código Penal"
+ },
+ {
+  "disciplina": "penal",
+  "topico": "penas e dosimetria",
+  "dificuldade": "medio",
+  "enunciado": "Gustavo furtou um notebook e, arrependido, devolveu-o à vítima por vontade própria antes do recebimento da denúncia. Sobre a consequência,",
+  "alternativas": [
+   "extingue-se a punibilidade.",
+   "a pena será reduzida de um a dois terços, por arrependimento posterior.",
+   "não há efeito, pois o crime já se consumou.",
+   "incide apenas uma atenuante genérica."
+  ],
+  "gabarito": "B",
+  "explicacao": "Nos crimes cometidos sem violência ou grave ameaça, reparado o dano ou restituída a coisa até o recebimento da denúncia, por ato voluntário, a pena é reduzida de um a dois terços (art. 16). Depois do recebimento, mas antes do julgamento, a reparação é só atenuante (art. 65, III, b).",
+  "fundamento": "Arts. 16 e 65, III, b, do Código Penal"
+ },
+ {
+  "disciplina": "penal",
+  "topico": "crimes contra o patrimônio",
+  "dificuldade": "facil",
+  "enunciado": "Réu primário furtou um objeto de pequeno valor. Sobre o chamado furto privilegiado, o juiz",
+  "alternativas": [
+   "pode substituir a pena de reclusão pela de detenção, diminuí-la de um a dois terços ou aplicar somente a pena de multa.",
+   "não pode aplicar o benefício se o furto for qualificado, em nenhuma hipótese.",
+   "só pode reduzir a pena em um sexto.",
+   "deve absolver o réu automaticamente."
+  ],
+  "gabarito": "A",
+  "explicacao": "Se o criminoso é primário e de pequeno valor a coisa furtada, o juiz pode substituir a reclusão por detenção, diminuí-la de um a dois terços ou aplicar só multa (art. 155, §2º). O STJ admite o privilégio no furto qualificado se a qualificadora for objetiva (Súmula 511).",
+  "fundamento": "Art. 155, §2º, do Código Penal; Súmula 511 do STJ"
+ },
+ {
+  "disciplina": "penal",
+  "topico": "extinção da punibilidade e prescrição",
+  "dificuldade": "medio",
+  "enunciado": "Bruno tinha 19 anos na data do crime. Na análise da prescrição, o defensor deve lembrar que",
+  "alternativas": [
+   "a idade só importa se Bruno tiver mais de 70 anos na data da sentença.",
+   "a redução só se aplica à prescrição da pretensão executória.",
+   "os prazos são reduzidos de um terço.",
+   "os prazos prescricionais são reduzidos de metade, porque Bruno era menor de 21 anos na data do fato."
+  ],
+  "gabarito": "D",
+  "explicacao": "São reduzidos de metade os prazos de prescrição quando o criminoso era, ao tempo do crime, menor de 21 anos, ou, na data da sentença, maior de 70 anos (art. 115). A redução vale para todas as espécies de prescrição.",
+  "fundamento": "Art. 115 do Código Penal"
+ },
+ {
+  "disciplina": "penal",
+  "topico": "concurso de crimes",
+  "dificuldade": "medio",
+  "enunciado": "Dirigindo com imprudência, Renato atropelou duas pessoas em uma única manobra, ferindo ambas. Trata-se de",
+  "alternativas": [
+   "crime único, sem aumento de pena.",
+   "crime continuado, com aumento de um sexto a dois terços.",
+   "concurso formal, aplicando-se a mais grave das penas, ou uma delas se iguais, aumentada de um sexto até metade.",
+   "concurso material, com soma das penas."
+  ],
+  "gabarito": "C",
+  "explicacao": "Quando o agente, mediante uma só ação ou omissão, pratica dois ou mais crimes, aplica-se a mais grave das penas cabíveis ou, se iguais, só uma delas, aumentada de um sexto até metade (art. 70). Como não houve desígnios autônomos (crime culposo), é concurso formal próprio.",
+  "fundamento": "Art. 70 do Código Penal"
+ },
+ {
+  "disciplina": "processo-penal",
+  "topico": "prisões e medidas cautelares",
+  "dificuldade": "facil",
+  "enunciado": "Durante a instrução, sem requerimento do Ministério Público, do querelante, do assistente ou de representação da autoridade policial, o juiz decretou de ofício a prisão preventiva do réu. A decisão é",
+  "alternativas": [
+   "válida, desde que fundamentada na garantia da ordem pública.",
+   "ilegal, porque após a Lei 13.964/2019 a prisão preventiva não pode ser decretada de ofício.",
+   "válida, pois o juiz pode decretar a preventiva de ofício durante a ação penal.",
+   "ilegal apenas se o crime tiver pena inferior a quatro anos."
+  ],
+  "gabarito": "B",
+  "explicacao": "Com o Pacote Anticrime, o art. 311 do CPP passou a admitir a preventiva somente a requerimento do MP, do querelante ou do assistente, ou por representação da autoridade policial, em qualquer fase. O STJ e o STF entendem vedada a decretação de ofício.",
+  "fundamento": "Arts. 282, §2º, e 311 do CPP (redação da Lei 13.964/2019)"
+ },
+ {
+  "disciplina": "processo-penal",
+  "topico": "acordo de não persecução penal e juiz das garantias",
+  "dificuldade": "medio",
+  "enunciado": "Investigado por estelionato (pena de reclusão de 1 a 5 anos), primário, que confessou formal e circunstancialmente o crime, pergunta se pode fazer acordo de não persecução penal. Pelo CPP,",
+  "alternativas": [
+   "sim, em tese, porque a infração não tem violência ou grave ameaça e a pena mínima é inferior a quatro anos, presentes os demais requisitos.",
+   "não, porque o ANPP só se aplica a contravenções.",
+   "não, porque a pena máxima é superior a quatro anos.",
+   "sim, mas apenas depois do recebimento da denúncia."
+  ],
+  "gabarito": "A",
+  "explicacao": "Cabe ANPP quando o investigado confessar formal e circunstancialmente a infração, praticada sem violência ou grave ameaça e com pena mínima inferior a quatro anos, se não for caso de arquivamento e o acordo for necessário e suficiente (art. 28-A). Importa a pena mínima, não a máxima.",
+  "fundamento": "Art. 28-A do CPP"
+ },
+ {
+  "disciplina": "processo-penal",
+  "topico": "ação penal",
+  "dificuldade": "facil",
+  "enunciado": "Paula foi caluniada em uma rede social e descobriu quem era o autor em 10 de março. Sobre o prazo para oferecer a queixa-crime,",
+  "alternativas": [
+   "não há prazo, pois o crime é de ação pública.",
+   "ela tem 30 dias, contados da data do fato.",
+   "ela tem um ano, contado da data do fato.",
+   "ela tem seis meses, contados do dia em que soube quem é o autor do crime."
+  ],
+  "gabarito": "D",
+  "explicacao": "Salvo disposição em contrário, o ofendido decai do direito de queixa se não o exercer em seis meses, contados do dia em que veio a saber quem é o autor do crime (art. 38 do CPP; art. 103 do CP). É prazo decadencial.",
+  "fundamento": "Art. 38 do CPP; art. 103 do Código Penal"
+ },
+ {
+  "disciplina": "processo-penal",
+  "topico": "procedimento comum e júri",
+  "dificuldade": "medio",
+  "enunciado": "Ao fim da primeira fase do júri, o juiz pronunciou o réu por homicídio qualificado. O recurso cabível contra a decisão de pronúncia é",
+  "alternativas": [
+   "agravo em execução.",
+   "apelação.",
+   "recurso em sentido estrito.",
+   "embargos infringentes."
+  ],
+  "gabarito": "C",
+  "explicacao": "Cabe recurso em sentido estrito contra a decisão que pronunciar o réu (art. 581, IV). Contra a impronúncia e a absolvição sumária, cabe apelação (art. 416).",
+  "fundamento": "Arts. 416 e 581, IV, do CPP"
+ },
+ {
+  "disciplina": "processo-penal",
+  "topico": "recursos (apelação, RESE)",
+  "dificuldade": "facil",
+  "enunciado": "O réu foi condenado pelo juízo singular e quer apelar. Pelo CPP, a apelação deve ser interposta no prazo de",
+  "alternativas": [
+   "15 dias.",
+   "5 dias, com razões em 8 dias.",
+   "10 dias, com razões em 10 dias.",
+   "8 dias, com razões em 5 dias."
+  ],
+  "gabarito": "B",
+  "explicacao": "A apelação é interposta em 5 dias (art. 593), e as razões são oferecidas em 8 dias (art. 600). No JECRIM, o prazo é de 10 dias, com razões na própria petição (art. 82, §1º, da Lei 9.099/95).",
+  "fundamento": "Arts. 593 e 600 do CPP"
+ },
+ {
+  "disciplina": "processo-penal",
+  "topico": "inquérito policial",
+  "dificuldade": "facil",
+  "enunciado": "No âmbito da Justiça Estadual, o investigado está preso preventivamente. Pela regra geral do CPP, o inquérito policial deve terminar em",
+  "alternativas": [
+   "10 dias, contados do dia em que se executar a ordem de prisão.",
+   "30 dias.",
+   "15 dias, prorrogáveis por mais 15.",
+   "90 dias."
+  ],
+  "gabarito": "A",
+  "explicacao": "O inquérito deve terminar em 10 dias se o indiciado estiver preso, e em 30 dias se estiver solto (art. 10 do CPP). Há prazos especiais em leis próprias, como a Lei de Drogas.",
+  "fundamento": "Art. 10 do CPP"
+ },
+ {
+  "disciplina": "previdenciario",
+  "topico": "segurados e dependentes do RGPS",
+  "dificuldade": "medio",
+  "enunciado": "Morreu um segurado do INSS que deixou esposa e mãe, que dependia economicamente dele. Sobre a pensão por morte,",
+  "alternativas": [
+   "a mãe tem preferência por depender economicamente do filho.",
+   "só a mãe tem direito, pois a dependência da esposa precisa ser comprovada.",
+   "a pensão é dividida igualmente entre esposa e mãe.",
+   "a esposa, dependente de primeira classe, exclui a mãe, que é da segunda classe."
+  ],
+  "gabarito": "D",
+  "explicacao": "A existência de dependente de uma classe exclui os das classes seguintes (art. 16, §1º, da Lei 8.213/91). Cônjuge é da primeira classe, com dependência presumida (§4º); os pais são da segunda.",
+  "fundamento": "Art. 16, I, II, §§1º e 4º, da Lei 8.213/91"
+ },
+ {
+  "disciplina": "previdenciario",
+  "topico": "salário-maternidade",
+  "dificuldade": "medio",
+  "enunciado": "Júlia foi contratada com carteira assinada e, três meses depois, deu à luz. O INSS diz que ela não cumpriu carência para o salário-maternidade. Pela Lei 8.213/91,",
+  "alternativas": [
+   "a empregada precisa de 10 contribuições mensais.",
+   "o benefício é pago apenas às seguradas especiais.",
+   "o salário-maternidade da segurada empregada independe de carência.",
+   "a empregada precisa de 12 contribuições mensais."
+  ],
+  "gabarito": "C",
+  "explicacao": "Independe de carência o salário-maternidade das seguradas empregada, trabalhadora avulsa e empregada doméstica (art. 26, VI). A carência de 10 contribuições vale para contribuinte individual, segurada especial e facultativa (art. 25, III).",
+  "fundamento": "Arts. 25, III, e 26, VI, da Lei 8.213/91"
+ },
+ {
+  "disciplina": "trabalho",
+  "topico": "estabilidades provisórias",
+  "dificuldade": "facil",
+  "enunciado": "Carla foi dispensada sem justa causa e, dias depois, descobriu que já estava grávida na data da dispensa. A empresa alega que não sabia da gravidez. Segundo a Constituição e a jurisprudência,",
+  "alternativas": [
+   "Carla tem estabilidade de apenas 120 dias.",
+   "o desconhecimento da gravidez pelo empregador não afasta o direito à estabilidade, que vai da confirmação da gravidez até cinco meses após o parto.",
+   "Carla não tem estabilidade, porque não comunicou a gravidez antes da dispensa.",
+   "a estabilidade depende de a gravidez ter sido confirmada por exame entregue ao empregador."
+  ],
+  "gabarito": "B",
+  "explicacao": "A empregada gestante tem estabilidade desde a confirmação da gravidez até cinco meses após o parto (art. 10, II, b, do ADCT). O desconhecimento do estado gravídico pelo empregador não afasta o direito (Súmula 244, I, do TST; STF, Tema 497).",
+  "fundamento": "Art. 10, II, b, do ADCT; Súmula 244 do TST; RE 629.053 (Tema 497)"
+ },
+ {
+  "disciplina": "trabalho",
+  "topico": "férias",
+  "dificuldade": "facil",
+  "enunciado": "Com a concordância do empregado, a empresa quer dividir as férias de 30 dias. Pela CLT, as férias podem ser usufruídas em até",
+  "alternativas": [
+   "três períodos, sendo um deles não inferior a 14 dias corridos e os demais não inferiores a 5 dias corridos cada um.",
+   "quatro períodos de no mínimo 7 dias.",
+   "dois períodos, sendo um deles de no mínimo 20 dias.",
+   "três períodos de 10 dias cada, obrigatoriamente."
+  ],
+  "gabarito": "A",
+  "explicacao": "Desde que haja concordância do empregado, as férias podem ser usufruídas em até três períodos, um deles com no mínimo 14 dias corridos e os demais com no mínimo 5 dias corridos cada (art. 134, §1º).",
+  "fundamento": "Art. 134, §1º, da CLT"
+ },
+ {
+  "disciplina": "trabalho",
+  "topico": "jornada e horas extras",
+  "dificuldade": "facil",
+  "enunciado": "Lauro gasta 1 hora por dia no transporte fornecido pelo empregador até o local de trabalho, de difícil acesso. Após a reforma trabalhista, esse tempo",
+  "alternativas": [
+   "é computado apenas se não houver transporte público.",
+   "é computado na jornada como hora in itinere.",
+   "é pago como hora extra com adicional de 50%.",
+   "não é computado na jornada de trabalho, por não ser tempo à disposição do empregador."
+  ],
+  "gabarito": "D",
+  "explicacao": "Com a Lei 13.467/2017, o tempo gasto pelo empregado da residência até o posto de trabalho e no retorno, por qualquer meio, inclusive fornecido pelo empregador, não é computado na jornada (art. 58, §2º).",
+  "fundamento": "Art. 58, §2º, da CLT"
+ },
+ {
+  "disciplina": "trabalho",
+  "topico": "jornada e horas extras",
+  "dificuldade": "medio",
+  "enunciado": "Nara trabalha 8 horas por dia, mas tem apenas 30 minutos de intervalo para almoço. Pela CLT após a reforma, ela tem direito a",
+  "alternativas": [
+   "uma hora inteira, com adicional de 50%, de natureza salarial.",
+   "nada, pois o intervalo mínimo é de 30 minutos.",
+   "pagamento apenas do período suprimido (30 minutos), com acréscimo de 50%, de natureza indenizatória.",
+   "pagamento em dobro do intervalo integral."
+  ],
+  "gabarito": "C",
+  "explicacao": "A não concessão ou concessão parcial do intervalo intrajornada implica o pagamento, de natureza indenizatória, apenas do período suprimido, com acréscimo de 50% sobre a hora normal (art. 71, §4º). Para jornada acima de 6 horas, o intervalo mínimo é de 1 hora.",
+  "fundamento": "Art. 71, caput e §4º, da CLT"
+ },
+ {
+  "disciplina": "trabalho",
+  "topico": "rescisão do contrato e verbas",
+  "dificuldade": "medio",
+  "enunciado": "Empregado e empregador decidiram, de comum acordo, extinguir o contrato de trabalho, nos termos do art. 484-A da CLT. Nesse caso, o empregado",
+  "alternativas": [
+   "recebe as verbas integralmente, mas não pode sacar o FGTS.",
+   "recebe pela metade o aviso prévio indenizado e a indenização sobre o FGTS, pode movimentar até 80% do FGTS e não tem direito ao seguro-desemprego.",
+   "não recebe nenhuma verba rescisória.",
+   "recebe todas as verbas da dispensa sem justa causa e o seguro-desemprego."
+  ],
+  "gabarito": "B",
+  "explicacao": "Na extinção por acordo, são devidos pela metade o aviso prévio, se indenizado, e a indenização sobre o FGTS (20%); as demais verbas são integrais. O empregado pode movimentar até 80% do FGTS e não tem direito ao seguro-desemprego (art. 484-A).",
+  "fundamento": "Art. 484-A da CLT"
+ },
+ {
+  "disciplina": "processo-trabalho",
+  "topico": "reclamação trabalhista e rito sumaríssimo",
+  "dificuldade": "facil",
+  "enunciado": "Uma reclamação trabalhista tem valor da causa equivalente a 35 salários mínimos e o reclamado é empresa privada. O procedimento adequado é o",
+  "alternativas": [
+   "sumaríssimo, cabível nas causas de até 40 salários mínimos.",
+   "sumário, de alçada.",
+   "ordinário.",
+   "especial, por ser empresa privada."
+  ],
+  "gabarito": "A",
+  "explicacao": "Os dissídios individuais cujo valor não exceda 40 salários mínimos seguem o rito sumaríssimo (art. 852-A), exceto aqueles em que é parte a Administração Pública direta, autárquica e fundacional. O rito sumário (de alçada) é para causas de até 2 salários mínimos (Lei 5.584/70).",
+  "fundamento": "Art. 852-A da CLT"
+ },
+ {
+  "disciplina": "processo-trabalho",
+  "topico": "recursos trabalhistas e depósito recursal",
+  "dificuldade": "facil",
+  "enunciado": "A sentença trabalhista julgou improcedentes os pedidos do reclamante. O recurso cabível e seu prazo são",
+  "alternativas": [
+   "recurso de revista, em 15 dias.",
+   "agravo de petição, em 8 dias.",
+   "apelação, em 15 dias.",
+   "recurso ordinário, em 8 dias."
+  ],
+  "gabarito": "D",
+  "explicacao": "Cabe recurso ordinário contra as decisões definitivas ou terminativas das Varas, no prazo de 8 dias (art. 895, I). O agravo de petição é usado na execução (art. 897, a) e o recurso de revista é para o TST, contra acórdãos de TRT (art. 896).",
+  "fundamento": "Art. 895, I, da CLT; art. 6º da Lei 5.584/70"
+ },
+ {
+  "disciplina": "processo-trabalho",
+  "topico": "prescrição trabalhista",
+  "dificuldade": "medio",
+  "enunciado": "Marta foi dispensada em 10 de março de 2025 e quer cobrar horas extras de todo o contrato, que durou oito anos. Se ajuizar a ação em 5 de fevereiro de 2027, ela",
+  "alternativas": [
+   "poderá cobrar os créditos de todo o contrato.",
+   "perdeu o direito, pois o prazo é de um ano após a extinção.",
+   "respeitou o prazo de dois anos após a extinção do contrato e poderá cobrar os créditos dos cinco anos anteriores ao ajuizamento da ação.",
+   "poderá cobrar apenas os últimos dois anos."
+  ],
+  "gabarito": "C",
+  "explicacao": "A ação quanto a créditos trabalhistas prescreve em cinco anos, até o limite de dois anos após a extinção do contrato (art. 7º, XXIX, da CF; art. 11 da CLT). A prescrição quinquenal conta-se do ajuizamento da ação (Súmula 308, I, do TST).",
+  "fundamento": "Art. 7º, XXIX, da CF; art. 11 da CLT; Súmula 308 do TST"
+ },
+ {
+  "disciplina": "processo-trabalho",
+  "topico": "audiência e revelia",
+  "dificuldade": "medio",
+  "enunciado": "O preposto da empresa reclamada não compareceu à audiência, mas seu advogado estava presente, com contestação e documentos. Após a reforma trabalhista,",
+  "alternativas": [
+   "a ação é arquivada.",
+   "ainda que ausente o reclamado, presente o advogado, serão aceitos a contestação e os documentos apresentados.",
+   "a contestação não pode ser recebida, pois a ausência do reclamado gera revelia total.",
+   "a audiência deve ser adiada automaticamente."
+  ],
+  "gabarito": "B",
+  "explicacao": "Ainda que ausente o reclamado, presente o advogado na audiência, serão aceitos a contestação e os documentos eventualmente apresentados (art. 844, §5º). O arquivamento ocorre quando o ausente é o reclamante.",
+  "fundamento": "Art. 844, caput e §5º, da CLT"
+ },
+ {
+  "disciplina": "processo-trabalho",
+  "topico": "honorários sucumbenciais e justiça gratuita",
+  "dificuldade": "facil",
+  "enunciado": "Na Justiça do Trabalho, após a reforma trabalhista, os honorários de sucumbência são fixados entre",
+  "alternativas": [
+   "5% e 15% sobre o valor da liquidação da sentença, do proveito econômico obtido ou, se não for possível mensurá-lo, sobre o valor atualizado da causa.",
+   "15% e 25% do valor da causa.",
+   "10% e 20% sobre o valor da condenação.",
+   "não há honorários de sucumbência na Justiça do Trabalho."
+  ],
+  "gabarito": "A",
+  "explicacao": "Ao advogado, ainda que atue em causa própria, são devidos honorários de sucumbência fixados entre o mínimo de 5% e o máximo de 15% (art. 791-A). O STF (ADI 5.766) afastou a cobrança automática do beneficiário da justiça gratuita, que fica sob condição suspensiva.",
+  "fundamento": "Art. 791-A da CLT; ADI 5.766"
+ }
+]

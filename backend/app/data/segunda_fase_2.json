@@ -1,0 +1,604 @@
+[
+ {
+  "area": "penal",
+  "tipo": "peca",
+  "titulo": "Furto de bem de valor ínfimo: defesa após a citação",
+  "enunciado": "Antônio, 25 anos, primário e de bons antecedentes, foi preso em flagrante em 02/02/2026, na cidade de Niterói/RJ, ao sair de um supermercado com dois pacotes de biscoito, avaliados em R$ 14,00, que foram restituídos à empresa no mesmo dia. Ele foi solto na audiência de custódia. O Ministério Público ofereceu denúncia por furto simples (art. 155, caput, do CP), recebida pelo Juízo da 2ª Vara Criminal de Niterói. Antônio foi citado pessoalmente em 06/04/2026 (segunda-feira) e procurou você. Ele informou que estava desempregado e que a vizinha Joana pode confirmar sua conduta. Como advogado(a) de Antônio, elabore a peça cabível, com todas as teses de defesa, no último dia do prazo.",
+  "peca_esperada": "Resposta à acusação (arts. 396 e 396-A do CPP), com pedido de absolvição sumária (art. 397, III, do CPP), protocolada em 16/04/2026",
+  "espelho": [
+   {
+    "item": "Endereçamento ao Juízo da 2ª Vara Criminal da Comarca de Niterói/RJ",
+    "pontos": 0.1,
+    "palavras_chave": [
+     "2ª Vara Criminal",
+     "Niterói"
+    ]
+   },
+   {
+    "item": "Fundamento legal da peça: arts. 396 e 396-A do CPP",
+    "pontos": 0.3,
+    "palavras_chave": [
+     "art. 396-A",
+     "resposta à acusação"
+    ]
+   },
+   {
+    "item": "Tempestividade: prazo de 10 dias contados da citação pessoal, encerrando-se em 16/04/2026 (art. 396 do CPP)",
+    "pontos": 0.4,
+    "palavras_chave": [
+     "10 dias",
+     "16/04/2026"
+    ]
+   },
+   {
+    "item": "Tese principal: atipicidade material pelo princípio da insignificância — mínima ofensividade, nenhuma periculosidade social, reduzido grau de reprovabilidade e inexpressividade da lesão (STF, HC 84.412)",
+    "pontos": 1.3,
+    "palavras_chave": [
+     "insignificância",
+     "atipicidade material",
+     "HC 84.412"
+    ]
+   },
+   {
+    "item": "Restituição dos bens e ausência de prejuízo à vítima, reforçando a insignificância",
+    "pontos": 0.3,
+    "palavras_chave": [
+     "restituídos",
+     "prejuízo"
+    ]
+   },
+   {
+    "item": "Pedido de absolvição sumária com base no art. 397, III, do CPP (fato evidentemente não constitui crime)",
+    "pontos": 0.8,
+    "palavras_chave": [
+     "absolvição sumária",
+     "art. 397, III"
+    ]
+   },
+   {
+    "item": "Tese subsidiária: furto privilegiado (art. 155, §2º, do CP) — réu primário e coisa de pequeno valor, com aplicação somente da pena de multa",
+    "pontos": 0.8,
+    "palavras_chave": [
+     "art. 155, §2º",
+     "privilegiado",
+     "multa"
+    ]
+   },
+   {
+    "item": "Pedido subsidiário, no caso de condenação, de reconhecimento do privilégio e substituição da pena",
+    "pontos": 0.4,
+    "palavras_chave": [
+     "subsidiário"
+    ]
+   },
+   {
+    "item": "Rol de testemunhas (Joana) e protesto por provas (art. 396-A)",
+    "pontos": 0.4,
+    "palavras_chave": [
+     "rol de testemunhas",
+     "Joana"
+    ]
+   },
+   {
+    "item": "Fechamento: local, data (16/04/2026), advogado, OAB",
+    "pontos": 0.2,
+    "palavras_chave": [
+     "OAB",
+     "16/04/2026"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "penal",
+  "tipo": "discursiva",
+  "titulo": "Prescrição e réu menor de 21 anos",
+  "enunciado": "Luís, com 20 anos na data do fato, cometeu crime de lesão corporal grave (art. 129, §1º, do CP, pena de 1 a 5 anos de reclusão). A denúncia foi recebida em 10/03/2021 e a sentença condenatória, publicada em 15/06/2023, fixou a pena em 1 ano e 6 meses. A acusação não recorreu. Responda: A) Ocorreu a prescrição? Indique a espécie e o cálculo. B) Qual a consequência e qual o marco inicial que não pode ser usado nessa contagem?",
+  "espelho": [
+   {
+    "item": "A) Sim, prescrição da pretensão punitiva retroativa (art. 110, §1º, do CP): a pena aplicada de 1 ano e 6 meses prescreve em 4 anos (art. 109, V), prazo reduzido de metade, para 2 anos, porque o agente era menor de 21 anos na data do fato (art. 115); entre o recebimento da denúncia (10/03/2021) e a publicação da sentença (15/06/2023) passaram-se mais de 2 anos",
+    "pontos": 0.7,
+    "palavras_chave": [
+     "retroativa",
+     "art. 110, §1º",
+     "art. 109, V",
+     "art. 115",
+     "2 anos"
+    ]
+   },
+   {
+    "item": "B) Deve ser declarada a extinção da punibilidade (art. 107, IV, do CP), inclusive de ofício (art. 61 do CPP); a prescrição retroativa não pode ter por termo inicial data anterior à da denúncia ou queixa (art. 110, §1º, com redação da Lei 12.234/2010)",
+    "pontos": 0.55,
+    "palavras_chave": [
+     "extinção da punibilidade",
+     "art. 107, IV",
+     "anterior à denúncia"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "penal",
+  "tipo": "discursiva",
+  "titulo": "Tráfico privilegiado",
+  "enunciado": "Mara, primária, de bons antecedentes, sem integrar organização criminosa nem se dedicar a atividades criminosas, foi condenada por tráfico de drogas (art. 33 da Lei 11.343/06). Responda: A) Ela tem direito a alguma redução de pena? B) O tráfico privilegiado é crime hediondo?",
+  "espelho": [
+   {
+    "item": "A) Sim. Aplica-se a causa de diminuição de um sexto a dois terços do art. 33, §4º, da Lei 11.343/06 (tráfico privilegiado), pois preenchidos os requisitos",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "art. 33, §4º",
+     "um sexto a dois terços"
+    ]
+   },
+   {
+    "item": "B) Não. O tráfico privilegiado não é equiparado a hediondo (STF, HC 118.533; art. 112, §5º, da LEP, incluído pela Lei 13.964/2019)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "não é hediondo",
+     "art. 112, §5º",
+     "HC 118.533"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "penal",
+  "tipo": "discursiva",
+  "titulo": "Prova obtida por invasão de domicílio",
+  "enunciado": "Policiais, sem mandado e com base apenas em denúncia anônima, entraram na casa de Rafael durante a madrugada e encontraram drogas. Responda: A) A prova é válida? B) Qual a consequência processual?",
+  "espelho": [
+   {
+    "item": "A) Não. O ingresso forçado em domicílio sem mandado só é lícito quando amparado em fundadas razões, devidamente justificadas, que indiquem situação de flagrante delito (art. 5º, XI, da CF; STF, Tema 280); denúncia anônima isolada não basta",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "art. 5º, XI",
+     "fundadas razões",
+     "Tema 280"
+    ]
+   },
+   {
+    "item": "B) A prova é ilícita e deve ser desentranhada dos autos, assim como as dela derivadas (art. 157, caput e §1º, do CPP; art. 5º, LVI, da CF), podendo levar à absolvição por falta de provas",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "art. 157",
+     "ilícita",
+     "desentranhada",
+     "derivadas"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "penal",
+  "tipo": "discursiva",
+  "titulo": "Revisão criminal",
+  "enunciado": "Após o trânsito em julgado da condenação de Igor por roubo, surgiu prova nova de que ele estava preso em outra cidade na data do crime. Responda: A) Qual a medida cabível e quem a julga? B) Há prazo para propor a medida?",
+  "espelho": [
+   {
+    "item": "A) Revisão criminal (art. 621, III, do CPP: descoberta de novas provas de inocência), julgada pelo tribunal competente (art. 624 do CPP), nunca pelo juiz de primeiro grau",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "revisão criminal",
+     "art. 621, III",
+     "art. 624"
+    ]
+   },
+   {
+    "item": "B) Não. A revisão pode ser requerida em qualquer tempo, antes ou depois de extinta a pena (art. 622 do CPP), podendo ainda gerar direito a indenização (art. 630)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "qualquer tempo",
+     "art. 622",
+     "art. 630"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "trabalho",
+  "tipo": "peca",
+  "titulo": "Empregada sem registro dispensada",
+  "enunciado": "Marina trabalhou como auxiliar de cozinha no Restaurante Sabor Ltda., em Recife/PE, de 01/03/2024 a 31/01/2026, de segunda a sábado, das 10h às 16h, com 1 hora de intervalo, recebendo salário mensal de R$ 2.000,00, sem registro na CTPS. Foi dispensada sem justa causa e sem receber nenhuma verba rescisória, sem aviso prévio. Nunca tirou férias e não recebeu 13º salário de 2025. A empresa não depositou FGTS. Marina está desempregada e sem condições de arcar com custas. Como advogado(a) de Marina, elabore a peça adequada para a defesa de seus direitos.",
+  "peca_esperada": "Reclamação trabalhista pelo rito ordinário ou sumaríssimo conforme o valor (arts. 840 e 852-A da CLT), dirigida a uma das Varas do Trabalho de Recife/PE",
+  "espelho": [
+   {
+    "item": "Endereçamento a uma das Varas do Trabalho de Recife/PE (art. 651 da CLT: local da prestação de serviços)",
+    "pontos": 0.1,
+    "palavras_chave": [
+     "Vara do Trabalho",
+     "Recife",
+     "art. 651"
+    ]
+   },
+   {
+    "item": "Qualificação da reclamante e da reclamada",
+    "pontos": 0.2,
+    "palavras_chave": [
+     "qualificação"
+    ]
+   },
+   {
+    "item": "Pedido de justiça gratuita (art. 790, §§3º e 4º, da CLT)",
+    "pontos": 0.3,
+    "palavras_chave": [
+     "justiça gratuita",
+     "art. 790"
+    ]
+   },
+   {
+    "item": "Reconhecimento do vínculo de emprego: pessoalidade, não eventualidade, onerosidade e subordinação (arts. 2º e 3º da CLT) e anotação da CTPS (art. 29 da CLT)",
+    "pontos": 0.9,
+    "palavras_chave": [
+     "vínculo",
+     "art. 3º",
+     "subordinação",
+     "CTPS"
+    ]
+   },
+   {
+    "item": "Verbas rescisórias da dispensa sem justa causa: aviso prévio proporcional indenizado (Lei 12.506/2011), saldo de salário, 13º salário de 2025 e proporcional de 2026, férias vencidas e proporcionais com 1/3",
+    "pontos": 0.9,
+    "palavras_chave": [
+     "aviso prévio",
+     "13º",
+     "férias",
+     "1/3"
+    ]
+   },
+   {
+    "item": "FGTS de todo o período com indenização de 40% (art. 18, §1º, da Lei 8.036/90) e entrega das guias / indenização do seguro-desemprego (Súmula 389 do TST)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "FGTS",
+     "40%",
+     "seguro-desemprego"
+    ]
+   },
+   {
+    "item": "Multa do art. 477, §8º, da CLT pelo atraso no pagamento das verbas rescisórias",
+    "pontos": 0.4,
+    "palavras_chave": [
+     "art. 477, §8º",
+     "multa"
+    ]
+   },
+   {
+    "item": "Multa do art. 467 da CLT sobre as verbas incontroversas não pagas na primeira audiência",
+    "pontos": 0.3,
+    "palavras_chave": [
+     "art. 467"
+    ]
+   },
+   {
+    "item": "Pedidos certos, determinados e com indicação de valor (art. 840, §1º, da CLT)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "art. 840, §1º",
+     "valor",
+     "líquidos"
+    ]
+   },
+   {
+    "item": "Honorários advocatícios de sucumbência (art. 791-A da CLT)",
+    "pontos": 0.3,
+    "palavras_chave": [
+     "honorários",
+     "art. 791-A"
+    ]
+   },
+   {
+    "item": "Notificação da reclamada, provas, valor da causa e fechamento",
+    "pontos": 0.4,
+    "palavras_chave": [
+     "notificação",
+     "valor da causa",
+     "OAB"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "trabalho",
+  "tipo": "discursiva",
+  "titulo": "Equiparação salarial",
+  "enunciado": "Pedro e Ana exercem a mesma função na mesma empresa e no mesmo estabelecimento, com igual produtividade. Ana, contratada há 6 anos, ganha mais que Pedro, contratado há 2 anos. Ambos estão na função há menos de 2 anos de diferença. Responda: A) Pedro tem direito à equiparação salarial? B) Indique os requisitos legais.",
+  "espelho": [
+   {
+    "item": "A) A equiparação é possível se a diferença de tempo de serviço para o mesmo empregador não for superior a 4 anos e a diferença de tempo na função não for superior a 2 anos (art. 461, §1º, da CLT); como a diferença de tempo de serviço é de 4 anos, Pedro tem direito, presentes os demais requisitos",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "art. 461",
+     "4 anos",
+     "2 anos"
+    ]
+   },
+   {
+    "item": "B) Requisitos: identidade de função, trabalho de igual valor (mesma produtividade e perfeição técnica), mesmo empregador e mesmo estabelecimento, e inexistência de quadro de carreira ou plano de cargos (art. 461, caput e §§1º e 2º)",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "identidade de função",
+     "mesmo estabelecimento",
+     "quadro de carreira"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "trabalho",
+  "tipo": "discursiva",
+  "titulo": "Teletrabalho e controle de jornada",
+  "enunciado": "Laura trabalha em teletrabalho contratado por produção e pede horas extras. A empresa diz que teletrabalhador nunca recebe horas extras. Responda: A) A empresa tem razão? B) E se o teletrabalho fosse por jornada?",
+  "espelho": [
+   {
+    "item": "A) Sim, neste caso. Os empregados em regime de teletrabalho que prestam serviço por produção ou tarefa não se sujeitam ao controle de jornada (art. 62, III, da CLT, com redação da Lei 14.442/2022)",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "art. 62, III",
+     "produção ou tarefa",
+     "Lei 14.442"
+    ]
+   },
+   {
+    "item": "B) Se contratado por jornada, aplicam-se as regras de duração do trabalho, com direito a horas extras (art. 75-B, §§2º e 3º, da CLT)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "art. 75-B",
+     "jornada",
+     "horas extras"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "trabalho",
+  "tipo": "discursiva",
+  "titulo": "Justa causa por abandono de emprego",
+  "enunciado": "Rui faltou ao trabalho por 35 dias seguidos sem justificativa e não respondeu às convocações da empresa. Responda: A) É possível dispensa por justa causa? Qual a hipótese? B) Quais verbas Rui recebe?",
+  "espelho": [
+   {
+    "item": "A) Sim, por abandono de emprego (art. 482, i, da CLT); presume-se o abandono se o trabalhador não retornar ao serviço no prazo de 30 dias após a cessação do benefício (Súmula 32 do TST), aplicando-se por analogia o prazo de 30 dias de ausências injustificadas",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "abandono",
+     "art. 482, i",
+     "30 dias",
+     "Súmula 32"
+    ]
+   },
+   {
+    "item": "B) Na justa causa, recebe apenas saldo de salário e férias vencidas com 1/3, se houver; não recebe aviso prévio, 13º proporcional, férias proporcionais (Súmula 171 do TST), multa de 40% nem saque do FGTS",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "saldo de salário",
+     "férias vencidas",
+     "Súmula 171"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "trabalho",
+  "tipo": "discursiva",
+  "titulo": "Depósito recursal",
+  "enunciado": "Condenada em primeira instância, uma microempresa quer interpor recurso ordinário. Responda: A) Qual o prazo do recurso? B) Há depósito recursal e qual a regra para microempresas?",
+  "espelho": [
+   {
+    "item": "A) O recurso ordinário deve ser interposto em 8 dias (art. 895, I, da CLT)",
+    "pontos": 0.55,
+    "palavras_chave": [
+     "8 dias",
+     "art. 895"
+    ]
+   },
+   {
+    "item": "B) Sim, o depósito recursal é exigido, mas reduzido pela metade para entidades sem fins lucrativos, empregadores domésticos, microempreendedores individuais, microempresas e empresas de pequeno porte (art. 899, §9º, da CLT); isentos os beneficiários da justiça gratuita, entidades filantrópicas e empresas em recuperação judicial (§10)",
+    "pontos": 0.7,
+    "palavras_chave": [
+     "art. 899, §9º",
+     "metade",
+     "microempresas"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "tributario",
+  "tipo": "peca",
+  "titulo": "IPTU cobrado de templo religioso",
+  "enunciado": "A Igreja Comunidade da Paz é proprietária de imóvel no Município de São Luís/MA, onde funciona seu templo e realiza cultos. O Município inscreveu em dívida ativa débitos de IPTU de 2021 a 2024 e ajuizou execução fiscal perante a Vara de Execuções Fiscais da Comarca de São Luís. Para garantir a execução, a igreja ofereceu um veículo, penhorado e aceito, sendo intimada da penhora em 01/04/2026. Como advogado(a) da Igreja, elabore a peça processual adequada para defender os interesses da cliente, considerando que é necessária dilação probatória sobre o uso do imóvel.",
+  "peca_esperada": "Embargos à execução fiscal (art. 16 da Lei 6.830/80), distribuídos por dependência à execução, perante a Vara de Execuções Fiscais de São Luís",
+  "espelho": [
+   {
+    "item": "Endereçamento ao Juízo da Vara de Execuções Fiscais da Comarca de São Luís/MA, por dependência à execução fiscal",
+    "pontos": 0.2,
+    "palavras_chave": [
+     "Execuções Fiscais",
+     "dependência"
+    ]
+   },
+   {
+    "item": "Qualificação da embargante e do Município embargado",
+    "pontos": 0.2,
+    "palavras_chave": [
+     "qualificação"
+    ]
+   },
+   {
+    "item": "Cabimento dos embargos à execução (art. 16 da Lei 6.830/80), meio adequado diante da necessidade de produção de provas",
+    "pontos": 0.5,
+    "palavras_chave": [
+     "art. 16",
+     "embargos",
+     "provas"
+    ]
+   },
+   {
+    "item": "Tempestividade: 30 dias contados da intimação da penhora (art. 16, III, da LEF)",
+    "pontos": 0.4,
+    "palavras_chave": [
+     "30 dias",
+     "intimação da penhora"
+    ]
+   },
+   {
+    "item": "Garantia do juízo pela penhora (art. 16, §1º, da LEF)",
+    "pontos": 0.3,
+    "palavras_chave": [
+     "garantia do juízo",
+     "§1º"
+    ]
+   },
+   {
+    "item": "Tese: imunidade dos templos de qualquer culto (art. 150, VI, b, da CF), que veda a instituição de impostos sobre o patrimônio relacionado às finalidades essenciais da entidade (art. 150, §4º)",
+    "pontos": 1.3,
+    "palavras_chave": [
+     "imunidade",
+     "art. 150, VI, b",
+     "templos",
+     "§4º"
+    ]
+   },
+   {
+    "item": "Nulidade da CDA / inexigibilidade do crédito, por se tratar de limitação constitucional ao poder de tributar",
+    "pontos": 0.4,
+    "palavras_chave": [
+     "inexigibilidade",
+     "CDA"
+    ]
+   },
+   {
+    "item": "Pedido de efeito suspensivo aos embargos (art. 919, §1º, do CPC, aplicado subsidiariamente)",
+    "pontos": 0.3,
+    "palavras_chave": [
+     "efeito suspensivo",
+     "art. 919"
+    ]
+   },
+   {
+    "item": "Pedidos: intimação da Fazenda para impugnar em 30 dias (art. 17 da LEF) e procedência para extinguir a execução e desconstituir a penhora, com condenação em honorários",
+    "pontos": 0.8,
+    "palavras_chave": [
+     "art. 17",
+     "procedência",
+     "extinção",
+     "honorários"
+    ]
+   },
+   {
+    "item": "Provas, valor da causa e fechamento",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "provas",
+     "valor da causa",
+     "OAB"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "tributario",
+  "tipo": "discursiva",
+  "titulo": "Taxa de coleta de lixo e base de cálculo",
+  "enunciado": "Um município instituiu taxa de coleta de lixo domiciliar usando, como um dos elementos da base de cálculo, a metragem do imóvel, também usada pelo IPTU. Um contribuinte alega inconstitucionalidade. Responda: A) A taxa de coleta de lixo domiciliar é constitucional? B) O uso da metragem do imóvel invalida a taxa?",
+  "espelho": [
+   {
+    "item": "A) Sim. A taxa cobrada exclusivamente em razão dos serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou resíduos provenientes de imóveis não viola o art. 145, II, da CF (Súmula Vinculante 19), pois o serviço é específico e divisível",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "Súmula Vinculante 19",
+     "específico e divisível",
+     "art. 145, II"
+    ]
+   },
+   {
+    "item": "B) Não. É constitucional a adoção, no cálculo do valor da taxa, de um ou mais elementos da base de cálculo própria de determinado imposto, desde que não haja integral identidade entre uma base e outra (Súmula Vinculante 29; art. 145, §2º, da CF)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "Súmula Vinculante 29",
+     "integral identidade",
+     "art. 145, §2º"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "tributario",
+  "tipo": "discursiva",
+  "titulo": "Repetição de indébito de tributo indireto",
+  "enunciado": "Uma empresa recolheu ICMS a maior e quer a restituição. O Estado alega que o tributo foi repassado aos consumidores. Responda: A) A empresa pode pedir restituição? Em que condições? B) Qual o prazo para pedir a restituição?",
+  "espelho": [
+   {
+    "item": "A) A restituição de tributos que comportem transferência do encargo financeiro só será feita a quem prove ter assumido esse encargo ou, no caso de tê-lo transferido a terceiro, estar por este expressamente autorizado a recebê-la (art. 166 do CTN; Súmula 546 do STF)",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "art. 166",
+     "encargo financeiro",
+     "Súmula 546"
+    ]
+   },
+   {
+    "item": "B) O direito de pleitear a restituição extingue-se em 5 anos contados da extinção do crédito tributário, ou seja, do pagamento indevido (art. 168, I, do CTN; art. 3º da LC 118/2005)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "5 anos",
+     "art. 168",
+     "LC 118"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "tributario",
+  "tipo": "discursiva",
+  "titulo": "Exceção de pré-executividade e prescrição",
+  "enunciado": "Em execução fiscal, o executado verificou que o crédito foi constituído definitivamente há mais de cinco anos antes do despacho que ordenou a citação. Ele não tem bens para garantir o juízo. Responda: A) Qual meio de defesa é adequado sem garantia do juízo? B) A prescrição pode ser alegada por esse meio?",
+  "espelho": [
+   {
+    "item": "A) A exceção de pré-executividade, admissível na execução fiscal relativamente às matérias conhecíveis de ofício que não demandem dilação probatória (Súmula 393 do STJ), sem necessidade de garantia",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "exceção de pré-executividade",
+     "Súmula 393",
+     "dilação probatória"
+    ]
+   },
+   {
+    "item": "B) Sim. A prescrição é matéria de ordem pública e, comprovada documentalmente, pode ser alegada; a ação de cobrança prescreve em 5 anos da constituição definitiva, interrompendo-se pelo despacho que ordena a citação (art. 174, parágrafo único, I, do CTN)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "art. 174",
+     "5 anos",
+     "despacho que ordena a citação"
+    ]
+   }
+  ]
+ },
+ {
+  "area": "tributario",
+  "tipo": "discursiva",
+  "titulo": "Reforma tributária: IBS e CBS",
+  "enunciado": "Um cliente pergunta como a Emenda Constitucional 132/2023 alterou a tributação do consumo. Responda: A) Quais tributos foram criados para substituir PIS, Cofins, ICMS e ISS e quem tem competência para cada um? B) Qual característica comum desses tributos quanto à cumulatividade?",
+  "espelho": [
+   {
+    "item": "A) Foram criados a Contribuição sobre Bens e Serviços (CBS), de competência da União (art. 195, V, da CF), e o Imposto sobre Bens e Serviços (IBS), de competência compartilhada entre Estados, DF e Municípios (art. 156-A), além do Imposto Seletivo federal (art. 153, VIII); a transição vai de 2026 a 2033",
+    "pontos": 0.65,
+    "palavras_chave": [
+     "CBS",
+     "IBS",
+     "art. 156-A",
+     "Imposto Seletivo"
+    ]
+   },
+   {
+    "item": "B) IBS e CBS são não cumulativos, com crédito amplo do tributo incidente em todas as operações anteriores (art. 156-A, §1º, VIII), e seguem regras comuns (art. 149-B)",
+    "pontos": 0.6,
+    "palavras_chave": [
+     "não cumulativo",
+     "crédito",
+     "art. 149-B"
+    ]
+   }
+  ]
+ }
+]
