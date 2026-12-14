@@ -37,7 +37,37 @@ CREATE TABLE IF NOT EXISTS oab_questoes (
 );
 -- comentário de cada alternativa: {"A": "...", "B": ..., "C": ..., "D": ...}
 ALTER TABLE oab_questoes ADD COLUMN IF NOT EXISTS comentarios JSONB;
+-- macete: dica mnemônica rápida; dicas_eliminacao: como descartar cada alternativa errada
+ALTER TABLE oab_questoes ADD COLUMN IF NOT EXISTS macete TEXT;
+ALTER TABLE oab_questoes ADD COLUMN IF NOT EXISTS dicas_eliminacao JSONB; -- {"A":"...","B":"...","C":"...","D":"..."}
+ALTER TABLE oab_questoes ADD COLUMN IF NOT EXISTS numero_questao SMALLINT; -- posição na prova (1-80)
 CREATE INDEX IF NOT EXISTS idx_oab_questoes_disc ON oab_questoes(disciplina_id) WHERE ativo;
+CREATE INDEX IF NOT EXISTS idx_oab_questoes_exame ON oab_questoes(exame) WHERE exame IS NOT NULL;
+
+-- ═══════════════════════ PROVAS ANTIGAS (catálogo por exame) ════════════════════════
+CREATE TABLE IF NOT EXISTS provas_antigas (
+    id          SERIAL PRIMARY KEY,
+    exame       TEXT UNIQUE NOT NULL,       -- "XLII Exame", "XLI Exame" …
+    numero      SMALLINT NOT NULL,          -- 42, 41 …
+    ano         SMALLINT NOT NULL,
+    semestre    SMALLINT NOT NULL DEFAULT 1 CHECK (semestre IN (1,2)),
+    aplicada_em DATE,
+    total_questoes SMALLINT NOT NULL DEFAULT 80,
+    taxa_aprovacao NUMERIC(5,2),            -- % de aprovados naquele exame
+    observacoes TEXT,
+    importada   BOOLEAN NOT NULL DEFAULT FALSE,
+    created_at  TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_provas_antigas_numero ON provas_antigas(numero DESC);
+
+-- Estatísticas de frequência de tópicos (atualizada ao importar prova)
+CREATE TABLE IF NOT EXISTS oab_topicos_frequencia (
+    disciplina_id SMALLINT NOT NULL REFERENCES oab_disciplinas(id),
+    topico        TEXT NOT NULL,
+    total_aparicoes INT NOT NULL DEFAULT 0,
+    ultimo_exame  TEXT,
+    PRIMARY KEY (disciplina_id, topico)
+);
 
 -- Simulados: por matéria (treino cronometrado) ou completo (80 questões / 5 h)
 CREATE TABLE IF NOT EXISTS oab_simulados (
