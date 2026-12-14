@@ -56,6 +56,12 @@ export default function Home() {
         <ActionBtn href="/historico" label="Meu desempenho">
           <Ic><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></Ic>
         </ActionBtn>
+        <ActionBtn href="/raio-x" label="Raio-X de desempenho">
+          <Ic><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></Ic>
+        </ActionBtn>
+        <ActionBtn href="/flashcards" label="Flashcards">
+          <Ic><rect x="2" y="5" width="20" height="14" rx="3"/><line x1="2" y1="10" x2="22" y2="10"/></Ic>
+        </ActionBtn>
       </div>
 
       <InicioPainel />

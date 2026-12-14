@@ -146,3 +146,44 @@ async def estatisticas(area: str, usuario=Depends(get_usuario_atual)):
                     "media_segundos": round(float(r["media"]), 1), "acerto": round(float(r["taxa"]) * 100)}
                    for r in piores if r["item_id"] in todos],
     }
+
+
+@router.get("/{area}/questoes")
+async def questoes_relacionadas(area: str, tema: str = Query("", max_length=200),
+                                 usuario=Depends(get_usuario_atual)):
+    """Questões do banco relacionadas a um tema/peça do Vade (Lei em Questão)."""
+    _area(area)
+    pool = await _pool()
+    from app.services.oab import AREAS_2F, POR_SLUG
+    disc_id = POR_SLUG.get(area)
+    if not disc_id:
+        area_2f = next((a[0] for a in AREAS_2F if a[1] == area), None)
+        if not area_2f:
+            return {"questoes": []}
+    busca = tema.strip()
+    rows = await pool.fetch(
+        """SELECT id, enunciado, alternativas, gabarito, topico, disciplina_id
+           FROM oab_questoes
+           WHERE ativa = TRUE AND (
+               ($1::int IS NOT NULL AND disciplina_id = $1::int)
+               OR topico ILIKE $2
+               OR enunciado ILIKE $2
+           )
+           ORDER BY RANDOM() LIMIT 5""",
+        disc_id,
+        f"%{busca}%" if busca else "%%",
+    )
+    import json as _json
+    questoes = []
+    for q in rows:
+        alts = q["alternativas"]
+        if isinstance(alts, str):
+            alts = _json.loads(alts)
+        questoes.append({
+            "id": str(q["id"]),
+            "enunciado": q["enunciado"][:300] + ("…" if len(q["enunciado"]) > 300 else ""),
+            "alternativas": alts,
+            "gabarito": q["gabarito"],
+            "topico": q["topico"],
+        })
+    return {"questoes": questoes, "tema": busca}

@@ -122,6 +122,59 @@ function Treino({ area, pecas, onFim }: { area: string; pecas: { id: string; pec
   );
 }
 
+interface QuestaoVade { id: string; enunciado: string; alternativas: { letra: string; texto: string }[]; gabarito: string; topico: string; }
+
+function LeiEmQuestao({ area, tema }: { area: string; tema: string }) {
+  const [questoes, setQuestoes] = useState<QuestaoVade[] | null>(null);
+  const [aberto, setAberto] = useState(false);
+  const [carregando, setCarregando] = useState(false);
+  const [reveladas, setReveladas] = useState<Set<string>>(new Set());
+
+  async function abrir() {
+    if (questoes) { setAberto((v) => !v); return; }
+    setAberto(true);
+    setCarregando(true);
+    try {
+      const r = await apiGet<{ questoes: QuestaoVade[] }>(`/api/oab/vade/${area}/questoes?tema=${encodeURIComponent(tema)}`);
+      setQuestoes(r.questoes);
+    } catch { setQuestoes([]); }
+    finally { setCarregando(false); }
+  }
+
+  return (
+    <div style={{ marginTop: 6 }}>
+      <button onClick={abrir} style={{ background: "none", border: "1px solid #1e3a8a", color: "#1e3a8a", borderRadius: 6, padding: "2px 10px", fontSize: ".72rem", fontWeight: 700, cursor: "pointer" }}>
+        📚 Lei em Questão {aberto ? "▾" : "▸"}
+      </button>
+      {aberto && (
+        <div style={{ marginTop: 8, paddingLeft: 8, borderLeft: "2px solid #1e3a8a" }}>
+          {carregando && <div style={{ fontSize: ".75rem", color: "var(--muted)" }}>Buscando questões…</div>}
+          {questoes && questoes.length === 0 && <div style={{ fontSize: ".75rem", color: "var(--muted)" }}>Nenhuma questão encontrada.</div>}
+          {questoes && questoes.map((q) => (
+            <div key={q.id} style={{ marginBottom: 10, background: "var(--card,#f8fafc)", borderRadius: 8, padding: "8px 10px", border: "1px solid var(--border,#e5e7eb)" }}>
+              <div style={{ fontSize: ".78rem", lineHeight: 1.5, marginBottom: 6, fontWeight: 500 }}>{q.enunciado}</div>
+              {!reveladas.has(q.id) ? (
+                <button onClick={() => setReveladas((s) => new Set([...s, q.id]))}
+                  style={{ background: "#1e3a8a", color: "#fff", border: "none", borderRadius: 6, padding: "3px 10px", fontSize: ".7rem", cursor: "pointer" }}>
+                  Ver gabarito
+                </button>
+              ) : (
+                <div style={{ fontSize: ".75rem" }}>
+                  {q.alternativas.map((a) => (
+                    <div key={a.letra} style={{ color: a.letra === q.gabarito ? "#16a34a" : "var(--fg)", fontWeight: a.letra === q.gabarito ? 700 : 400, marginBottom: 2 }}>
+                      {a.letra === q.gabarito ? "✓ " : ""}{a.letra}) {a.texto}
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          ))}
+        </div>
+      )}
+    </div>
+  );
+}
+
 export default function VadeAreaPage() {
   const { area } = useParams<{ area: string }>();
   const [m, setM] = useState<AreaMapa | null>(null);
@@ -199,6 +252,7 @@ export default function VadeAreaPage() {
                       </div>
                       <div style={{ fontWeight: 700, marginTop: 3 }}>{it.onde}</div>
                       {it.nota && <div className="small muted" style={{ lineHeight: 1.5 }}>{it.nota}</div>}
+                      <LeiEmQuestao area={area} tema={it.tema} />
                     </div>
                   ))}
                 </div>

@@ -716,3 +716,143 @@ async def gerar(req: GerarReq, usuario=Depends(_docente)):
     if not n:
         raise HTTPException(503, "A IA não conseguiu gerar agora. Tente de novo em instantes.")
     return {"geradas": n}
+
+
+# ═══════════════════════════════ RAIO-X ═══════════════════════════════
+
+@router.get("/raio-x")
+async def raio_x(usuario=Depends(get_usuario_atual)):
+    """Análise de desempenho: por disciplina, tópico, evolução semanal e resumo de horas."""
+    pool = await _pool()
+    uid = usuario["id"]
+
+    rows = await pool.fetch(
+        """SELECT disciplina_id, topico,
+                  COUNT(*) AS total,
+                  SUM(CASE WHEN correta THEN 1 ELSE 0 END) AS corretas
+           FROM oab_respostas
+           WHERE usuario_id = $1 AND disciplina_id IS NOT NULL
+           GROUP BY disciplina_id, topico
+           ORDER BY disciplina_id, topico""",
+        uid,
+    )
+
+    disc_map: dict[int, dict] = {}
+    for r in rows:
+        did = r["disciplina_id"]
+        if did not in disc_map:
+            nome = NOMES.get(did, f"Disciplina {did}")
+            slug = next((d[1] for d in DISCIPLINAS if d[0] == did), str(did))
+            disc_map[did] = {"id": did, "slug": slug, "nome": nome, "total": 0, "corretas": 0, "topicos": []}
+        d = disc_map[did]
+        tot, cor = int(r["total"]), int(r["corretas"] or 0)
+        d["total"] += tot
+        d["corretas"] += cor
+        if r["topico"]:
+            d["topicos"].append({
+                "topico": r["topico"],
+                "total": tot,
+                "corretas": cor,
+                "taxa": round(cor / tot * 100, 1) if tot else 0,
+            })
+
+    por_disciplina = []
+    for d in disc_map.values():
+        d["taxa"] = round(d["corretas"] / d["total"] * 100, 1) if d["total"] else 0
+        por_disciplina.append(d)
+
+    semanas = await pool.fetch(
+        """SELECT date_trunc('week', created_at) AS semana,
+                  COUNT(*) AS total,
+                  SUM(CASE WHEN correta THEN 1 ELSE 0 END) AS corretas
+           FROM oab_respostas
+           WHERE usuario_id = $1 AND created_at > NOW() - INTERVAL '10 weeks'
+           GROUP BY 1 ORDER BY 1""",
+        uid,
+    )
+    evolucao = [
+        {
+            "semana": s["semana"].strftime("%d/%m"),
+            "total": int(s["total"]),
+            "corretas": int(s["corretas"] or 0),
+            "taxa": round(int(s["corretas"] or 0) / int(s["total"]) * 100, 1) if s["total"] else 0,
+        }
+        for s in semanas
+    ]
+
+    total_g = sum(d["total"] for d in por_disciplina)
+    corretas_g = sum(d["corretas"] for d in por_disciplina)
+    taxa_global = round(corretas_g / total_g * 100, 1) if total_g else 0
+
+    horas = await pool.fetchval(
+        """SELECT COALESCE(SUM((detalhe->>'minutos')::int), 0)
+           FROM atividades_usuario
+           WHERE usuario_id = $1 AND tipo = 'sessao_estudo'""",
+        uid,
+    ) or 0
+
+    return {
+        "total_questoes": total_g,
+        "corretas": corretas_g,
+        "taxa_global": taxa_global,
+        "minutos_estudo": int(horas),
+        "por_disciplina": sorted(por_disciplina, key=lambda x: x["id"]),
+        "pontos_fortes": sorted(por_disciplina, key=lambda x: -x["taxa"])[:3] if por_disciplina else [],
+        "pontos_fracos": [d for d in sorted(por_disciplina, key=lambda x: x["taxa"]) if d["total"] >= 5][:3],
+        "evolucao": evolucao,
+    }
+
+
+# ═══════════════════════════════ FLASHCARDS ════════════════════════════
+
+@router.get("/flashcards")
+async def flashcards(disciplina: Optional[str] = None, topico: Optional[str] = None,
+                     limite: int = 10, usuario=Depends(get_usuario_atual)):
+    """Questões em modo flashcard — priorizando as menos vistas recentemente."""
+    pool = await _pool()
+    uid = usuario["id"]
+
+    cond = ["q.ativa = TRUE"]
+    params: list = [uid]
+
+    if disciplina:
+        did = _disc(disciplina)
+        cond.append(f"q.disciplina_id = ${len(params)+1}")
+        params.append(did)
+    if topico:
+        cond.append(f"q.topico = ${len(params)+1}")
+        params.append(topico)
+
+    limite = max(1, min(limite, 30))
+    params.append(limite)
+
+    where = " AND ".join(cond)
+    rows = await pool.fetch(
+        f"""SELECT q.id, q.disciplina_id, q.topico, q.enunciado, q.alternativas, q.gabarito
+            FROM oab_questoes q
+            LEFT JOIN (
+                SELECT questao_id, MAX(created_at) AS ultima
+                FROM oab_respostas WHERE usuario_id = $1
+                GROUP BY questao_id
+            ) r ON r.questao_id = q.id
+            WHERE {where}
+            ORDER BY r.ultima NULLS FIRST, RANDOM()
+            LIMIT ${len(params)}""",
+        *params,
+    )
+
+    cards = []
+    for q in rows:
+        alts = q["alternativas"]
+        if isinstance(alts, str):
+            alts = json.loads(alts)
+        cards.append({
+            "id": str(q["id"]),
+            "disciplina_id": q["disciplina_id"],
+            "disciplina_nome": NOMES.get(q["disciplina_id"], ""),
+            "topico": q["topico"],
+            "enunciado": q["enunciado"],
+            "alternativas": alts,
+            "gabarito": q["gabarito"],
+        })
+    return {"flashcards": cards, "total": len(cards)}

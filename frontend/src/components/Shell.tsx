@@ -2,6 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import { usePathname, useRouter } from 'next/navigation';
 import Link from 'next/link';
+import TimerEstudo from './TimerEstudo';
 
 const NAV_BASE = [
   { href: '/', label: 'Início', icon: 'home', exact: true },
@@ -10,6 +11,8 @@ const NAV_BASE = [
   { href: '/primeira-fase', label: '1ª fase — Matérias', icon: 'book' },
   { href: '/simulado', label: 'Simulados', icon: 'clock' },
   { href: '/segunda-fase', label: '2ª fase — Peças', icon: 'file' },
+  { href: '/raio-x', label: 'Raio-X de desempenho', icon: 'chart' },
+  { href: '/flashcards', label: 'Flashcards', icon: 'card' },
   { href: '/vade', label: 'Mapa do Vade', icon: 'book' },
   { href: '/mentoria', label: 'Mentoria ao vivo', icon: 'video' },
   { href: '/caderno', label: 'Caderno de erros', icon: 'file' },
@@ -35,6 +38,7 @@ function Icon({ name }: { name: string }) {
     chat:  <><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="13" x2="13" y2="13"/></>,
     admin: <><circle cx="12" cy="8" r="4"/><path d="M20 21a8 8 0 1 0-16 0"/><path d="M18 11l2 2 4-4"/></>,
     logout:<><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></>,
+    card:  <><rect x="2" y="5" width="20" height="14" rx="3"/><line x1="2" y1="10" x2="22" y2="10"/></>,
   };
   return <svg viewBox="0 0 24 24" className="icon" aria-hidden="true">{icons[name]}</svg>;
 }
@@ -304,6 +308,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
 
         <main className="view">
           {children}
+          {user && <TimerEstudo />}
           <footer style={{
             marginTop: '2rem', padding: '1rem 0 1.5rem',
             borderTop: '1px solid var(--border, #e8e8ee)',

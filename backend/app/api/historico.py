@@ -224,3 +224,48 @@ async def apagar_simulado(simulado_id: str, usuario=Depends(_exigir_docente)):
             await con.execute("DELETE FROM oab_simulados WHERE id = $1", s["id"])
     logger.info("Simulado %s apagado por %s (%s)", s["id"], usuario["id"], usuario["role"])
     return {"ok": True}
+
+
+# ═══════════════════════════════ SESSÃO DE ESTUDO ═════════════════════
+
+class SessaoEstudoReq(BaseModel):
+    minutos: int = Field(ge=1, le=720)
+    descricao: Optional[str] = Field(default=None, max_length=200)
+
+
+@router.post("/sessao-estudo")
+async def registrar_sessao(req: SessaoEstudoReq, usuario=Depends(get_usuario_atual)):
+    """Registra minutos de estudo livre para o tracking de horas."""
+    pool = await _pool_ou_503()
+    from app.services.atividade import registrar_atividade
+    await registrar_atividade(
+        pool, usuario["id"], "sessao_estudo",
+        titulo=req.descricao or f"Sessão de {req.minutos} min",
+        detalhe={"minutos": req.minutos},
+    )
+    return {"ok": True, "minutos": req.minutos}
+
+
+@router.get("/horas-estudo")
+async def horas_estudo(usuario=Depends(get_usuario_atual)):
+    """Total de minutos de estudo registrados."""
+    pool = await _pool_ou_503()
+    total = await pool.fetchval(
+        """SELECT COALESCE(SUM((detalhe->>'minutos')::int), 0)
+           FROM atividades_usuario
+           WHERE usuario_id = $1 AND tipo = 'sessao_estudo'""",
+        usuario["id"],
+    ) or 0
+    por_dia = await pool.fetch(
+        """SELECT date_trunc('day', created_at) AS dia,
+                  SUM((detalhe->>'minutos')::int) AS minutos
+           FROM atividades_usuario
+           WHERE usuario_id = $1 AND tipo = 'sessao_estudo'
+             AND created_at > NOW() - INTERVAL '30 days'
+           GROUP BY 1 ORDER BY 1""",
+        usuario["id"],
+    )
+    return {
+        "total_minutos": int(total),
+        "por_dia": [{"dia": r["dia"].strftime("%Y-%m-%d"), "minutos": int(r["minutos"])} for r in por_dia],
+    }
