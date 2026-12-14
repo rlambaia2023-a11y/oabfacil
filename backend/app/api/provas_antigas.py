@@ -303,20 +303,27 @@ async def _gerar_macetes_lote_bg(pool, exame: Optional[str] = None):
 async def seed_provas_fgv(usuario=Depends(_exigir_admin)):
     """Importa/atualiza questões das provas FGV do arquivo de seed interno (admin)."""
     import hashlib
+    from datetime import date as _date
     from app.seeds.provas_fgv import PROVAS
     pool = await _pool()
     total_provas = 0
     total_questoes = 0
     for prova in PROVAS:
+        aplicada_raw = prova.get("aplicada_em")
+        if isinstance(aplicada_raw, str):
+            from datetime import datetime as _dt
+            aplicada = _dt.strptime(aplicada_raw, "%Y-%m-%d").date()
+        else:
+            aplicada = aplicada_raw
         await pool.execute("""
             INSERT INTO provas_antigas (exame, numero, ano, semestre, aplicada_em,
                                         total_questoes, taxa_aprovacao, importada)
-            VALUES ($1, $2, $3, $4, $5::date, $6, $7, true)
+            VALUES ($1, $2, $3, $4, $5, $6, $7, true)
             ON CONFLICT (exame) DO UPDATE SET
                 importada = true, taxa_aprovacao = EXCLUDED.taxa_aprovacao,
                 total_questoes = EXCLUDED.total_questoes
         """, prova["exame"], prova["numero"], prova["ano"], prova["semestre"],
-             prova.get("aplicada_em"), len(prova["questoes"]), prova.get("taxa_aprovacao"))
+             aplicada, len(prova["questoes"]), prova.get("taxa_aprovacao"))
         for q in prova["questoes"]:
             h = hashlib.md5(q["enunciado"].strip()[:200].encode()).hexdigest()
             await pool.execute("""
