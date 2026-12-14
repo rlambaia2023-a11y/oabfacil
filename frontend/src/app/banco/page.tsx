@@ -1,5 +1,6 @@
 "use client";
 
+import ComentariosAlternativas from "@/components/ComentariosAlternativas";
 import { useCallback, useEffect, useState } from "react";
 import { apiGet, apiPatch, apiPost } from "@/lib/tego-api";
 import { Disciplina } from "@/lib/oab";
@@ -7,7 +8,7 @@ import { AREAS_2F } from "@/lib/historico-types";
 
 type QBanco = {
   id: string; disciplina: string; topico: string | null; fonte: string; exame: string | null; enunciado: string;
-  alternativas: Record<string, string>; gabarito: string; explicacao: string; fundamento: string | null;
+  alternativas: Record<string, string>; gabarito: string; explicacao: string; fundamento: string | null; comentarios?: Record<string, string> | null;
   revisada: boolean; ativo: boolean; total_respostas: number; taxa: number | null;
 };
 type Aba = "questoes" | "importar" | "gerar" | "segunda";
@@ -116,6 +117,7 @@ export default function Banco() {
                     ))}
                     <p className="small" style={{ marginTop: 8 }}><strong>Explicação:</strong> {q.explicacao}</p>
                     {q.fundamento && <p className="small"><strong>Fundamento:</strong> {q.fundamento}</p>}
+                    <ComentariosAlternativas comentarios={q.comentarios} gabarito={q.gabarito} />
                     <div className="row">
                       <span className="small">Gabarito:</span>
                       {["A", "B", "C", "D"].map((l) => (

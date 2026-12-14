@@ -35,6 +35,8 @@ CREATE TABLE IF NOT EXISTS oab_questoes (
     hash_enunciado  TEXT UNIQUE,          -- evita a mesma questão duas vezes
     created_at      TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
+-- comentário de cada alternativa: {"A": "...", "B": ..., "C": ..., "D": ...}
+ALTER TABLE oab_questoes ADD COLUMN IF NOT EXISTS comentarios JSONB;
 CREATE INDEX IF NOT EXISTS idx_oab_questoes_disc ON oab_questoes(disciplina_id) WHERE ativo;
 
 -- Simulados: por matéria (treino cronometrado) ou completo (80 questões / 5 h)

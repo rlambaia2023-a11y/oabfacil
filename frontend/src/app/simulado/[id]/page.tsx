@@ -1,5 +1,6 @@
 "use client";
 
+import ComentariosAlternativas from "@/components/ComentariosAlternativas";
 import FonteTag from "@/components/FonteTag";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
@@ -251,6 +252,7 @@ export default function SimuladoRunner() {
             ))}
             <p className="small" style={{ margin: "8px 0 0", lineHeight: 1.6 }}><strong>Comentário:</strong> {q.explicacao}</p>
             {q.fundamento && <p className="small" style={{ margin: "4px 0 0" }}>📖 <strong>Fundamento:</strong> {q.fundamento}</p>}
+            <ComentariosAlternativas comentarios={q.comentarios} gabarito={q.gabarito} marcou={q.resposta} />
           </div>
         ))}
       </div>

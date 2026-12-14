@@ -1,11 +1,12 @@
 "use client";
 
+import ComentariosAlternativas from "@/components/ComentariosAlternativas";
 import FonteTag from "@/components/FonteTag";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { apiGet, apiPost } from "@/lib/tego-api";
 import { Questao } from "@/lib/oab";
 
-type Correcao = { correta: boolean; gabarito: string; explicacao: string; fundamento: string | null; taxa_acerto_geral: number | null };
+type Correcao = { correta: boolean; gabarito: string; explicacao: string; comentarios?: Record<string, string> | null; fundamento: string | null; taxa_acerto_geral: number | null };
 
 export default function Treino({ disciplina, topico, onRespondeu }: {
   disciplina: string; topico?: string | null; onRespondeu?: () => void;
@@ -96,6 +97,7 @@ export default function Treino({ disciplina, topico, onRespondeu }: {
             </strong>
             <p style={{ margin: "6px 0 0", lineHeight: 1.6 }}>{cor.explicacao}</p>
             {cor.fundamento && <p className="small" style={{ margin: "6px 0 0" }}>📖 <strong>Fundamento:</strong> {cor.fundamento}</p>}
+            <ComentariosAlternativas comentarios={cor.comentarios} gabarito={cor.gabarito} marcou={escolha} />
             {cor.taxa_acerto_geral !== null && <p className="tiny muted" style={{ margin: "6px 0 0" }}>{cor.taxa_acerto_geral}% dos alunos acertam esta questão.</p>}
           </div>
           <button className="btn primary" style={{ marginTop: 12 }} onClick={proxima} disabled={carregando}>

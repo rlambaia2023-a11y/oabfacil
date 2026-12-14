@@ -148,6 +148,16 @@ PECAS_2F: dict[int, list[str]] = {
 }
 
 
+def comentarios_de(valor) -> Optional[dict]:
+    """Comentários por alternativa vindos do banco (JSONB pode chegar como texto)."""
+    if isinstance(valor, str):
+        try:
+            valor = json.loads(valor)
+        except ValueError:
+            return None
+    return valor if isinstance(valor, dict) and valor else None
+
+
 def hash_texto(texto: str) -> str:
     base = re.sub(r"\W+", " ", (texto or "").lower()).strip()[:600]
     return hashlib.sha256(base.encode()).hexdigest()
@@ -187,6 +197,13 @@ async def semear(pool) -> None:
         for q in json.loads(arq.read_text(encoding="utf-8")):
             ok = await salvar_questao(pool, q, fonte=q.get("fonte", "inedita"), revisada=True)
             novas += 1 if ok else 0
+            if not ok and q.get("comentarios"):
+                # questão do banco inicial já gravada: atualiza explicação e comentários se mudaram no arquivo
+                await pool.execute(
+                    """UPDATE oab_questoes SET comentarios=$1::jsonb, explicacao=$2
+                       WHERE hash_enunciado=$3 AND fonte<>'fgv'
+                         AND (comentarios IS DISTINCT FROM $1::jsonb OR explicacao IS DISTINCT FROM $2)""",
+                    json.dumps(q["comentarios"], ensure_ascii=False), q["explicacao"], hash_texto(q["enunciado"].strip()))
     props = 0
     for arq in sorted(DATA_DIR.glob("segunda_fase_*.json")):
         for p in json.loads(arq.read_text(encoding="utf-8")):
@@ -217,7 +234,13 @@ def validar_questao(q: dict) -> Optional[dict]:
     if disc not in NOMES:
         return None
     dif = q.get("dificuldade") if q.get("dificuldade") in ("facil", "medio", "dificil") else "medio"
+    com = q.get("comentarios")
+    if isinstance(com, list) and len(com) == 4:
+        com = dict(zip("ABCD", com))
+    com = ({str(k).strip().upper()[:1]: str(v).strip() for k, v in com.items()} if isinstance(com, dict) else {})
+    com = com if all(com.get(x) for x in "ABCD") else None    # só guarda se comentar as quatro
     return {
+        "comentarios": com,
         "disciplina_id": int(disc), "topico": (str(q.get("topico") or "").strip() or None),
         "enunciado": enun, "alternativas": alts, "gabarito": gab, "dificuldade": dif,
         "explicacao": str(q.get("explicacao") or "").strip() or "-",
@@ -235,12 +258,13 @@ async def salvar_questao(pool, bruta: dict, fonte: str = "ia", revisada: bool = 
         return await pool.fetchval(
             """INSERT INTO oab_questoes (disciplina_id, topico, fonte, exame, dificuldade, enunciado,
                    alternativa_a, alternativa_b, alternativa_c, alternativa_d, gabarito, explicacao, fundamento,
-                   revisada, criada_por, hash_enunciado)
-               VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16)
+                   revisada, criada_por, hash_enunciado, comentarios)
+               VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17::jsonb)
                ON CONFLICT (hash_enunciado) DO NOTHING RETURNING id::text""",
             q["disciplina_id"], q["topico"], fonte, q["exame"], q["dificuldade"], q["enunciado"],
             a["A"], a["B"], a["C"], a["D"], q["gabarito"], q["explicacao"], q["fundamento"],
-            revisada, autor, hash_texto(q["enunciado"]))
+            revisada, autor, hash_texto(q["enunciado"]),
+            json.dumps(q["comentarios"], ensure_ascii=False) if q["comentarios"] else None)
     except Exception as exc:
         logger.warning("Questão não salva: %s", exc)
         return None
@@ -311,7 +335,9 @@ Regras absolutas:
   Considere as reformas recentes (ex.: Lei 14.133/2021, EC 103/2019, EC 132/2023, Lei 13.964/2019, Lei 14.181/2021).
 - Distribua as letras corretas entre A, B, C e D.
 - Distratores plausíveis, do mesmo tipo da resposta certa (pegadinhas típicas da FGV, sem ambiguidade).
-- Explicação curta e direta: por que a correta está certa e por que as outras não; indique o fundamento (artigo, súmula).
+- "explicacao": o conceito cobrado e por que a correta está certa, com o fundamento (artigo, súmula).
+- "comentarios": uma ou duas frases para CADA alternativa (A, B, C e D): na correta, por que funciona; em cada errada,
+  por que não funciona (qual regra ela contraria ou com o que confunde). Tom de colega explicando, sem frases feitas.
 - Nunca invente artigo, súmula ou julgado. Se não tiver certeza do fundamento, troque o tema.
 - Português do Brasil. Responda SOMENTE com JSON válido."""
 
@@ -326,7 +352,8 @@ Uma questão para cada tema:
 Formato (lista JSON):
 [{{"topico": "...", "dificuldade": "facil|medio|dificil", "enunciado": "...",
    "alternativas": {{"A": "...", "B": "...", "C": "...", "D": "..."}},
-   "gabarito": "A|B|C|D", "explicacao": "...", "fundamento": "art. X da Lei Y"}}]"""
+   "gabarito": "A|B|C|D", "explicacao": "...",
+   "comentarios": {{"A": "...", "B": "...", "C": "...", "D": "..."}}, "fundamento": "art. X da Lei Y"}}]"""
 
 
 async def gerar_questoes(pool, disc: int, n: int, topico: Optional[str] = None) -> int:

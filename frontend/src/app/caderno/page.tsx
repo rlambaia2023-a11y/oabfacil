@@ -1,12 +1,13 @@
 "use client";
 
+import ComentariosAlternativas from "@/components/ComentariosAlternativas";
 import FonteTag from "@/components/FonteTag";
 import { useCallback, useEffect, useState } from "react";
 import { apiGet, apiPost } from "@/lib/tego-api";
 
 type Item = {
   questao_id: string; disciplina: string; topico: string | null; enunciado: string; alternativas: Record<string, string>;
-  gabarito: string; marcou: string | null; explicacao: string; fundamento: string | null; anotacao: string | null;
+  gabarito: string; marcou: string | null; explicacao: string; fundamento: string | null; anotacao: string | null; comentarios?: Record<string, string> | null;
   revisoes: number; proxima: string; atrasada: boolean; fonte?: string; exame?: string | null;
 };
 type Caderno = { hoje: Item[]; proximas: Item[]; total_proximas: number; dominadas: number; intervalos: number[] };
@@ -47,6 +48,7 @@ function Cartao({ q, intervalos, onFeito }: { q: Item; intervalos: number[]; onF
           ))}
           <p className="small" style={{ lineHeight: 1.6 }}><strong>Por quê:</strong> {q.explicacao}</p>
           {q.fundamento && <p className="small">📖 <strong>Lei seca:</strong> {q.fundamento}</p>}
+          <ComentariosAlternativas comentarios={q.comentarios} gabarito={q.gabarito} marcou={q.marcou} />
           <label className="small" style={{ fontWeight: 600 }}>A regra numa frase (o que diferenciava a certa):</label>
           <input className="in" style={{ marginTop: 4 }} value={nota} onChange={(e) => setNota(e.target.value)} maxLength={1000}
             placeholder="Ex.: prescrição disciplinar = 5 anos da constatação oficial, não do fato" />

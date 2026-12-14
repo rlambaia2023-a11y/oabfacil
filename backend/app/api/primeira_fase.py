@@ -39,7 +39,7 @@ from app.api.auth import get_usuario_atual
 from app.services.db import get_pool
 from app.services.historico import ROLES_DOCENTES, registrar_atividade
 from app.services.oab import (
-    DISCIPLINAS, NOMES, POR_SLUG, PRIMEIRA_FASE, QTD_PROVA, TOPICOS, gerar_questoes, gerar_resumo, salvar_questao,
+    DISCIPLINAS, NOMES, POR_SLUG, PRIMEIRA_FASE, QTD_PROVA, TOPICOS, comentarios_de, gerar_questoes, gerar_resumo, salvar_questao,
 )
 from app.services.simulado_oab import (
     QTD_MATERIA, QTD_PERSONALIZADO, cancelar_preparo, disparar_preparo, minutos_para, preparo_em_andamento, selecionar,
@@ -221,6 +221,7 @@ async def responder_treino(questao_id: str, req: RespTreino, usuario=Depends(get
         q["id"], 1 if certa else 0)
     taxa = _taxa(q["total_acertos"] + (1 if certa else 0), q["total_respostas"] + 1)
     return {"correta": certa, "gabarito": q["gabarito"], "explicacao": q["explicacao"],
+            "comentarios": comentarios_de(q["comentarios"]),
             "fundamento": q["fundamento"], "taxa_acerto_geral": taxa}
 
 
@@ -456,7 +457,7 @@ async def resultado(sid: str, usuario=Depends(get_usuario_atual)):
     rows = await pool.fetch(
         """SELECT i.ordem, i.disciplina_id, i.resposta, i.marcada, q.id AS questao_id, q.enunciado, q.alternativa_a,
                   q.alternativa_b, q.alternativa_c, q.alternativa_d, q.gabarito, q.explicacao, q.fundamento, q.topico,
-                  q.fonte, q.exame
+                  q.fonte, q.exame, q.comentarios
            FROM oab_simulado_itens i JOIN oab_questoes q ON q.id = i.questao_id
            WHERE i.simulado_id=$1 ORDER BY i.ordem""", s["id"])
     por: dict[int, list[int]] = {}
@@ -471,7 +472,8 @@ async def resultado(sid: str, usuario=Depends(get_usuario_atual)):
                       "alternativas": {"A": r["alternativa_a"], "B": r["alternativa_b"],
                                        "C": r["alternativa_c"], "D": r["alternativa_d"]},
                       "resposta": resp, "gabarito": r["gabarito"], "correta": resp == r["gabarito"],
-                      "explicacao": r["explicacao"], "fundamento": r["fundamento"]})
+                      "explicacao": r["explicacao"], "fundamento": r["fundamento"],
+                      "comentarios": comentarios_de(r["comentarios"])})
     por_disc = [{"disciplina": NOMES[d], "total": t, "acertos": a, "taxa": _taxa(a, t)}
                 for d, (t, a) in sorted(por.items())]
     return {"id": str(s["id"]), "modo": s["modo"], "total": s["total_questoes"], "acertos": s["total_acertos"],
@@ -531,6 +533,7 @@ async def listar_questoes(disciplina: Optional[str] = None, busca: Optional[str]
         *args)
     return {"total": total, "pagina": pagina, "questoes": [{
         **_questao_publica(r), "gabarito": r["gabarito"], "explicacao": r["explicacao"], "fundamento": r["fundamento"],
+        "comentarios": comentarios_de(r["comentarios"]),
         "dificuldade": r["dificuldade"], "revisada": r["revisada"], "ativo": r["ativo"],
         "total_respostas": r["total_respostas"], "taxa": _taxa(r["total_acertos"], r["total_respostas"]),
     } for r in rows]}

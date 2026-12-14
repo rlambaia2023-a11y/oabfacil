@@ -12,7 +12,13 @@
   ],
   "gabarito": "D",
   "explicacao": "O art. 43 do EAOAB fixa a prescrição em cinco anos, contados da constatação oficial do fato, e não da data em que ele ocorreu. O prazo de três anos (art. 43, §1º) é o da prescrição intercorrente, quando o processo fica paralisado aguardando despacho ou julgamento.",
-  "fundamento": "Art. 43, caput e §1º, da Lei 8.906/94"
+  "fundamento": "Art. 43, caput e §1º, da Lei 8.906/94",
+  "comentarios": {
+   "A": "Mistura as coisas: o prazo de 5 anos não depende de ação penal nenhuma. O processo disciplinar corre independente do criminal.",
+   "B": "Dez anos não aparece no art. 43. Quem marca essa costuma confundir com o prazo geral do Código Civil.",
+   "C": "Três anos existe, mas é a prescrição intercorrente (processo parado aguardando despacho ou julgamento, art. 43, §1º), não a da pretensão punitiva.",
+   "D": "É a literalidade do art. 43: cinco anos, contados da constatação oficial do fato, e não do dia em que ele aconteceu."
+  }
  },
  {
   "disciplina": "etica",
@@ -27,7 +33,13 @@
   ],
   "gabarito": "C",
   "explicacao": "Ocupantes de cargos vinculados, direta ou indiretamente, à atividade policial de qualquer natureza exercem atividade incompatível com a advocacia (art. 28, V). Incompatibilidade é proibição total, mesmo em causa própria (art. 28, caput). O impedimento contra a Fazenda que remunera é hipótese do art. 30, I, para outros servidores.",
-  "fundamento": "Arts. 27, 28, V, e 30, I, da Lei 8.906/94"
+  "fundamento": "Arts. 27, 28, V, e 30, I, da Lei 8.906/94",
+  "comentarios": {
+   "A": "Errada porque incompatibilidade é proibição total (art. 28, caput). Não existe a exceção da causa própria.",
+   "B": "Isso é impedimento (art. 30, I), que vale para servidor comum. Cargo ligado à atividade policial gera incompatibilidade, que é mais grave.",
+   "C": "Certa. O art. 28, V, alcança ocupantes de cargos vinculados direta ou indiretamente à atividade policial de qualquer natureza. Escrivã entra aí, e incompatível não advoga nem em causa própria.",
+   "D": "O inciso V não fala só em delegado: fala em atividade policial de qualquer natureza."
+  }
  },
  {
   "disciplina": "etica",
@@ -42,7 +54,13 @@
   ],
   "gabarito": "B",
   "explicacao": "Nas causas em que for parte o empregador, os honorários de sucumbência são devidos aos advogados empregados (art. 21 do EAOAB). A regra geral do art. 23 também diz que os honorários de sucumbência pertencem ao advogado.",
-  "fundamento": "Arts. 21 e 23 da Lei 8.906/94"
+  "fundamento": "Arts. 21 e 23 da Lei 8.906/94",
+  "comentarios": {
+   "A": "O Estatuto não condiciona nada a cláusula contratual. O direito decorre da lei (arts. 21 e 23).",
+   "B": "Certa. Quando o empregador é parte, os honorários de sucumbência são dos advogados empregados (art. 21), e a regra geral do art. 23 diz que sucumbência pertence ao advogado.",
+   "C": "Divisão com o empregador só existe quando ele é uma sociedade de advogados, e na forma do acordo entre eles (art. 21, parágrafo único). Empresa comum não entra nisso.",
+   "D": "O salário remunera o trabalho; a sucumbência é verba à parte, paga pelo vencido, e pertence ao advogado. Receber salário não muda isso."
+  }
  },
  {
   "disciplina": "etica",
@@ -57,7 +75,13 @@
   ],
   "gabarito": "A",
   "explicacao": "O Provimento 205/2021 do Conselho Federal admite o marketing jurídico de conteúdo, inclusive em redes sociais, desde que informativo, discreto e sem captação de clientela ou mercantilização. São vedadas a divulgação de preços e a promessa de resultados.",
-  "fundamento": "Provimento 205/2021 do CFOAB; arts. 39 a 41 do Código de Ética e Disciplina"
+  "fundamento": "Provimento 205/2021 do CFOAB; arts. 39 a 41 do Código de Ética e Disciplina",
+  "comentarios": {
+   "A": "Certa. O Provimento 205/2021 libera o marketing jurídico de conteúdo nas redes, desde que informativo e sóbrio, sem captação de clientela nem mercantilização.",
+   "B": "Nada proíbe perfil profissional em rede social. O Provimento 205 regula justamente como usar.",
+   "C": "Divulgar preço e promoção de consulta é mercantilização, vedada pelo Provimento 205 e pelo Código de Ética.",
+   "D": "Prometer resultado é vedado sempre. Não citar o nome do cliente não salva a publicação."
+  }
  },
  {
   "disciplina": "etica",
@@ -72,7 +96,13 @@
   ],
   "gabarito": "D",
   "explicacao": "No substabelecimento com reserva, o substabelecido deve ajustar antecipadamente seus honorários com o substabelecente (art. 26, §2º, do CED). Só no substabelecimento sem reserva exige-se prévio e inequívoco conhecimento do cliente (art. 26, §1º).",
-  "fundamento": "Art. 26, §§1º e 2º, do Código de Ética e Disciplina"
+  "fundamento": "Art. 26, §§1º e 2º, do Código de Ética e Disciplina",
+  "comentarios": {
+   "A": "É o contrário: o substabelecido com reserva não cobra sem a intervenção de quem substabeleceu. O ajuste é com Hugo.",
+   "B": "Ter reserva de poderes não tira o direito aos honorários; só define com quem ele acerta (o substabelecente).",
+   "C": "O Tribunal de Ética não fixa honorário de substabelecido. A regra é ajuste prévio entre os dois advogados.",
+   "D": "Certa. Art. 26, §2º, do CED: o substabelecido com reserva ajusta antecipadamente os honorários com o substabelecente."
+  }
  },
  {
   "disciplina": "etica",
@@ -87,7 +117,13 @@
   ],
   "gabarito": "C",
   "explicacao": "O advogado que renuncia continua, durante os dez dias seguintes à notificação, a representar o mandante, salvo se for substituído antes do fim desse prazo (art. 5º, §3º, do EAOAB; art. 112, §1º, do CPC).",
-  "fundamento": "Art. 5º, §3º, da Lei 8.906/94; art. 112 do CPC"
+  "fundamento": "Art. 5º, §3º, da Lei 8.906/94; art. 112 do CPC",
+  "comentarios": {
+   "A": "A renúncia não depende de homologação, e o advogado não fica até a sentença. Fica só pelos 10 dias do art. 5º, §3º.",
+   "B": "O prazo é de 10 dias, não 30.",
+   "C": "Certa. Pelo art. 5º, §3º, do EAOAB (e art. 112, §1º, do CPC), ele segue representando a cliente nos 10 dias seguintes à notificação, salvo se for substituído antes.",
+   "D": "Os efeitos não são imediatos: há os 10 dias de representação obrigatória para não deixar a parte desamparada."
+  }
  },
  {
   "disciplina": "etica",
@@ -102,7 +138,13 @@
   ],
   "gabarito": "B",
   "explicacao": "Nenhum advogado pode integrar mais de uma sociedade de advogados, constituir mais de uma sociedade unipessoal ou integrar, ao mesmo tempo, uma sociedade de advogados e uma unipessoal com sede ou filial na mesma área territorial do respectivo Conselho Seccional (art. 15, §4º).",
-  "fundamento": "Art. 15, §4º, da Lei 8.906/94"
+  "fundamento": "Art. 15, §4º, da Lei 8.906/94",
+  "comentarios": {
+   "A": "A lei não abre essa exceção de 'não atender os mesmos clientes'. A vedação é objetiva.",
+   "B": "Certa. O art. 15, §4º, proíbe integrar ao mesmo tempo uma sociedade de advogados e uma unipessoal com sede ou filial na área do mesmo Conselho Seccional. Salvador e Feira são ambas da Seccional da Bahia.",
+   "C": "O critério é a área do Conselho Seccional (o estado), não o município.",
+   "D": "Nome igual ou diferente não importa. O problema é a sobreposição dentro da mesma Seccional."
+  }
  },
  {
   "disciplina": "etica",
@@ -117,7 +159,13 @@
   ],
   "gabarito": "A",
   "explicacao": "É direito do advogado examinar, em qualquer instituição responsável por conduzir investigação, mesmo sem procuração, autos de flagrante e de investigações de qualquer natureza, findos ou em andamento, podendo copiar peças e tomar apontamentos (art. 7º, XIV). A procuração só é exigida nos autos sob sigilo (art. 7º, §10).",
-  "fundamento": "Art. 7º, XIV e §10, da Lei 8.906/94; Súmula Vinculante 14"
+  "fundamento": "Art. 7º, XIV e §10, da Lei 8.906/94; Súmula Vinculante 14",
+  "comentarios": {
+   "A": "Certa. O art. 7º, XIV, garante ao advogado, mesmo sem procuração, examinar autos de investigação findos ou em andamento, copiar peças e tomar apontamentos. Procuração só para autos sigilosos (§10).",
+   "B": "Não precisa de autorização judicial: é prerrogativa do advogado direto na lei.",
+   "C": "O inciso XIV fala em investigações 'findas ou em andamento'. Não precisa esperar terminar.",
+   "D": "A procuração só é exigida quando os autos estão sob sigilo (art. 7º, §10), e o enunciado diz que não estão."
+  }
  },
  {
   "disciplina": "filosofia",
@@ -132,7 +180,13 @@
   ],
   "gabarito": "D",
   "explicacao": "Para Kelsen, a norma fundamental não é posta por nenhuma autoridade: é pressuposta pelo pensamento jurídico para fundamentar a validade da primeira constituição histórica e, por consequência, de todo o ordenamento. Não se confunde com a constituição positiva nem com o direito natural.",
-  "fundamento": "KELSEN, Teoria Pura do Direito, cap. V"
+  "fundamento": "KELSEN, Teoria Pura do Direito, cap. V",
+  "comentarios": {
+   "A": "Costume é fonte de direito positivo. A norma fundamental de Kelsen não é um fato social, é um pressuposto lógico.",
+   "B": "Kelsen é positivista e rejeita o direito natural. A Grundnorm não vem da razão nem da moral.",
+   "C": "A Constituição é norma posta pelo constituinte. A norma fundamental é justamente o que fundamenta a validade dessa primeira Constituição.",
+   "D": "Certa. A norma fundamental é pressuposta, não posta: o jurista a supõe para dar validade à primeira Constituição e, a partir dela, a todo o ordenamento."
+  }
  },
  {
   "disciplina": "filosofia",
@@ -147,7 +201,13 @@
   ],
   "gabarito": "C",
   "explicacao": "Hart classifica a regra de reconhecimento como regra secundária: ela estabelece os critérios de validade, permitindo identificar as regras primárias do sistema. A ideia de ordens do soberano é de Austin, que Hart critica; a aplicação de princípios morais nos casos difíceis é tema de Dworkin.",
-  "fundamento": "HART, O Conceito de Direito, caps. V e VI"
+  "fundamento": "HART, O Conceito de Direito, caps. V e VI",
+  "comentarios": {
+   "A": "Ordem do soberano habitualmente obedecida é a teoria de Austin, que Hart critica no começo do livro.",
+   "B": "Princípio moral em caso difícil é tese de Dworkin, crítico de Hart.",
+   "C": "Certa. Para Hart, a regra de reconhecimento é secundária: dá os critérios para identificar quais regras primárias pertencem ao sistema.",
+   "D": "Regra que impõe dever ao cidadão é primária. A de reconhecimento é secundária, porque trata das próprias regras."
+  }
  },
  {
   "disciplina": "constitucional",
@@ -162,7 +222,13 @@
   ],
   "gabarito": "B",
   "explicacao": "O STF entende que a exigência de funcionamento há pelo menos um ano, prevista no art. 5º, LXX, b, refere-se só às associações, não às organizações sindicais. Também não é necessária autorização dos filiados (Súmula 629 do STF).",
-  "fundamento": "Art. 5º, LXX, da CF; Súmula 629 do STF; art. 21 da Lei 12.016/2009"
+  "fundamento": "Art. 5º, LXX, da CF; Súmula 629 do STF; art. 21 da Lei 12.016/2009",
+  "comentarios": {
+   "A": "O STF entende que o requisito de um ano de funcionamento só alcança as associações, não os sindicatos.",
+   "B": "Certa. O art. 5º, LXX, b, exige funcionamento há pelo menos um ano apenas das associações, segundo o STF. Sindicato registrado há seis meses já pode impetrar.",
+   "C": "Sindicato está expressamente no art. 5º, LXX, b, entre os legitimados ao MS coletivo.",
+   "D": "Não precisa de autorização dos filiados: Súmula 629 do STF."
+  }
  },
  {
   "disciplina": "constitucional",
@@ -177,7 +243,13 @@
   ],
   "gabarito": "A",
   "explicacao": "O art. 103, VII, da CF confere legitimidade ao Conselho Federal da OAB, que é legitimado universal (não precisa demonstrar pertinência temática). O Conselho Seccional não consta do rol.",
-  "fundamento": "Art. 103, VII, da CF; art. 2º, VII, da Lei 9.868/99"
+  "fundamento": "Art. 103, VII, da CF; art. 2º, VII, da Lei 9.868/99",
+  "comentarios": {
+   "A": "Certa. O art. 103, VII, da CF dá legitimidade ao Conselho Federal da OAB. O Seccional não está no rol do STF.",
+   "B": "Advogado inscrito não é legitimado. O rol do art. 103 é taxativo.",
+   "C": "Nem contra lei estadual o Seccional propõe ADI no STF: ele simplesmente não está no art. 103.",
+   "D": "Quem é legitimado universal é o Conselho Federal, não o Seccional."
+  }
  },
  {
   "disciplina": "constitucional",
@@ -192,7 +264,13 @@
   ],
   "gabarito": "D",
   "explicacao": "São brasileiros natos os nascidos no estrangeiro de pai ou mãe brasileiros, desde que registrados em repartição brasileira competente ou que venham a residir no Brasil e optem, a qualquer tempo, depois de atingida a maioridade, pela nacionalidade brasileira (art. 12, I, c).",
-  "fundamento": "Art. 12, I, c, da CF"
+  "fundamento": "Art. 12, I, c, da CF",
+  "comentarios": {
+   "A": "Naturalização é outro caminho. Filho de mãe brasileira nascido no exterior pode ser nato, pela opção do art. 12, I, c.",
+   "B": "Não é automático: sem registro em repartição brasileira, ele precisa morar no Brasil e optar depois da maioridade.",
+   "C": "A falta de registro não fecha a porta: a segunda hipótese do art. 12, I, c, é justamente residir no Brasil e optar.",
+   "D": "Certa. Art. 12, I, c: nascido no estrangeiro de mãe brasileira, sem registro, é nato se vier a residir no Brasil e optar, a qualquer tempo, depois da maioridade."
+  }
  },
  {
   "disciplina": "constitucional",
@@ -207,7 +285,13 @@
   ],
   "gabarito": "C",
   "explicacao": "O art. 62, §1º, I, b, da CF veda medida provisória sobre direito penal, processual penal e processual civil, mesmo que haja relevância e urgência.",
-  "fundamento": "Art. 62, §1º, I, b, da CF"
+  "fundamento": "Art. 62, §1º, I, b, da CF",
+  "comentarios": {
+   "A": "Relevância e urgência não bastam: há matérias vedadas à MP mesmo com elas, e direito penal é uma (art. 62, §1º, I, b).",
+   "B": "A vedação vale para qualquer norma penal, seja a pena de reclusão, seja de detenção.",
+   "C": "Certa. O art. 62, §1º, I, b, proíbe medida provisória sobre direito penal, processual penal e processual civil.",
+   "D": "Aprovação posterior não convalida a MP sobre matéria vedada. O vício é de origem."
+  }
  },
  {
   "disciplina": "constitucional",
@@ -222,7 +306,13 @@
   ],
   "gabarito": "B",
   "explicacao": "Compete privativamente à União legislar sobre direito penal (art. 22, I). Os estados só poderiam legislar sobre questões específicas se houvesse lei complementar federal autorizando (art. 22, parágrafo único), o que não ocorre.",
-  "fundamento": "Art. 22, I e parágrafo único, da CF"
+  "fundamento": "Art. 22, I e parágrafo único, da CF",
+  "comentarios": {
+   "A": "Segurança pública não autoriza o estado a criar crime. Definir crime é direito penal, competência privativa da União.",
+   "B": "Certa. Compete privativamente à União legislar sobre direito penal (art. 22, I). O estado só poderia tratar de questão específica com lei complementar federal autorizando (art. 22, parágrafo único).",
+   "C": "Proteção à infância é competência concorrente (art. 24, XV), mas isso não inclui criar tipo penal.",
+   "D": "O tamanho da pena é irrelevante: o vício é de competência."
+  }
  },
  {
   "disciplina": "constitucional",
@@ -237,7 +327,13 @@
   ],
   "gabarito": "A",
   "explicacao": "A petição do habeas data deve ser instruída com prova da recusa ao acesso às informações ou do decurso de mais de dez dias sem decisão (art. 8º, parágrafo único, da Lei 9.507/97). Sem recusa administrativa, não há interesse de agir (Súmula 2 do STJ).",
-  "fundamento": "Art. 5º, LXXII, da CF; art. 8º, parágrafo único, da Lei 9.507/97; Súmula 2 do STJ"
+  "fundamento": "Art. 5º, LXXII, da CF; art. 8º, parágrafo único, da Lei 9.507/97; Súmula 2 do STJ",
+  "comentarios": {
+   "A": "Certa. A inicial precisa vir com prova da recusa ou do decurso de mais de 10 dias sem decisão (art. 8º, parágrafo único, da Lei 9.507/97). Sem isso falta interesse de agir (Súmula 2 do STJ).",
+   "B": "O acesso ao Judiciário não dispensa o requisito legal: sem resistência da administração, não há lide.",
+   "C": "Cabe contra entidades governamentais ou de caráter público (art. 5º, LXXII, a), não só privadas.",
+   "D": "Serve para conhecer informações (alínea a) e também para retificar (alínea b)."
+  }
  },
  {
   "disciplina": "eleitoral",
@@ -252,7 +348,13 @@
   ],
   "gabarito": "D",
   "explicacao": "A idade mínima para Governador é 30 anos (art. 14, §3º, VI, b, da CF) e, como regra, é verificada na data da posse (art. 11, §2º, da Lei 9.504/97). A exceção é a idade de 18 anos para vereador, aferida na data-limite do pedido de registro.",
-  "fundamento": "Art. 14, §3º, VI, da CF; art. 11, §2º, da Lei 9.504/97"
+  "fundamento": "Art. 14, §3º, VI, da CF; art. 11, §2º, da Lei 9.504/97",
+  "comentarios": {
+   "A": "Vice-governador tem a mesma idade mínima de 30 anos.",
+   "B": "35 anos é para Presidente, Vice-Presidente e Senador. Governador é 30 (art. 14, §3º, VI, b).",
+   "C": "A idade é verificada na posse; só a de 18 anos (vereador) é aferida na data-limite do registro (art. 11, §2º, da Lei 9.504/97).",
+   "D": "Certa. Governador exige 30 anos, aferidos na data da posse. Como Joana terá 30 antes da posse, pode concorrer."
+  }
  },
  {
   "disciplina": "eleitoral",
@@ -267,7 +369,13 @@
   ],
   "gabarito": "C",
   "explicacao": "São inelegíveis, no território de jurisdição do titular, o cônjuge e os parentes consanguíneos ou afins até o segundo grau (irmão é colateral de segundo grau) do Prefeito, salvo se já titulares de mandato eletivo e candidatos à reeleição (art. 14, §7º).",
-  "fundamento": "Art. 14, §7º, da CF"
+  "fundamento": "Art. 14, §7º, da CF",
+  "comentarios": {
+   "A": "A inelegibilidade reflexa alcança parentes consanguíneos ou afins até o segundo grau. Irmão é colateral de segundo grau.",
+   "B": "Não depende de o prefeito tentar reeleição. Basta o parentesco e o mesmo território de jurisdição.",
+   "C": "Certa. Art. 14, §7º: são inelegíveis no território de jurisdição do titular o cônjuge e os parentes até o segundo grau, salvo se já titulares de mandato e candidatos à reeleição.",
+   "D": "O §7º não se limita a cargos do Executivo: vereador no mesmo município também é alcançado."
+  }
  },
  {
   "disciplina": "direitos-humanos",
@@ -282,7 +390,13 @@
   ],
   "gabarito": "B",
   "explicacao": "Os tratados de direitos humanos aprovados pelo rito do art. 5º, §3º (dois turnos, três quintos) equivalem a emendas. Os demais, como a Convenção Americana, têm status supralegal (RE 466.343), o que levou à Súmula Vinculante 25, sobre a prisão do depositário infiel.",
-  "fundamento": "Art. 5º, §§2º e 3º, da CF; RE 466.343; Súmula Vinculante 25"
+  "fundamento": "Art. 5º, §§2º e 3º, da CF; RE 466.343; Súmula Vinculante 25",
+  "comentarios": {
+   "A": "Lei complementar não tem nada a ver com tratado de direitos humanos. O STF fala em supralegalidade.",
+   "B": "Certa. Tratado de direitos humanos que não passou pelo rito do art. 5º, §3º, tem status supralegal (RE 466.343), acima da lei e abaixo da Constituição.",
+   "C": "Status de lei ordinária vale para os tratados comuns, que não são de direitos humanos.",
+   "D": "Equivalência a emenda só para os aprovados em dois turnos, por três quintos, em cada Casa (art. 5º, §3º)."
+  }
  },
  {
   "disciplina": "direitos-humanos",
@@ -297,7 +411,13 @@
   ],
   "gabarito": "A",
   "explicacao": "Qualquer pessoa pode apresentar petições à Comissão Interamericana (art. 44 da Convenção), mas só os Estados-Partes e a Comissão têm direito de submeter casos à decisão da Corte (art. 61).",
-  "fundamento": "Arts. 44 e 61 da Convenção Americana sobre Direitos Humanos"
+  "fundamento": "Arts. 44 e 61 da Convenção Americana sobre Direitos Humanos",
+  "comentarios": {
+   "A": "Certa. Pessoa física peticiona à Comissão (art. 44 da Convenção). Só Estados-Partes e a Comissão submetem casos à Corte (art. 61).",
+   "B": "O MPF não tem esse papel no sistema interamericano.",
+   "C": "A Corte Internacional de Justiça é da ONU e julga Estados, não petições de indivíduos.",
+   "D": "O indivíduo não tem acesso direto à Corte Interamericana. Passa antes pela Comissão."
+  }
  },
  {
   "disciplina": "internacional",
@@ -312,7 +432,13 @@
   ],
   "gabarito": "D",
   "explicacao": "Desde a EC 45/2004, compete ao STJ homologar sentenças estrangeiras e conceder exequatur às cartas rogatórias (art. 105, I, i). A execução, depois, cabe aos juízes federais (art. 109, X). O divórcio consensual simples dispensa homologação (art. 961, §5º, do CPC), o que não é o caso.",
-  "fundamento": "Art. 105, I, i, da CF; arts. 960 a 965 do CPC"
+  "fundamento": "Art. 105, I, i, da CF; arts. 960 a 965 do CPC",
+  "comentarios": {
+   "A": "Até a EC 45/2004 era o STF. Hoje a competência é do STJ.",
+   "B": "Juízo de família não homologa sentença estrangeira.",
+   "C": "O juiz federal executa a sentença depois de homologada (art. 109, X), mas não homologa.",
+   "D": "Certa. Art. 105, I, i, da CF: compete ao STJ homologar sentença estrangeira. Divórcio litigioso com partilha precisa passar por lá."
+  }
  },
  {
   "disciplina": "internacional",
@@ -327,7 +453,13 @@
   ],
   "gabarito": "C",
   "explicacao": "A lei do país em que domiciliada a pessoa determina as regras sobre o começo e o fim da personalidade, o nome, a capacidade e os direitos de família (art. 7º da LINDB). O Brasil adota o critério do domicílio, não o da nacionalidade.",
-  "fundamento": "Art. 7º do Decreto-Lei 4.657/42 (LINDB)"
+  "fundamento": "Art. 7º do Decreto-Lei 4.657/42 (LINDB)",
+  "comentarios": {
+   "A": "A LINDB não adota o critério da lei mais favorável para capacidade.",
+   "B": "O Brasil abandonou o critério da nacionalidade e adota o do domicílio (art. 7º).",
+   "C": "Certa. Art. 7º da LINDB: a lei do país de domicílio rege começo e fim da personalidade, nome, capacidade e direitos de família.",
+   "D": "Lugar da celebração é critério para obrigações (art. 9º), não para capacidade."
+  }
  },
  {
   "disciplina": "financeiro",
@@ -342,7 +474,13 @@
   ],
   "gabarito": "B",
   "explicacao": "Pelo princípio da exclusividade (art. 165, §8º), a lei orçamentária não conterá dispositivo estranho à previsão da receita e à fixação da despesa. As únicas ressalvas são a autorização para créditos suplementares e para operações de crédito, ainda que por antecipação de receita.",
-  "fundamento": "Art. 165, §8º, da CF"
+  "fundamento": "Art. 165, §8º, da CF",
+  "comentarios": {
+   "A": "A LOA não pode tratar de 'qualquer matéria financeira'. Só previsão de receita e fixação de despesa, com as ressalvas do art. 165, §8º.",
+   "B": "Certa. Pelo princípio da exclusividade (art. 165, §8º), a LOA não pode ter dispositivo estranho a receita e despesa. Regime de servidor é matéria estranha.",
+   "C": "O vício aqui é de exclusividade, não de anualidade.",
+   "D": "Quórum não convalida matéria estranha ao orçamento."
+  }
  },
  {
   "disciplina": "financeiro",
@@ -357,7 +495,13 @@
   ],
   "gabarito": "A",
   "explicacao": "Os débitos alimentares cujos titulares tenham 60 anos ou mais, sejam portadores de doença grave ou pessoas com deficiência são pagos com preferência sobre todos os demais, até o triplo do valor fixado para RPV; o restante segue a ordem cronológica (art. 100, §2º).",
-  "fundamento": "Art. 100, §§1º e 2º, da CF"
+  "fundamento": "Art. 100, §§1º e 2º, da CF",
+  "comentarios": {
+   "A": "Certa. O art. 100, §2º, dá preferência aos débitos alimentares de titulares com 60 anos ou mais, até o triplo do valor da RPV. O restante segue a fila.",
+   "B": "Doença grave é uma das hipóteses, não a única. A idade de 60 anos já basta.",
+   "C": "Não recebe tudo de imediato: a preferência tem teto (triplo da RPV).",
+   "D": "Há preferência sim, prevista no próprio art. 100, §§1º e 2º."
+  }
  },
  {
   "disciplina": "tributario",
@@ -372,7 +516,13 @@
   ],
   "gabarito": "D",
   "explicacao": "O IR deve respeitar a anterioridade do exercício (art. 150, III, b), mas é exceção à noventena (art. 150, §1º). Assim, a majoração publicada em dezembro já pode ser exigida em 1º de janeiro.",
-  "fundamento": "Art. 150, III, b e c, e §1º, da CF"
+  "fundamento": "Art. 150, III, b e c, e §1º, da CF",
+  "comentarios": {
+   "A": "IR é exceção à noventena, então não precisa esperar 90 dias.",
+   "B": "O IR não é exceção às duas: respeita a anterioridade do exercício.",
+   "C": "Exigir as duas anterioridades seria a regra geral, mas o IR está nas exceções da noventena (art. 150, §1º).",
+   "D": "Certa. O IR respeita a anterioridade do exercício e é exceção à nonagesimal. Lei de 20 de dezembro vale a partir de 1º de janeiro."
+  }
  },
  {
   "disciplina": "tributario",
@@ -387,7 +537,13 @@
   ],
   "gabarito": "C",
   "explicacao": "No RE 330.817 (Tema 593), o STF decidiu que a imunidade do art. 150, VI, d, alcança o livro eletrônico e os suportes exclusivamente utilizados para fixá-lo, como os e-readers. Aparelhos multifuncionais, como tablets, não estão abrangidos.",
-  "fundamento": "Art. 150, VI, d, da CF; RE 330.817; Súmula Vinculante 57"
+  "fundamento": "Art. 150, VI, d, da CF; RE 330.817; Súmula Vinculante 57",
+  "comentarios": {
+   "A": "O STF ampliou: a imunidade não se restringe ao papel e alcança o livro eletrônico.",
+   "B": "Tablet e celular são multifuncionais e ficam de fora. A imunidade só pega suporte exclusivo para leitura.",
+   "C": "Certa. No RE 330.817 (Tema 593) e na Súmula Vinculante 57, o STF estendeu a imunidade ao livro eletrônico e aos suportes exclusivamente usados para fixá-lo, como os e-readers.",
+   "D": "O STF decidiu exatamente o contrário: livro digital é imune."
+  }
  },
  {
   "disciplina": "tributario",
@@ -402,7 +558,13 @@
   ],
   "gabarito": "B",
   "explicacao": "Quando não há declaração nem pagamento, não há o que homologar, e o prazo decadencial segue o art. 173, I, do CTN (Súmula 555 do STJ). O art. 150, §4º, só se aplica quando houve pagamento antecipado sem dolo, fraude ou simulação.",
-  "fundamento": "Arts. 150, §4º, e 173, I, do CTN; Súmula 555 do STJ"
+  "fundamento": "Arts. 150, §4º, e 173, I, do CTN; Súmula 555 do STJ",
+  "comentarios": {
+   "A": "O art. 150, §4º, só vale quando há pagamento antecipado a homologar, e aqui não houve.",
+   "B": "Certa. Sem declaração e sem pagamento não há o que homologar, então o prazo segue o art. 173, I (Súmula 555 do STJ).",
+   "C": "A ciência do Fisco não é marco de contagem previsto no CTN.",
+   "D": "Inscrição em dívida ativa vem depois do lançamento, e a decadência é anterior a isso."
+  }
  },
  {
   "disciplina": "tributario",
@@ -417,7 +579,13 @@
   ],
   "gabarito": "A",
   "explicacao": "Presume-se dissolvida irregularmente a empresa que deixa de funcionar no domicílio fiscal sem comunicar aos órgãos competentes, o que legitima o redirecionamento ao sócio-gerente (Súmula 435 do STJ). Já o simples inadimplemento não gera responsabilidade do sócio (Súmula 430).",
-  "fundamento": "Art. 135, III, do CTN; Súmulas 430 e 435 do STJ"
+  "fundamento": "Art. 135, III, do CTN; Súmulas 430 e 435 do STJ",
+  "comentarios": {
+   "A": "Certa. Súmula 435 do STJ: presume-se dissolvida irregularmente a empresa que deixa o domicílio fiscal sem comunicar, o que legitima redirecionar ao sócio-gerente (art. 135, III, do CTN).",
+   "B": "O redirecionamento é possível quando há infração à lei, como a dissolução irregular.",
+   "C": "Mero inadimplemento não basta: Súmula 430 do STJ.",
+   "D": "Não há exigência de condenação criminal no art. 135 do CTN."
+  }
  },
  {
   "disciplina": "tributario",
@@ -432,7 +600,13 @@
   ],
   "gabarito": "D",
   "explicacao": "O depósito do montante integral suspende a exigibilidade (art. 151, II). Compensação e remissão extinguem o crédito (art. 156, II e IV); isenção o exclui (art. 175, I).",
-  "fundamento": "Arts. 151, 156 e 175 do CTN"
+  "fundamento": "Arts. 151, 156 e 175 do CTN",
+  "comentarios": {
+   "A": "Remissão é perdão da dívida: extingue o crédito (art. 156, IV).",
+   "B": "Compensação também extingue (art. 156, II).",
+   "C": "Isenção exclui o crédito (art. 175, I), nem chega a suspender.",
+   "D": "Certa. O depósito do montante integral suspende a exigibilidade (art. 151, II)."
+  }
  },
  {
   "disciplina": "administrativo",
@@ -447,7 +621,13 @@
   ],
   "gabarito": "C",
   "explicacao": "No Tema 940, o STF fixou que a ação deve ser ajuizada contra o Estado ou a pessoa jurídica de direito privado prestadora de serviço público, e não contra o agente (teoria da dupla garantia), assegurado o regresso em caso de dolo ou culpa (art. 37, §6º).",
-  "fundamento": "Art. 37, §6º, da CF; RE 1.027.633 (Tema 940)"
+  "fundamento": "Art. 37, §6º, da CF; RE 1.027.633 (Tema 940)",
+  "comentarios": {
+   "A": "Não há litisconsórcio necessário. Pelo Tema 940, o servidor nem pode ser réu direto da vítima.",
+   "B": "A responsabilidade do Estado é objetiva (art. 37, §6º), Bruno não precisa provar culpa.",
+   "C": "Certa. No Tema 940, o STF fixou a dupla garantia: a vítima processa o Estado, que depois tem regresso contra o agente em caso de dolo ou culpa.",
+   "D": "O STF afastou essa escolha: a ação é contra o Estado."
+  }
  },
  {
   "disciplina": "administrativo",
@@ -462,7 +642,13 @@
   ],
   "gabarito": "B",
   "explicacao": "O diálogo competitivo (art. 6º, XLII, e art. 32) serve a esse fim. As modalidades da Lei 14.133 são pregão, concorrência, concurso, leilão e diálogo competitivo (art. 28); tomada de preços e convite deixaram de existir.",
-  "fundamento": "Arts. 28 e 32 da Lei 14.133/2021"
+  "fundamento": "Arts. 28 e 32 da Lei 14.133/2021",
+  "comentarios": {
+   "A": "Convite deixou de existir na Lei 14.133.",
+   "B": "Certa. O diálogo competitivo (art. 6º, XLII, e art. 32) serve para contratar solução inovadora, com diálogos com licitantes pré-selecionados antes das propostas finais.",
+   "C": "Tomada de preços também foi extinta na Lei 14.133.",
+   "D": "Concurso é para escolha de trabalho técnico, científico ou artístico, com prêmio. Não tem fase de diálogo."
+  }
  },
  {
   "disciplina": "administrativo",
@@ -477,7 +663,13 @@
   ],
   "gabarito": "A",
   "explicacao": "Com a Lei 14.230/2021, só são atos de improbidade as condutas dolosas (art. 1º, §§1º e 2º, da Lei 8.429/92). A modalidade culposa foi extinta, o que não afasta eventual responsabilidade civil ou disciplinar do servidor.",
-  "fundamento": "Art. 1º, §§1º a 3º, e art. 10 da Lei 8.429/92 (redação da Lei 14.230/2021)"
+  "fundamento": "Art. 1º, §§1º a 3º, e art. 10 da Lei 8.429/92 (redação da Lei 14.230/2021)",
+  "comentarios": {
+   "A": "Certa. Depois da Lei 14.230/2021, só conduta dolosa é ato de improbidade (art. 1º, §§1º e 2º). A culposa saiu da lei.",
+   "B": "Improbidade culposa foi extinta. Ele pode responder no civil ou no disciplinar, mas não por improbidade.",
+   "C": "Não existe a 'improbidade só com multa' para conduta culposa.",
+   "D": "Nem a culpa grave sobreviveu: o art. 10 também passou a exigir dolo."
+  }
  },
  {
   "disciplina": "administrativo",
@@ -492,7 +684,13 @@
   ],
   "gabarito": "D",
   "explicacao": "O direito da Administração de anular atos de que decorram efeitos favoráveis aos destinatários decai em cinco anos, contados da data em que foram praticados, salvo comprovada má-fé (art. 54 da Lei 9.784/99).",
-  "fundamento": "Art. 54 da Lei 9.784/99; Súmula 473 do STF"
+  "fundamento": "Art. 54 da Lei 9.784/99; Súmula 473 do STF",
+  "comentarios": {
+   "A": "A Administração pode anular por autotutela, sem ir ao Judiciário (Súmula 473 do STF). O problema aqui é o prazo.",
+   "B": "Para atos favoráveis ao administrado, há prazo: 5 anos, salvo má-fé (art. 54).",
+   "C": "Ato ilegal se anula; revogação é para ato válido inconveniente e não retroage.",
+   "D": "Certa. Pelo art. 54 da Lei 9.784/99, o direito de anular ato favorável decai em 5 anos, salvo má-fé. Já se passaram seis e a servidora estava de boa-fé."
+  }
  },
  {
   "disciplina": "administrativo",
@@ -507,7 +705,13 @@
   ],
   "gabarito": "C",
   "explicacao": "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo efetivo em virtude de concurso (art. 41), sendo condição a avaliação especial de desempenho (art. 41, §4º).",
-  "fundamento": "Art. 41, caput e §4º, da CF"
+  "fundamento": "Art. 41, caput e §4º, da CF",
+  "comentarios": {
+   "A": "A avaliação especial de desempenho é condição (art. 41, §4º), não dá para dispensar.",
+   "B": "Dois anos era a regra antes da EC 19/1998. Hoje são três.",
+   "C": "Certa. Art. 41: estabilidade após três anos de efetivo exercício, com avaliação especial de desempenho por comissão (§4º).",
+   "D": "A posse não gera estabilidade; ela começa o estágio probatório."
+  }
  },
  {
   "disciplina": "ambiental",
@@ -522,7 +726,13 @@
   ],
   "gabarito": "B",
   "explicacao": "As obrigações ambientais acompanham o bem (propter rem) e podem ser exigidas do proprietário ou possuidor atual ou dos anteriores, à escolha do credor (Súmula 623 do STJ; art. 2º, §2º, do Código Florestal). A responsabilidade civil ambiental é objetiva e a pretensão de reparação é imprescritível (Tema 999 do STF).",
-  "fundamento": "Súmula 623 do STJ; art. 2º, §2º, da Lei 12.651/2012; art. 14, §1º, da Lei 6.938/81"
+  "fundamento": "Súmula 623 do STJ; art. 2º, §2º, da Lei 12.651/2012; art. 14, §1º, da Lei 6.938/81",
+  "comentarios": {
+   "A": "A reparação do dano ambiental é imprescritível (Tema 999 do STF). Não há corte de 5 anos.",
+   "B": "Certa. Súmula 623 do STJ: a obrigação ambiental é propter rem e pode ser cobrada do proprietário atual ou dos anteriores, à escolha do credor.",
+   "C": "A responsabilidade civil ambiental é objetiva (art. 14, §1º, da Lei 6.938/81). Não depende de culpa.",
+   "D": "A obrigação acompanha o imóvel, então também alcança Roberto, o dono atual."
+  }
  },
  {
   "disciplina": "ambiental",
@@ -537,6 +747,12 @@
   ],
   "gabarito": "A",
   "explicacao": "A LC 140/2011 determina que os empreendimentos e atividades são licenciados ou autorizados por um único ente federativo (art. 13). Os demais podem se manifestar de forma não vinculante no processo.",
-  "fundamento": "Art. 13 da Lei Complementar 140/2011"
+  "fundamento": "Art. 13 da Lei Complementar 140/2011",
+  "comentarios": {
+   "A": "Certa. Art. 13 da LC 140/2011: o empreendimento é licenciado por um único ente federativo. Os outros podem se manifestar, sem vincular.",
+   "B": "Licença tripla é exatamente o que a LC 140 quis acabar.",
+   "C": "A União licencia só o que está no art. 7º. Impacto local é do município (art. 9º, XIV).",
+   "D": "A licença municipal vale por si. O estado pode opinar, mas não confirmar nem anular."
+  }
  }
 ]

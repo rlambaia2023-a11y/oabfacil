@@ -30,7 +30,7 @@ export type ResultadoSimulado = {
   id: string; modo: string; total: number; acertos: number; respondidas: number; nota: number; aprovado: boolean;
   meta: string; por_disciplina: { disciplina: string; total: number; acertos: number; taxa: number | null }[];
   itens: (ItemSimulado & { questao_id: string; topico: string | null; gabarito: string; correta: boolean;
-    explicacao: string; fundamento: string | null })[];
+    explicacao: string; fundamento: string | null; comentarios?: Record<string, string> | null })[];
 };
 
 export type Area2F = {

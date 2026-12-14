@@ -100,6 +100,8 @@ async def main_test():
             gab = await pool.fetchval("SELECT gabarito FROM oab_questoes WHERE id=$1::uuid", q["id"])
             r = await c.post(f"/api/oab/treino/{q['id']}/responder", json={"resposta": gab}, headers=aluno)
             check(r.json()["correta"] is True and r.json()["fundamento"], "acerto + fundamento")
+            cm = r.json().get("comentarios") or {}
+            check(sorted(cm) == ["A", "B", "C", "D"] and all(len(v) > 20 for v in cm.values()), "comentário de cada alternativa")
             for _ in range(3):   # filosofia tem 2 no banco: a 3ª já é repetida (sem IA)
                 r = await c.get("/api/oab/treino/proxima", params={"disciplina": "filosofia"}, headers=aluno)
                 qq = r.json()["questao"]
