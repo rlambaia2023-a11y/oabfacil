@@ -642,3 +642,7 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .9rem; }
 
 .bar { height: 8px; background: #eef1f5; border-radius: 4px; overflow: hidden; }
 .bar > i { display: block; height: 100%; background: var(--brand); }
+
+/* itens de grade não alargam a página com texto longo (ex.: nome de matéria no celular) */
+.grid > *, .dash-mid > * { min-width: 0; }
+select.in { max-width: 100%; }

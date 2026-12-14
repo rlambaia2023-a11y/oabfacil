@@ -125,6 +125,7 @@ async def main_test():
             r = await c.post(f"/api/oab/simulados/{sid}/comecar", headers=aluno)
             itens = r.json()["itens"]
             check(len(itens) == 8 and r.json()["prazo"], "começou com cronômetro")
+            check(all(x.get("fonte") for x in itens), "cada questão do simulado diz a origem (FGV ou inédita)")
             gabs = {x["ordem"]: x["gabarito"] for x in await pool.fetch(
                 "SELECT i.ordem, q.gabarito FROM oab_simulado_itens i JOIN oab_questoes q ON q.id=i.questao_id WHERE simulado_id=$1::uuid", sid)}
             for o in range(1, 9):

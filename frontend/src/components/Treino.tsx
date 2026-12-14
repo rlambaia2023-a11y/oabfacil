@@ -1,5 +1,6 @@
 "use client";
 
+import FonteTag from "@/components/FonteTag";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { apiGet, apiPost } from "@/lib/tego-api";
 import { Questao } from "@/lib/oab";
@@ -57,8 +58,7 @@ export default function Treino({ disciplina, topico, onRespondeu }: {
       <div className="row between" style={{ marginBottom: 8 }}>
         <span className="row" style={{ gap: 6 }}>
           {q.topico && <span className="pill gray">{q.topico}</span>}
-          {q.fonte === "fgv" && <span className="pill accent">FGV{q.exame ? ` · ${q.exame}` : ""}</span>}
-          {q.fonte === "ia" && <span className="pill gray">Inédita</span>}
+          <FonteTag fonte={q.fonte} exame={q.exame} />
         </span>
         {placar.total > 0 && <span className="small muted">Nesta sessão: <strong>{placar.certas}/{placar.total}</strong></span>}
       </div>

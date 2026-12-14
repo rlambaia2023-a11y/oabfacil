@@ -1,12 +1,13 @@
 "use client";
 
+import FonteTag from "@/components/FonteTag";
 import { useCallback, useEffect, useState } from "react";
 import { apiGet, apiPost } from "@/lib/tego-api";
 
 type Item = {
   questao_id: string; disciplina: string; topico: string | null; enunciado: string; alternativas: Record<string, string>;
   gabarito: string; marcou: string | null; explicacao: string; fundamento: string | null; anotacao: string | null;
-  revisoes: number; proxima: string; atrasada: boolean;
+  revisoes: number; proxima: string; atrasada: boolean; fonte?: string; exame?: string | null;
 };
 type Caderno = { hoje: Item[]; proximas: Item[]; total_proximas: number; dominadas: number; intervalos: number[] };
 
@@ -25,6 +26,7 @@ function Cartao({ q, intervalos, onFeito }: { q: Item; intervalos: number[]; onF
     <div className="card">
       <div className="row" style={{ gap: 6, marginBottom: 6 }}>
         <span className="pill gray">{q.disciplina}</span>
+        <FonteTag fonte={q.fonte} exame={q.exame} />
         {q.topico && <span className="pill gray">{q.topico}</span>}
         <span className="pill accent">revisão {q.revisoes + 1} de {intervalos.length}</span>
         {q.atrasada && <span className="pill warn">atrasada</span>}

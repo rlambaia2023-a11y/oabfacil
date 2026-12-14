@@ -264,13 +264,13 @@ async def _estado(pool, s, usuario) -> dict:
     itens = []
     if s["status"] == "em_andamento":
         rows = await pool.fetch(
-            """SELECT i.ordem, i.resposta, i.marcada, i.disciplina_id, q.enunciado,
+            """SELECT i.ordem, i.resposta, i.marcada, i.disciplina_id, q.enunciado, q.fonte, q.exame,
                       q.alternativa_a, q.alternativa_b, q.alternativa_c, q.alternativa_d
                FROM oab_simulado_itens i JOIN oab_questoes q ON q.id = i.questao_id
                WHERE i.simulado_id = $1 ORDER BY i.ordem""", s["id"])
         itens = [{"ordem": r["ordem"], "disciplina": NOMES.get(r["disciplina_id"]),
                   "resposta": (r["resposta"] or "").strip() or None, "marcada": r["marcada"],
-                  "enunciado": r["enunciado"],
+                  "enunciado": r["enunciado"], "fonte": r["fonte"], "exame": r["exame"],
                   "alternativas": {"A": r["alternativa_a"], "B": r["alternativa_b"],
                                    "C": r["alternativa_c"], "D": r["alternativa_d"]}} for r in rows]
     prazo = _prazo(s)
@@ -455,7 +455,8 @@ async def resultado(sid: str, usuario=Depends(get_usuario_atual)):
         raise HTTPException(409, "O resultado sai quando você entregar ou o tempo acabar.")
     rows = await pool.fetch(
         """SELECT i.ordem, i.disciplina_id, i.resposta, i.marcada, q.id AS questao_id, q.enunciado, q.alternativa_a,
-                  q.alternativa_b, q.alternativa_c, q.alternativa_d, q.gabarito, q.explicacao, q.fundamento, q.topico
+                  q.alternativa_b, q.alternativa_c, q.alternativa_d, q.gabarito, q.explicacao, q.fundamento, q.topico,
+                  q.fonte, q.exame
            FROM oab_simulado_itens i JOIN oab_questoes q ON q.id = i.questao_id
            WHERE i.simulado_id=$1 ORDER BY i.ordem""", s["id"])
     por: dict[int, list[int]] = {}
@@ -466,7 +467,7 @@ async def resultado(sid: str, usuario=Depends(get_usuario_atual)):
         par[0] += 1
         par[1] += 1 if resp == r["gabarito"] else 0
         itens.append({"ordem": r["ordem"], "questao_id": str(r["questao_id"]), "disciplina": NOMES.get(r["disciplina_id"]),
-                      "topico": r["topico"], "enunciado": r["enunciado"],
+                      "topico": r["topico"], "enunciado": r["enunciado"], "fonte": r["fonte"], "exame": r["exame"],
                       "alternativas": {"A": r["alternativa_a"], "B": r["alternativa_b"],
                                        "C": r["alternativa_c"], "D": r["alternativa_d"]},
                       "resposta": resp, "gabarito": r["gabarito"], "correta": resp == r["gabarito"],

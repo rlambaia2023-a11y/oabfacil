@@ -1,5 +1,6 @@
 "use client";
 
+import FonteTag from "@/components/FonteTag";
 import Link from "next/link";
 import { useParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -118,6 +119,7 @@ export default function RespostaPage() {
           <span className="row" style={{ gap: 6 }}>
             <span className="pill">{p.tipo === "peca" ? "Peça profissional" : "Questão discursiva"} · {nota2(p.valor)}</span>
             <span className="pill gray">{p.area}</span>
+            <FonteTag fonte={p.fonte} exame={p.exame} />
             <span className={`pill ${STATUS_2F[r.status]?.cor ?? "gray"}`}>{STATUS_2F[r.status]?.rotulo ?? r.status}</span>
             {r.aluno && docente && <span className="pill gray">Aluno: {r.aluno}</span>}
           </span>

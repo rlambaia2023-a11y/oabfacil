@@ -1,5 +1,6 @@
 "use client";
 
+import FonteTag from "@/components/FonteTag";
 import Link from "next/link";
 import { useParams, useRouter } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -153,6 +154,7 @@ export default function SimuladoRunner() {
           <div className="card">
             <div className="row between" style={{ marginBottom: 8 }}>
               <span className="pill gray" style={{ whiteSpace: "normal" }}>Questão {it.ordem} · {it.disciplina}</span>
+              <FonteTag fonte={it.fonte} exame={it.exame} />
               <button className={`btn sm ${it.marcada ? "accent" : ""}`} onClick={() => responder(it.ordem, { marcada: !it.marcada })}>
                 {it.marcada ? "★ Marcada para revisar" : "☆ Marcar para revisar"}
               </button>
@@ -236,6 +238,7 @@ export default function SimuladoRunner() {
             <div className="row" style={{ gap: 6, marginBottom: 6 }}>
               <span className={`pill ${q.correta ? "ok" : "bad"}`}>{q.ordem}. {q.correta ? "Acertou" : q.resposta ? `Marcou ${q.resposta}` : "Em branco"}</span>
               <span className="pill gray">{q.disciplina}</span>
+              <FonteTag fonte={q.fonte} exame={q.exame} />
               {q.marcada && <span className="pill accent">★ marcada</span>}
             </div>
             <p style={{ whiteSpace: "pre-wrap", lineHeight: 1.55, margin: "0 0 8px" }}>{q.enunciado}</p>

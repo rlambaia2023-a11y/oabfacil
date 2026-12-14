@@ -15,7 +15,7 @@ export type Questao = {
 };
 
 export type ItemSimulado = {
-  ordem: number; disciplina: string; resposta: string | null; marcada: boolean; enunciado: string;
+  ordem: number; disciplina: string; fonte?: string; exame?: string | null; resposta: string | null; marcada: boolean; enunciado: string;
   alternativas: Record<"A" | "B" | "C" | "D", string>;
 };
 

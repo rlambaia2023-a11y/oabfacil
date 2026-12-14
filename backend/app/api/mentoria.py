@@ -182,7 +182,7 @@ async def deletar_aula(aula_id: str, usuario=Depends(get_usuario_atual)):
 
 
 @router.get("/assuntos")
-async def listar_assuntos():
+async def listar_assuntos(usuario=Depends(get_usuario_atual)):
     """Lista assuntos disponíveis na mentoria."""
     pool = await get_pool()
     if not pool:

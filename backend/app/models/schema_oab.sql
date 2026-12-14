@@ -69,7 +69,7 @@ CREATE TABLE IF NOT EXISTS oab_simulado_itens (
     respondida_em TIMESTAMPTZ,
     UNIQUE (simulado_id, ordem)
 );
-CREATE INDEX IF NOT EXISTS idx_oab_itens_sim ON oab_simulado_itens(simulado_id, ordem);
+DROP INDEX IF EXISTS idx_oab_itens_sim;   -- duplicava o índice da UNIQUE (simulado_id, ordem)
 
 -- Toda resposta dada (treino ou simulado) — base do histórico e do desempenho
 CREATE TABLE IF NOT EXISTS oab_respostas (

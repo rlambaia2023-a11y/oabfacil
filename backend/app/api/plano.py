@@ -158,7 +158,7 @@ async def caderno(usuario=Depends(get_usuario_atual)):
            ON CONFLICT DO NOTHING""", usuario["id"])
     rows = await pool.fetch(
         """SELECT c.*, q.disciplina_id, q.topico, q.enunciado, q.alternativa_a, q.alternativa_b, q.alternativa_c,
-                  q.alternativa_d, q.gabarito, q.explicacao, q.fundamento,
+                  q.alternativa_d, q.gabarito, q.explicacao, q.fundamento, q.fonte, q.exame,
                   (SELECT r.resposta FROM oab_respostas r WHERE r.usuario_id = c.usuario_id AND r.questao_id = c.questao_id
                      AND NOT r.correta ORDER BY r.created_at DESC LIMIT 1) AS marcou
            FROM oab_caderno c JOIN oab_questoes q ON q.id = c.questao_id
@@ -174,6 +174,7 @@ async def caderno(usuario=Depends(get_usuario_atual)):
                 "enunciado": r["enunciado"], "alternativas": {"A": r["alternativa_a"], "B": r["alternativa_b"],
                 "C": r["alternativa_c"], "D": r["alternativa_d"]}, "gabarito": r["gabarito"], "marcou": (r["marcou"] or "").strip() or None,
                 "explicacao": r["explicacao"], "fundamento": r["fundamento"], "anotacao": r["anotacao"],
+                "fonte": r["fonte"], "exame": r["exame"],
                 "revisoes": r["revisoes"], "proxima": quando.isoformat(), "atrasada": quando < hoje}
         (hoje_lista if quando <= hoje else proximas).append(item)
     proximas.sort(key=lambda x: x["proxima"])

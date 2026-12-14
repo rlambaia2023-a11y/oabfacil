@@ -69,8 +69,8 @@ export default function InicioPainel() {
           <div className="section-title">Onde focar agora<Link href="/primeira-fase">Todas as matérias</Link></div>
           {!h ? <p className="small muted">Carregando…</p> : fracas.map((a) => (
             <Link key={a.area_id} href={`/primeira-fase/${a.area_id}`} className="row between"
-              style={{ padding: "8px 0", borderBottom: "1px solid var(--line)", color: "inherit", textDecoration: "none", flexWrap: "nowrap" }}>
-              <span style={{ minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+              style={{ padding: "8px 0", borderBottom: "1px solid var(--line)", color: "inherit", textDecoration: "none", flexWrap: "nowrap", display: "flex", width: "100%", gap: 8 }}>
+              <span style={{ flex: "1 1 0", minWidth: 0, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
                 {a.nome} <span className="tiny muted">· {a.questoes_prova} na prova</span>
               </span>
               <strong className="small" style={{ color: corTaxa(a.taxa), flexShrink: 0 }}>{a.total ? `${a.taxa}%` : "não estudada"}</strong>
