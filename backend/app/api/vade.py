@@ -162,7 +162,8 @@ async def questoes_relacionadas(area: str, tema: str = Query("", max_length=200)
             return {"questoes": []}
     busca = tema.strip()
     rows = await pool.fetch(
-        """SELECT id, enunciado, alternativas, gabarito, topico, disciplina_id
+        """SELECT id, enunciado, alternativa_a, alternativa_b, alternativa_c, alternativa_d,
+                  gabarito, topico, disciplina_id
            FROM oab_questoes
            WHERE ativa = TRUE AND (
                ($1::int IS NOT NULL AND disciplina_id = $1::int)
@@ -173,12 +174,14 @@ async def questoes_relacionadas(area: str, tema: str = Query("", max_length=200)
         disc_id,
         f"%{busca}%" if busca else "%%",
     )
-    import json as _json
     questoes = []
     for q in rows:
-        alts = q["alternativas"]
-        if isinstance(alts, str):
-            alts = _json.loads(alts)
+        alts = [
+            {"letra": "A", "texto": q["alternativa_a"] or ""},
+            {"letra": "B", "texto": q["alternativa_b"] or ""},
+            {"letra": "C", "texto": q["alternativa_c"] or ""},
+            {"letra": "D", "texto": q["alternativa_d"] or ""},
+        ]
         questoes.append({
             "id": str(q["id"]),
             "enunciado": q["enunciado"][:300] + ("…" if len(q["enunciado"]) > 300 else ""),

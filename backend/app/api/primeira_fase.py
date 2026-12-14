@@ -828,7 +828,8 @@ async def flashcards(disciplina: Optional[str] = None, topico: Optional[str] = N
 
     where = " AND ".join(cond)
     rows = await pool.fetch(
-        f"""SELECT q.id, q.disciplina_id, q.topico, q.enunciado, q.alternativas, q.gabarito
+        f"""SELECT q.id, q.disciplina_id, q.topico, q.enunciado,
+                   q.alternativa_a, q.alternativa_b, q.alternativa_c, q.alternativa_d, q.gabarito
             FROM oab_questoes q
             LEFT JOIN (
                 SELECT questao_id, MAX(created_at) AS ultima
@@ -843,9 +844,12 @@ async def flashcards(disciplina: Optional[str] = None, topico: Optional[str] = N
 
     cards = []
     for q in rows:
-        alts = q["alternativas"]
-        if isinstance(alts, str):
-            alts = json.loads(alts)
+        alts = [
+            {"letra": "A", "texto": q["alternativa_a"] or ""},
+            {"letra": "B", "texto": q["alternativa_b"] or ""},
+            {"letra": "C", "texto": q["alternativa_c"] or ""},
+            {"letra": "D", "texto": q["alternativa_d"] or ""},
+        ]
         cards.append({
             "id": str(q["id"]),
             "disciplina_id": q["disciplina_id"],
