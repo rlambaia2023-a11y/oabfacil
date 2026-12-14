@@ -4,7 +4,7 @@ import React, { useCallback, useEffect, useRef, useState } from "react";
 import { apiDelete, apiGet, apiPost } from "@/lib/tego-api";
 import Markdown from "@/components/Markdown";
 
-type Fonte = { titulo: string; url: string };
+type Fonte = { titulo: string; url: string; oficial?: boolean };
 type Item = {
   id?: string;
   pergunta: string;
@@ -54,6 +54,12 @@ function Resposta({ item, onApagar }: { item: Item; onApagar?: () => void }) {
             {item.fontes.map((f) => (
               <li key={f.url} style={{ marginBottom: 3, wordBreak: "break-word" }}>
                 <a href={f.url} target="_blank" rel="noopener noreferrer">{f.titulo}</a>
+                {f.oficial && (
+                  <>
+                    {" "}
+                    <span className="pill ok">oficial</span>
+                  </>
+                )}
               </li>
             ))}
           </ol>

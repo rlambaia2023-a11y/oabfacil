@@ -11,6 +11,8 @@ Ordem de tentativa:
 import json
 import logging
 import os
+import re
+from urllib.parse import urlparse
 
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
@@ -36,6 +38,8 @@ Seu trabalho é responder dúvidas de Direito voltadas à 1ª e à 2ª fase da O
   parecer óbvia, e baseie as citações nas fontes encontradas. Resposta sem busca não serve aqui.
 - Confira a resposta na lei vigente (Constituição, códigos e leis no site do Planalto), em súmulas e teses
   do STF, STJ e TST, e no Estatuto da Advocacia, Regulamento Geral e Código de Ética da OAB.
+- Priorize fontes oficiais na busca (Planalto, STF, STJ, TST, outros tribunais, OAB e FGV). Site de
+  resposta pronta de tarefa (Brainly e parecidos) não é fonte: ignore e busque a fonte primária.
 - Considere as mudanças recentes (ex.: Lei 14.133/2021, EC 103/2019, EC 132/2023, Pacote Anticrime).
 - Diga onde a doutrina ou os tribunais divergem e qual posição a FGV costuma adotar.
 - Se a pergunta for de 2ª fase, indique a peça cabível, o fundamento e a estrutura esperada.
@@ -89,6 +93,62 @@ def _dedup(fontes: list[dict]) -> list[dict]:
     return saida[:12]
 
 
+_DOMINIOS_REPUTADOS = (
+    "migalhas.com.br",
+    "conjur.com.br",
+    "jota.info",
+    "dizerodireito.com.br",
+)
+_DOMINIOS_FRACOS = (
+    "brainly.com.br",
+    "brainly.com",
+    "passeidireto.com",
+    "studocu.com",
+    "chegg.com",
+)
+_RE_SECCIONAL_OAB = re.compile(r"(?:^|\.)oab[a-z]+\.org\.br$")
+
+
+def _host(url: str) -> str:
+    texto = (url or "").strip()
+    if texto and "://" not in texto:
+        texto = "//" + texto
+    return (urlparse(texto).hostname or "").lower().rstrip(".")
+
+
+def _host_eh(host: str, dominio: str) -> bool:
+    return host == dominio or host.endswith("." + dominio)
+
+
+def _faixa_fonte(host: str) -> int | None:
+    """0 = oficial, 1 = reputada jurídica, 2 = demais, None = fraca (descartar)."""
+    if any(_host_eh(host, dominio) for dominio in _DOMINIOS_FRACOS):
+        return None
+    if (
+        host.endswith((".gov.br", ".jus.br", ".leg.br"))
+        or _host_eh(host, "oab.org.br")
+        or _host_eh(host, "cfoab.org.br")
+        or _host_eh(host, "fgv.br")
+        or _RE_SECCIONAL_OAB.search(host)
+    ):
+        return 0
+    if any(_host_eh(host, dominio) for dominio in _DOMINIOS_REPUTADOS):
+        return 1
+    return 2
+
+
+def _priorizar_fontes(fontes: list[dict]) -> list[dict]:
+    """Ordena oficiais, reputadas e demais; descarta fontes fracas e marca as oficiais."""
+    classificadas = []
+    for ordem, fonte in enumerate(fontes):
+        faixa = _faixa_fonte(_host(fonte.get("url", "")))
+        if faixa is None:
+            continue
+        classificadas.append((faixa, ordem, {**fonte, "oficial": faixa == 0}))
+    classificadas.sort(key=lambda item: (item[0], item[1]))
+    return [fonte for _faixa, _ordem, fonte in classificadas]
+
+
 async def _gemini_com_busca(prompt: str, exigir_busca: bool = False) -> tuple[str, list[dict], int]:
     if not GOOGLE_API_KEY:
         raise RuntimeError("GOOGLE_API_KEY não configurado.")
@@ -98,7 +158,8 @@ async def _gemini_com_busca(prompt: str, exigir_busca: bool = False) -> tuple[st
     if exigir_busca:
         prompt += (
             "\n\nImportante: pesquise na web agora, antes de responder, e confira a lei, a súmula "
-            "ou o julgado citado nas fontes encontradas. Não responda só de memória."
+            "ou o julgado citado nas fontes encontradas, priorizando fontes oficiais "
+            "(Planalto, STF, STJ, TST, outros tribunais, OAB e FGV). Não responda só de memória."
         )
     client = genai.Client(api_key=GOOGLE_API_KEY)
     resp = await client.aio.models.generate_content(
@@ -126,9 +187,12 @@ async def _gemini_com_busca(prompt: str, exigir_busca: bool = False) -> tuple[st
     except Exception:  # sem metadados de busca: segue só com o texto
         pass
     fontes = _dedup(fontes)
+    total_fontes = len(fontes)
+    fontes = _priorizar_fontes(fontes)
     logger.info(
-        "Pergunte à IA — modelo %s, buscas na web: %d, fontes retornadas: %d",
-        PERGUNTE_IA_MODEL, buscas, len(fontes),
+        "Pergunte à IA — modelo %s, buscas na web: %d, fontes retornadas: %d, "
+        "fontes fracas descartadas: %d",
+        PERGUNTE_IA_MODEL, buscas, len(fontes), total_fontes - len(fontes),
     )
     return texto, fontes, buscas
 

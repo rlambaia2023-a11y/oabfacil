@@ -126,5 +126,73 @@ class TestFontesDoTiraDuvidas(unittest.TestCase):
         self.assertEqual(r["resposta"], "texto do fallback sem busca")
 
 
+class TestPriorizacaoDeFontes(unittest.TestCase):
+    @staticmethod
+    def _fonte(url):
+        return {"titulo": url, "url": url}
+
+    def test_oficiais_primeiro_reputadas_depois_e_fracas_fora(self):
+        fontes = [
+            self._fonte("https://www.migalhas.com.br/noticia"),
+            self._fonte("https://brainly.com.br/tarefa/123"),
+            self._fonte("https://exemplo.com/artigo"),
+            self._fonte("https://www.oabrs.org.br/noticia"),
+            self._fonte("https://www.planalto.gov.br/ccivil_03/leis/l10406.htm"),
+            self._fonte("https://www.conjur.com.br/noticia"),
+            self._fonte("https://www.stj.jus.br/sites/portalp/Inicio"),
+            self._fonte("https://www.passeidireto.com/arquivo/123"),
+        ]
+
+        resultado = mod._priorizar_fontes(fontes)
+
+        self.assertEqual(
+            [f["url"] for f in resultado],
+            [
+                "https://www.oabrs.org.br/noticia",
+                "https://www.planalto.gov.br/ccivil_03/leis/l10406.htm",
+                "https://www.stj.jus.br/sites/portalp/Inicio",
+                "https://www.migalhas.com.br/noticia",
+                "https://www.conjur.com.br/noticia",
+                "https://exemplo.com/artigo",
+            ],
+        )
+        self.assertEqual(
+            [f["oficial"] for f in resultado],
+            [True, True, True, False, False, False],
+        )
+
+    def test_so_fontes_fracas_resulta_lista_vazia(self):
+        fontes = [
+            self._fonte("https://brainly.com/question/123"),
+            self._fonte("https://pt.studocu.com/documento/123"),
+            self._fonte("https://www.chegg.com/homework-help/123"),
+        ]
+
+        self.assertEqual(mod._priorizar_fontes(fontes), [])
+
+    def test_variantes_oficiais_e_dominios_parecidos(self):
+        oficiais = [
+            "https://www.oab.org.br/noticia",
+            "https://www.cfoab.org.br/noticia",
+            "https://conhecimento.fgv.br/exame",
+            "https://www2.senado.leg.br/materia",
+            "https://portal.stf.jus.br/processo",
+        ]
+        nao_oficiais = [
+            "https://www.jota.info/noticia",
+            "https://planalto.gov.br.exemplo.com/lei",
+            "https://minhaoabrs.org.br/noticia",
+            "https://oabrs.org.br.exemplo.com/noticia",
+        ]
+
+        resultado = mod._priorizar_fontes(
+            [self._fonte(url) for url in nao_oficiais + oficiais]
+        )
+
+        self.assertEqual([f["url"] for f in resultado[:len(oficiais)]], oficiais)
+        self.assertTrue(all(f["oficial"] for f in resultado[:len(oficiais)]))
+        self.assertTrue(all(not f["oficial"] for f in resultado[len(oficiais):]))
+
+
 if __name__ == "__main__":
     unittest.main()
