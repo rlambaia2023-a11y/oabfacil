@@ -39,14 +39,38 @@ function Icon({ name }: { name: string }) {
   return <svg viewBox="0 0 24 24" className="icon" aria-hidden="true">{icons[name]}</svg>;
 }
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+type BeforeInstallPromptEvent = Event & { prompt: () => void; userChoice: Promise<{ outcome: string }> };
+
 export default function Shell({ children }: { children: React.ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [user, setUser] = useState<{ nome: string; role: string } | null>(null);
+  const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
+  const [jaInstalado, setJaInstalado] = useState(false);
   const pathname = usePathname();
   const router = useRouter();
 
   // Fecha menu ao navegar (back/forward inclusive)
   useEffect(() => { setMenuOpen(false); }, [pathname]);
+
+  // Captura o evento de instalação PWA
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if (window.matchMedia('(display-mode: standalone)').matches) {
+      setJaInstalado(true);
+      return;
+    }
+    const handler = (e: Event) => { e.preventDefault(); setInstallPrompt(e as BeforeInstallPromptEvent); };
+    window.addEventListener('beforeinstallprompt', handler);
+    return () => window.removeEventListener('beforeinstallprompt', handler);
+  }, []);
+
+  async function instalar() {
+    if (!installPrompt) return;
+    installPrompt.prompt();
+    const { outcome } = await installPrompt.userChoice;
+    if (outcome === 'accepted') { setInstallPrompt(null); setJaInstalado(true); }
+  }
 
   // Fecha com Esc e ao voltar para largura de desktop, para o menu nunca ficar
   // aberto cobrindo a página depois de uma navegação ou rotação do aparelho.
@@ -185,6 +209,24 @@ export default function Shell({ children }: { children: React.ReactNode }) {
             >
               <Icon name="logout" />
               <span>Sair</span>
+            </button>
+          )}
+
+          {/* Botão instalar PWA */}
+          {!jaInstalado && installPrompt && (
+            <button
+              onClick={() => { setMenuOpen(false); instalar(); }}
+              style={{
+                display: 'flex', alignItems: 'center', gap: '.5rem',
+                width: '100%', background: '#1e3a8a', border: 'none', cursor: 'pointer',
+                padding: '10px 12px', color: '#fff', fontSize: '.85rem', fontWeight: 600,
+                textAlign: 'left', borderRadius: '8px', marginTop: '4px',
+              }}
+            >
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M5 20h14v-2H5v2zm7-18l-7 7h4v6h6v-6h4l-7-7z"/>
+              </svg>
+              <span>Baixar o app</span>
             </button>
           )}
 
