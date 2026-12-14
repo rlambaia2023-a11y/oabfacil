@@ -9,7 +9,7 @@ import logging
 logger = logging.getLogger(__name__)
 
 GOOGLE_API_KEY = os.getenv("GOOGLE_API_KEY", "")
-GEMMA_MODEL = os.getenv("GEMMA_MODEL", "gemini-3.5-flash-lite")
+GEMMA_MODEL = os.getenv("GEMMA_MODEL", "gemini-2.0-flash-lite")
 
 _MSG_UNAVAILABLE = (
     "⚠️ Serviço de IA não disponível. "
