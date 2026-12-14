@@ -20,6 +20,7 @@ Como funciona (explicável, sem caixa-preta):
 
 É uma estimativa estatística a partir do histórico, não uma garantia do que vai cair.
 """
+import asyncio
 import json
 import logging
 import math
@@ -162,13 +163,45 @@ def agrupar_repetidas(questoes: list[dict]) -> list[dict]:
     return saida
 
 
-async def calcular(pool, usuario_id) -> dict[str, Any]:
-    base = base_1fase()
-    # ── questões da FGV importadas, com exame ─────────────────────────────
-    rows = await pool.fetch(
+async def desempenho(pool, usuario_id) -> dict:
+    """Acertos do aluno por (disciplina, tópico)."""
+    if not usuario_id:
+        return {}
+    return {(r["disciplina_id"], r["topico"]): (r["t"], r["a"]) for r in await pool.fetch(
+        """SELECT disciplina_id, topico, COUNT(*) AS t, COUNT(*) FILTER (WHERE correta) AS a
+           FROM oab_respostas WHERE usuario_id = $1 AND topico IS NOT NULL GROUP BY 1, 2""", usuario_id)}
+
+
+async def calcular(pool, usuario_id=None) -> dict[str, Any]:
+    """Faz o cruzamento. Sem usuario_id sai a parte geral (a que fica salva em oab_cruzamentos)."""
+    rows = [dict(r) for r in await pool.fetch(
         """SELECT id, disciplina_id, topico, exame, enunciado, alternativa_a, alternativa_b, alternativa_c,
                   alternativa_d, fundamento
-           FROM oab_questoes WHERE fonte = 'fgv' AND ativo""")
+           FROM oab_questoes WHERE fonte = 'fgv' AND ativo""")]
+    meu = await desempenho(pool, usuario_id)
+    # comparar milhares de enunciados é CPU pura: roda fora do loop para não travar a API
+    return await asyncio.to_thread(_montar, rows, meu)
+
+
+def personalizar(dados: dict, meu: dict) -> dict:
+    """Aplica o desempenho do aluno sobre um cruzamento salvo (sem refazer a estatística)."""
+    todos = []
+    for disc in dados["disciplinas"]:
+        for t in disc["temas"]:
+            tt = sum(meu.get((disc["id"], x), (0, 0))[0] for x in t["topicos"])
+            aa = sum(meu.get((disc["id"], x), (0, 0))[1] for x in t["topicos"])
+            t["minhas_respondidas"] = tt
+            t["minha_taxa"] = round(aa * 100 / tt, 1) if tt else None
+            t["pontos_em_jogo"] = round(t["questoes_esperadas"] * (1 - (t["minha_taxa"] or 0) / 100), 2)
+            todos.append({**t, "disciplina": disc["nome"], "disciplina_id": disc["id"], "slug": disc["slug"]})
+    por = {(a["disciplina_id"], a["tema"]): a for a in todos}
+    dados["apostas"] = [por.get((a["disciplina_id"], a["tema"]), a) for a in dados["apostas"]]
+    dados["prioridades_para_voce"] = sorted(todos, key=lambda x: -x["pontos_em_jogo"])[:10]
+    return dados
+
+
+def _montar(rows: list[dict], meu: dict) -> dict[str, Any]:
+    base = base_1fase()
     fgv = []
     for r in rows:
         n = numero_exame(r["exame"])
@@ -198,11 +231,6 @@ async def calcular(pool, usuario_id) -> dict[str, Any]:
             recente_cnt[q["disciplina_id"]][q["tema"]] += 1
         k = (q["disciplina_id"], q["tema"])
         ultima_vez[k] = max(ultima_vez.get(k, 0), q["exame_n"])
-
-    # ── desempenho do aluno por tópico ─────────────────────────────────────
-    meu = {(r["disciplina_id"], r["topico"]): (r["t"], r["a"]) for r in await pool.fetch(
-        """SELECT disciplina_id, topico, COUNT(*) AS t, COUNT(*) FILTER (WHERE correta) AS a
-           FROM oab_respostas WHERE usuario_id = $1 AND topico IS NOT NULL GROUP BY 1, 2""", usuario_id)}
 
     disciplinas = []
     apostas = []

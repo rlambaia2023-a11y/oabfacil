@@ -1,8 +1,8 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { apiGet } from "@/lib/tego-api";
+import { useCallback, useEffect, useState } from "react";
+import { apiGet, apiPost } from "@/lib/tego-api";
 import CalendarioOAB from "@/components/CalendarioOAB";
 
 type Tema = {
@@ -11,7 +11,13 @@ type Tema = {
   participacao: number; questoes_esperadas: number; chance: number; pontos_em_jogo: number;
 };
 type Aposta = Tema & { disciplina: string; disciplina_id: number; slug: string };
+type Cruzamento = {
+  id: string; criado_em: string; concluido_em: string | null; status: "processando" | "pronto" | "erro";
+  resumo: { provas: number; questoes: number; apostas: { tema: string; disciplina: string; chance: number }[] } | null;
+  erro: string | null;
+};
 type Dicas = {
+  processando?: boolean; cruzamento: Cruzamento | null; em_andamento: string | null;
   aviso: string;
   base: { fonte_1fase: string; fonte_2fase: string; ultimo_exame_2fase: string; provas_importadas: number;
     exames_importados: number[]; questoes_fgv: number; questoes_fgv_classificadas: number };
@@ -43,6 +49,10 @@ function Tend({ t }: { t: Tema }) {
   );
 }
 
+function dataHora(iso: string) {
+  return new Date(iso).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
+}
+
 function corChance(c: number) {
   return c >= 70 ? "var(--bad)" : c >= 45 ? "var(--warn)" : "var(--ink-2)";
 }
@@ -52,13 +62,55 @@ export default function DicasPage() {
   const [erro, setErro] = useState("");
   const [aberta, setAberta] = useState<number | null>(null);
   const [area2f, setArea2f] = useState<number | null>(null);
+  const [verId, setVerId] = useState<string | null>(null);
+  const [rodando, setRodando] = useState<string | null>(null);
+  const [msg, setMsg] = useState("");
 
-  useEffect(() => {
-    apiGet<Dicas>("/api/oab/dicas").then(setD).catch((e) => setErro(e?.message || "Erro ao calcular as dicas."));
-    apiGet<{ preferencias: { area_2fase: number | null } }>("/api/historico/me").then((h) => setArea2f(h.preferencias.area_2fase)).catch(() => {});
+  const carregar = useCallback((id: string | null) => {
+    apiGet<Dicas>(`/api/oab/dicas${id ? `?id=${encodeURIComponent(id)}` : ""}`)
+      .then((x) => { setD(x); setRodando(x.em_andamento); })
+      .catch((e) => setErro(e?.message || "Erro ao carregar as dicas."));
   }, []);
 
-  if (!d) return <div className="loading">{erro || "Cruzando as provas anteriores…"}</div>;
+  useEffect(() => {
+    const id = new URLSearchParams(window.location.search).get("id");
+    setVerId(id);
+    carregar(id);
+    apiGet<{ preferencias: { area_2fase: number | null } }>("/api/historico/me").then((h) => setArea2f(h.preferencias.area_2fase)).catch(() => {});
+  }, [carregar]);
+
+  // enquanto um cruzamento roda, confere a cada 5 s; quando termina, mostra o novo
+  useEffect(() => {
+    if (!rodando) return;
+    const t = setInterval(async () => {
+      try {
+        const c = await apiGet<Cruzamento>(`/api/oab/dicas/cruzamentos/${rodando}`);
+        if (c.status === "processando") return;
+        setRodando(null);
+        if (c.status === "erro") { setMsg(`O cruzamento falhou: ${c.erro ?? "erro desconhecido"}`); return; }
+        setMsg(`Novo cruzamento salvo em ${dataHora(c.criado_em)}.`);
+        setVerId(null);
+        window.history.replaceState(null, "", "/dicas");
+        carregar(null);
+      } catch { /* tenta de novo no próximo ciclo */ }
+    }, 5000);
+    return () => clearInterval(t);
+  }, [rodando, carregar]);
+
+  async function novoCruzamento() {
+    setMsg("");
+    try {
+      const r = await apiPost<{ id: string }>("/api/oab/dicas/cruzamentos", {});
+      setRodando(r.id);
+    } catch (e) {
+      setMsg(e instanceof Error ? e.message : "Não foi possível começar o cruzamento.");
+    }
+  }
+
+  if (!d) return <div className="loading">{erro || "Carregando o último cruzamento salvo…"}</div>;
+  if (d.processando || !d.cruzamento) return (
+    <div className="loading">Fazendo o primeiro cruzamento das provas anteriores. Isso leva cerca de um minuto; a página atualiza sozinha.</div>
+  );
   const treinar = (a: { slug: string; topicos: string[] }) =>
     `/primeira-fase/${a.slug}${a.topicos[0] ? `?topico=${encodeURIComponent(a.topicos[0])}` : ""}`;
   const seg = [...d.segunda_fase].sort((a, b) => (a.area_id === area2f ? -1 : b.area_id === area2f ? 1 : 0));
@@ -72,6 +124,25 @@ export default function DicasPage() {
             O que tem mais chance de cair na próxima prova, a partir do cruzamento das provas anteriores da OAB.
           </p>
         </div>
+      </div>
+
+      <div className="card row" style={{ marginBottom: 14, justifyContent: "space-between", alignItems: "center" }}>
+        <div>
+          <strong>📅 Cruzamento de {dataHora(d.cruzamento.criado_em)}</strong>
+          <div className="tiny muted">
+            {d.base.provas_importadas} provas da FGV · {d.base.questoes_fgv.toLocaleString("pt-BR")} questões cruzadas · fica salvo no{" "}
+            <Link href="/historico#cruzamentos">Histórico</Link>
+          </div>
+          {verId && (
+            <div className="tiny" style={{ marginTop: 4 }}>
+              Você está vendo um cruzamento antigo. <Link href="/dicas" onClick={() => { setVerId(null); carregar(null); }}>Ver o mais recente</Link>
+            </div>
+          )}
+          {msg && <div className="tiny" style={{ marginTop: 4 }}>{msg}</div>}
+        </div>
+        <button className="btn primary sm" onClick={novoCruzamento} disabled={!!rodando}>
+          {rodando ? "Cruzando as provas…" : "🔄 Fazer novo cruzamento"}
+        </button>
       </div>
 
       <div className="tip" style={{ marginBottom: 14, alignItems: "flex-start" }}>

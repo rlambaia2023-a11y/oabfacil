@@ -32,7 +32,7 @@ import re
 from datetime import datetime, timedelta, timezone
 from typing import Optional
 
-from fastapi import APIRouter, Depends, HTTPException
+from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException
 from pydantic import BaseModel, Field
 
 from app.api.auth import get_usuario_atual
@@ -484,12 +484,110 @@ async def resultado(sid: str, usuario=Depends(get_usuario_atual)):
 
 # ─────────────────────────── dicas para passar ───────────────────────────
 
-@router.get("/dicas")
-async def dicas(usuario=Depends(get_usuario_atual)):
-    """Previsão do que mais deve cair, cruzando o histórico de provas com as provas da FGV importadas."""
+INTERVALO_ALUNO = timedelta(minutes=30)   # aluno pede novo cruzamento no máximo a cada 30 min; docente quando quiser
+
+
+def _resumo_cruzamento(dados: dict) -> dict:
+    return {"provas": dados["base"]["provas_importadas"], "questoes": dados["base"]["questoes_fgv"],
+            "apostas": [{"tema": a["tema"], "disciplina": a["disciplina"], "chance": a["chance"],
+                         "questoes_esperadas": a["questoes_esperadas"]} for a in dados["apostas"][:10]]}
+
+
+async def _rodar_cruzamento(cid, usuario_id) -> None:
+    """Faz o cruzamento em segundo plano e grava o resultado com a data."""
     from app.services.predicao import calcular
+    pool = await get_pool()
+    try:
+        dados = await calcular(pool)
+        await pool.execute(
+            """UPDATE oab_cruzamentos SET status='pronto', concluido_em=NOW(), dados=$2::jsonb, resumo=$3::jsonb
+               WHERE id=$1""", cid, json.dumps(dados, default=str), json.dumps(_resumo_cruzamento(dados)))
+        if usuario_id:
+            top = ", ".join(a["tema"] for a in dados["apostas"][:3])
+            await registrar_atividade(pool, usuario_id, "cruzamento",
+                                      titulo=f"Novo cruzamento das provas: {top}",
+                                      detalhe={"cruzamento_id": str(cid)})
+    except Exception as exc:   # o erro fica salvo no próprio cruzamento
+        logger.exception("Cruzamento %s falhou", cid)
+        await pool.execute("UPDATE oab_cruzamentos SET status='erro', concluido_em=NOW(), erro=$2 WHERE id=$1",
+                           cid, str(exc)[:500])
+
+
+async def _iniciar_cruzamento(pool, bg: BackgroundTasks, usuario_id) -> str:
+    andamento = await pool.fetchval(
+        "SELECT id FROM oab_cruzamentos WHERE status='processando' AND criado_em > NOW() - INTERVAL '15 minutes'")
+    if andamento:
+        return str(andamento)
+    cid = await pool.fetchval("INSERT INTO oab_cruzamentos (pedido_por) VALUES ($1) RETURNING id", usuario_id)
+    bg.add_task(_rodar_cruzamento, cid, usuario_id)
+    return str(cid)
+
+
+def _meta_cruzamento(r) -> dict:
+    return {"id": str(r["id"]), "criado_em": r["criado_em"].isoformat(),
+            "concluido_em": r["concluido_em"].isoformat() if r["concluido_em"] else None,
+            "status": r["status"], "resumo": r["resumo"] if isinstance(r["resumo"], dict) else json.loads(r["resumo"] or "null"),
+            "erro": r["erro"]}
+
+
+@router.get("/dicas")
+async def dicas(bg: BackgroundTasks, id: Optional[str] = None, usuario=Depends(get_usuario_atual)):
+    """Previsão do que mais deve cair: o cruzamento salvo mais recente (ou o pedido por id), com a data em que foi feito.
+    Se ainda não houver nenhum, começa o primeiro."""
+    from app.services.predicao import desempenho, personalizar
     pool = await _pool()
-    return await calcular(pool, usuario["id"])
+    if id:
+        try:
+            r = await pool.fetchrow("SELECT * FROM oab_cruzamentos WHERE id=$1::uuid AND status='pronto'", id)
+        except Exception:
+            r = None
+        if not r:
+            raise HTTPException(404, "Cruzamento não encontrado.")
+    else:
+        r = await pool.fetchrow("SELECT * FROM oab_cruzamentos WHERE status='pronto' ORDER BY criado_em DESC LIMIT 1")
+    andamento = await pool.fetchval(
+        "SELECT id FROM oab_cruzamentos WHERE status='processando' AND criado_em > NOW() - INTERVAL '15 minutes'")
+    if not r:
+        cid = andamento or await _iniciar_cruzamento(pool, bg, usuario["id"])
+        return {"processando": True, "cruzamento": None, "em_andamento": str(cid)}
+    dados = json.loads(r["dados"]) if isinstance(r["dados"], str) else r["dados"]
+    dados = personalizar(dados, await desempenho(pool, usuario["id"]))
+    return {**dados, "processando": False, "cruzamento": _meta_cruzamento(r),
+            "em_andamento": str(andamento) if andamento else None}
+
+
+@router.post("/dicas/cruzamentos")
+async def novo_cruzamento(bg: BackgroundTasks, usuario=Depends(get_usuario_atual)):
+    """Pede um novo cruzamento das provas anteriores. Ele roda em segundo plano e fica salvo com a data."""
+    pool = await _pool()
+    if usuario["role"] not in ROLES_DOCENTES:
+        ultimo = await pool.fetchval("SELECT MAX(criado_em) FROM oab_cruzamentos WHERE pedido_por=$1", usuario["id"])
+        if ultimo and datetime.now(timezone.utc) - ultimo < INTERVALO_ALUNO:
+            raise HTTPException(429, "Você já pediu um cruzamento há pouco. Tente de novo em alguns minutos.")
+    return {"id": await _iniciar_cruzamento(pool, bg, usuario["id"])}
+
+
+@router.get("/dicas/cruzamentos")
+async def listar_cruzamentos(usuario=Depends(get_usuario_atual)):
+    """Todos os cruzamentos salvos, do mais novo ao mais antigo (para o Histórico)."""
+    pool = await _pool()
+    rows = await pool.fetch(
+        """SELECT id, criado_em, concluido_em, status, resumo, erro FROM oab_cruzamentos
+           ORDER BY criado_em DESC LIMIT 100""")
+    return {"cruzamentos": [_meta_cruzamento(r) for r in rows]}
+
+
+@router.get("/dicas/cruzamentos/{cid}")
+async def status_cruzamento(cid: str, usuario=Depends(get_usuario_atual)):
+    pool = await _pool()
+    try:
+        r = await pool.fetchrow(
+            "SELECT id, criado_em, concluido_em, status, resumo, erro FROM oab_cruzamentos WHERE id=$1::uuid", cid)
+    except Exception:
+        r = None
+    if not r:
+        raise HTTPException(404, "Cruzamento não encontrado.")
+    return _meta_cruzamento(r)
 
 
 @router.get("/calendario")

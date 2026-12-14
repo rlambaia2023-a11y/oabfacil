@@ -34,11 +34,12 @@ function Kpi({ label, valor, sub, tipo }: { label: string; valor: React.ReactNod
 
 const ICONE_TIPO: Record<string, string> = {
   questao: "📝", resumo: "📚", segunda_fase: "⚖️", simulado_2fase: "🏛️", correcao_mentor: "✍️",
-  aula: "🎥", sala_criada: "🎥", anotacao_mentor: "🗒️", simulado: "🏁",
+  aula: "🎥", sala_criada: "🎥", anotacao_mentor: "🗒️", simulado: "🏁", cruzamento: "🎯",
 };
 const ROTULO_TIPO: Record<string, string> = {
   questao: "Questão", resumo: "Resumo", segunda_fase: "2ª fase", simulado_2fase: "Simulado 2ª fase",
   correcao_mentor: "Correção", aula: "Mentoria", anotacao_mentor: "Anotação", simulado: "Simulado",
+  cruzamento: "Cruzamento",
 };
 
 export function HistoricoView({ h, mostrarDocencia = true, onApagarSimulado }: {

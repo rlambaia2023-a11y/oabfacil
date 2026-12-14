@@ -6,6 +6,7 @@ import { apiDelete, apiGet, apiPatch, apiPost } from "@/lib/tego-api";
 import { AREAS_2F } from "@/lib/historico-types";
 import { AlunoResumo, Historico, ROLE_LABEL, fmtData } from "@/lib/historico-types";
 import { EntrarTurma, GerenciarTurmas, useTurmas } from "@/components/historico/Turmas";
+import { CruzamentosHistorico } from "@/components/historico/Cruzamentos";
 
 type Aba = "meu" | "alunos" | "turmas";
 const DOCENTES = ["admin", "professor", "mentor"];
@@ -160,6 +161,7 @@ export default function HistoricoPage() {
                 {msgData && <span style={{ fontSize: ".85rem", color: "var(--ink-3)" }}>{msgData}</span>}
               </div>
               <HistoricoView h={meu} onApagarSimulado={docente ? (id) => apagarSimulado(id) : undefined} />
+              <CruzamentosHistorico />
             </>
           )}
         </>

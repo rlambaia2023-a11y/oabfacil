@@ -233,3 +233,16 @@ CREATE TABLE IF NOT EXISTS oab_vade_treinos (
     criado_em  TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 CREATE INDEX IF NOT EXISTS idx_vade_treinos_usuario ON oab_vade_treinos(usuario_id, area, criado_em DESC);
+
+-- Cruzamentos das provas anteriores ("Dicas para passar"): cada previsão fica salva com a data em que foi feita
+CREATE TABLE IF NOT EXISTS oab_cruzamentos (
+    id          UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
+    criado_em   TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    concluido_em TIMESTAMPTZ,
+    pedido_por  UUID,
+    status      TEXT NOT NULL DEFAULT 'processando' CHECK (status IN ('processando', 'pronto', 'erro')),
+    resumo      JSONB,      -- provas e questões usadas + as apostas principais (lista do Histórico)
+    dados       JSONB,      -- previsão completa, sem os dados do aluno
+    erro        TEXT
+);
+CREATE INDEX IF NOT EXISTS idx_cruzamentos_data ON oab_cruzamentos(status, criado_em DESC);
