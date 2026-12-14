@@ -435,10 +435,16 @@ async def corrigir_resposta(proposta: dict, texto: str) -> Optional[dict]:
         espelho = json.loads(espelho)
     itens = "\n".join(f"{i + 1}. ({it['pontos']:.2f}) {it['item']}" for i, it in enumerate(espelho))
     peca = f"\nPeça cabível: {proposta.get('peca_esperada')}" if proposta["tipo"] == "peca" else ""
+    oficial = ""
+    if proposta.get("gabarito_comentado"):
+        # prova oficial: o gabarito comentado e a tabela publicados pela FGV orientam a correção
+        oficial = (f"\nGabarito comentado oficial (FGV):\n{proposta['gabarito_comentado'][:8000]}\n"
+                   f"\nDistribuição oficial dos pontos (FGV), com as pontuações parciais admitidas:\n"
+                   f"{(proposta.get('distribuicao_pontos') or '')[:8000]}\n")
     prompt = f"""Tipo: {'PEÇA PROFISSIONAL (5,00)' if proposta['tipo'] == 'peca' else 'QUESTÃO DISCURSIVA (1,25)'}
 Enunciado:
 {proposta['enunciado']}
-{peca}
+{peca}{oficial}
 Padrão de resposta (itens e pontuação máxima):
 {itens}
 

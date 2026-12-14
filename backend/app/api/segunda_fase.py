@@ -31,6 +31,7 @@ import asyncio
 import json
 import logging
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 from typing import Any, Optional
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -40,7 +41,7 @@ from app.api.auth import get_usuario_atual
 from app.services.db import get_pool
 from app.services.historico import ROLES_DOCENTES, pode_ver_aluno, registrar_atividade
 from app.services.oab import (
-    AREAS_2F, NOMES_2F, SEGUNDA_FASE, corrigir_resposta, gerar_propostas, salvar_proposta,
+    AREAS_2F, NOMES_2F, SEGUNDA_FASE, corrigir_resposta, gerar_propostas, hash_texto, salvar_proposta,
 )
 
 logger = logging.getLogger(__name__)
@@ -115,16 +116,16 @@ async def propostas(area: str, tipo: Optional[str] = None, usuario=Depends(get_u
         args.append(tipo)
         filtro = "AND p.tipo = $3"
     rows = await pool.fetch(
-        f"""SELECT p.id, p.tipo, p.titulo, p.fonte, p.exame, p.valor, p.peca_esperada,
+        f"""SELECT p.id, p.tipo, p.titulo, p.fonte, p.exame, p.exame_numero, p.numero_questao, p.valor, p.peca_esperada,
                    r.id AS resp_id, r.status AS resp_status, COALESCE(r.nota_final, r.nota_ia) AS nota
             FROM oab_2f_propostas p
             LEFT JOIN LATERAL (SELECT * FROM oab_2f_respostas x WHERE x.proposta_id = p.id AND x.usuario_id = $1
                                AND x.simulado_id IS NULL ORDER BY x.atualizado_em DESC LIMIT 1) r ON TRUE
             WHERE p.area_id = $2 AND p.ativo {filtro}
-            ORDER BY p.tipo DESC, p.created_at""", *args)
+            ORDER BY p.exame_numero DESC NULLS LAST, p.numero_questao, p.tipo DESC, p.created_at""", *args)
     return {"area": NOMES_2F[a], "propostas": [{
         "id": str(r["id"]), "tipo": r["tipo"], "titulo": r["titulo"], "fonte": r["fonte"], "exame": r["exame"],
-        "valor": float(r["valor"]),
+        "exame_numero": r["exame_numero"], "numero_questao": r["numero_questao"], "valor": float(r["valor"]),
         "minha_resposta": ({"id": str(r["resp_id"]), "status": r["resp_status"], "nota": _num(r["nota"])}
                            if r["resp_id"] else None),
     } for r in rows]}
@@ -143,10 +144,12 @@ async def _proposta(pool, pid: str):
 def _proposta_saida(p, com_espelho: bool) -> dict:
     d = {"id": str(p["id"]), "area_id": p["area_id"], "area": NOMES_2F.get(p["area_id"]), "tipo": p["tipo"],
          "titulo": p["titulo"], "enunciado": p["enunciado"], "valor": float(p["valor"]), "fonte": p["fonte"],
-         "exame": p["exame"]}
+         "exame": p["exame"], "fonte_url": p["fonte_url"], "observacao": p["observacao"]}
     if com_espelho:
         d["peca_esperada"] = p["peca_esperada"]
         d["espelho"] = _j(p["espelho"], [])
+        d["gabarito_comentado"] = p["gabarito_comentado"]
+        d["distribuicao_pontos"] = p["distribuicao_pontos"]
     return d
 
 
@@ -413,6 +416,7 @@ async def revisar(rid: str, req: RevisarReq, usuario=Depends(_docente)):
 
 class SimReq(BaseModel):
     area: int
+    exame_numero: Optional[int] = Field(default=None, ge=1, le=99)  # prova oficial da FGV daquele exame
 
 
 async def _sim_saida(pool, s) -> dict:
@@ -500,8 +504,17 @@ async def criar_sim(req: SimReq, usuario=Depends(get_usuario_atual)):
             ids = [r["id"] for r in await pool.fetch(sql, a, tipo, usuario["id"], n)]
         return ids
 
-    peca = await escolher("peca", 1)
-    quests = await escolher("discursiva", 4)
+    if req.exame_numero:
+        oficiais = await pool.fetch(
+            """SELECT id, tipo FROM oab_2f_propostas WHERE area_id=$1 AND exame_numero=$2 AND fonte='fgv' AND ativo
+               ORDER BY numero_questao""", a, req.exame_numero)
+        peca = [r["id"] for r in oficiais if r["tipo"] == "peca"][:1]
+        quests = [r["id"] for r in oficiais if r["tipo"] == "discursiva"][:4]
+        if len(peca) < 1 or len(quests) < 4:
+            raise HTTPException(404, "Esta prova oficial não está completa no acervo para esta área.")
+    else:
+        peca = await escolher("peca", 1)
+        quests = await escolher("discursiva", 4)
     if len(peca) < 1 or len(quests) < 4:
         raise HTTPException(503, "Ainda não há propostas suficientes desta área e a IA não respondeu. Tente em instantes.")
     async with pool.acquire() as con:
@@ -603,3 +616,60 @@ async def ativar(pid: str, req: AtivoReq, usuario=Depends(_docente)):
     p = await _proposta(pool, pid)
     await pool.execute("UPDATE oab_2f_propostas SET ativo=$2 WHERE id=$1", p["id"], req.ativo)
     return {"ok": True}
+
+
+# ─────────────────────────────── provas oficiais (FGV) ───────────────────────────────
+
+ACERVO_2F = Path(__file__).resolve().parent.parent / "seeds" / "fgv_2fase"
+
+
+@router.get("/exames-oficiais")
+async def exames_oficiais(area: str, usuario=Depends(get_usuario_atual)):
+    """Provas oficiais completas (1 peça + 4 questões) da área, da mais recente à mais antiga."""
+    pool = await _pool()
+    rows = await pool.fetch(
+        """SELECT exame_numero, MIN(exame) AS exame, COUNT(*) FILTER (WHERE tipo='peca') AS pecas,
+                  COUNT(*) FILTER (WHERE tipo='discursiva') AS questoes
+           FROM oab_2f_propostas WHERE area_id=$1 AND fonte='fgv' AND ativo AND exame_numero IS NOT NULL
+           GROUP BY exame_numero ORDER BY exame_numero DESC""", _area(area))
+    return {"exames": [{"numero": r["exame_numero"], "exame": r["exame"],
+                        "completo": r["pecas"] >= 1 and r["questoes"] >= 4} for r in rows]}
+
+
+@router.post("/propostas/importar-oficial/acervo/{numero}")
+async def importar_oficial(numero: int, usuario=Depends(get_usuario_atual)):
+    """Importa os padrões de resposta oficiais (FGV) de um exame, já lidos dos PDFs e guardados no repositório."""
+    if usuario["role"] != "admin":
+        raise HTTPException(403, "Só a administração importa provas oficiais.")
+    arq = ACERVO_2F / f"{numero:02d}.json"
+    if not 1 <= numero <= 99 or not arq.exists():
+        raise HTTPException(404, "Exame não encontrado no acervo.")
+    dados = json.loads(arq.read_text(encoding="utf-8"))
+    slugs = {x[1]: x[0] for x in AREAS_2F}
+    pool = await _pool()
+    total = 0
+    async with pool.acquire() as con:
+        async with con.transaction():
+            for slug, ar in dados["areas"].items():
+                area_id = slugs[slug]
+                for p in ar["propostas"]:
+                    valor = SEGUNDA_FASE["valor_peca"] if p["tipo"] == "peca" else SEGUNDA_FASE["valor_questao"]
+                    if abs(sum(i["pontos"] for i in p["espelho"]) - valor) > 0.051:
+                        raise HTTPException(400, f"Espelho fora do valor oficial: {p['titulo']} ({slug})")
+                    chave = hash_texto(f"fgv2f {numero} {slug} {p['numero_questao']}")
+                    await con.execute(
+                        """INSERT INTO oab_2f_propostas (area_id, tipo, titulo, enunciado, peca_esperada, espelho, valor,
+                               fonte, exame, exame_numero, numero_questao, gabarito_comentado, distribuicao_pontos,
+                               fonte_url, observacao, criada_por, hash_titulo)
+                           VALUES ($1,$2,$3,$4,$5,$6::jsonb,$7,'fgv',$8,$9,$10,$11,$12,$13,$14,$15,$16)
+                           ON CONFLICT (hash_titulo) DO UPDATE SET titulo=EXCLUDED.titulo, enunciado=EXCLUDED.enunciado,
+                               peca_esperada=EXCLUDED.peca_esperada, espelho=EXCLUDED.espelho,
+                               gabarito_comentado=EXCLUDED.gabarito_comentado,
+                               distribuicao_pontos=EXCLUDED.distribuicao_pontos, fonte_url=EXCLUDED.fonte_url,
+                               observacao=EXCLUDED.observacao, ativo=TRUE""",
+                        area_id, p["tipo"], p["titulo"], p["enunciado"], p.get("peca_esperada"),
+                        json.dumps(p["espelho"], ensure_ascii=False), valor, dados["exame"], numero,
+                        p["numero_questao"], p["gabarito_comentado"], p["distribuicao_pontos"], ar["fonte"],
+                        ar.get("observacao"), usuario["id"], chave)
+                    total += 1
+    return {"exame": dados["exame"], "importadas": total}

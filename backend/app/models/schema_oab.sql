@@ -156,6 +156,14 @@ CREATE TABLE IF NOT EXISTS oab_2f_propostas (
     created_at    TIMESTAMPTZ NOT NULL DEFAULT NOW()
 );
 CREATE INDEX IF NOT EXISTS idx_2f_prop_area ON oab_2f_propostas(area_id, tipo) WHERE ativo;
+-- Provas oficiais (FGV): texto publicado no padrão de respostas, exibido depois do envio
+ALTER TABLE oab_2f_propostas ADD COLUMN IF NOT EXISTS gabarito_comentado TEXT;
+ALTER TABLE oab_2f_propostas ADD COLUMN IF NOT EXISTS distribuicao_pontos TEXT;
+ALTER TABLE oab_2f_propostas ADD COLUMN IF NOT EXISTS fonte_url TEXT;
+ALTER TABLE oab_2f_propostas ADD COLUMN IF NOT EXISTS observacao TEXT;
+ALTER TABLE oab_2f_propostas ADD COLUMN IF NOT EXISTS exame_numero SMALLINT;
+ALTER TABLE oab_2f_propostas ADD COLUMN IF NOT EXISTS numero_questao SMALLINT;  -- 0 = peça, 1-4 = questões
+CREATE INDEX IF NOT EXISTS idx_2f_prop_exame ON oab_2f_propostas(area_id, exame_numero) WHERE fonte = 'fgv';
 
 -- Simulado da 2ª fase: 1 peça + 4 discursivas em 5 horas
 CREATE TABLE IF NOT EXISTS oab_2f_simulados (

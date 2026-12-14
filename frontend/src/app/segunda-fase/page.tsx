@@ -7,6 +7,7 @@ import { apiGet, apiPatch, apiPost } from "@/lib/tego-api";
 import { Area2F, STATUS_2F, Simulado2F, nota2 } from "@/lib/oab";
 
 type Prop = { id: string; tipo: string; titulo: string; fonte: string; exame: string | null; valor: number;
+  exame_numero: number | null; numero_questao: number | null;
   minha_resposta: { id: string; status: string; nota: number | null } | null };
 
 export default function SegundaFase() {
@@ -55,18 +56,27 @@ export default function SegundaFase() {
     } catch (e) { setErro(e instanceof Error ? e.message : "Erro."); setOcupado(""); }
   }
 
-  async function simulado() {
-    if (!area || !confirm("Começar o simulado da 2ª fase? São 5 horas de prova (1 peça + 4 questões), com o relógio correndo no servidor.")) return;
-    setOcupado("sim"); setErro("");
+  async function simulado(exame?: { numero: number; nome: string }) {
+    const qual = exame ? `a prova oficial do ${exame.nome}` : "o simulado da 2ª fase";
+    if (!area || !confirm(`Começar ${qual}? São 5 horas de prova (1 peça + 4 questões), com o relógio correndo no servidor.`)) return;
+    setOcupado(exame ? `sim${exame.numero}` : "sim"); setErro("");
     try {
-      const r = await apiPost<Simulado2F>("/api/oab/segunda-fase/simulados", { area });
+      const r = await apiPost<Simulado2F>("/api/oab/segunda-fase/simulados", exame ? { area, exame_numero: exame.numero } : { area });
       router.push(`/segunda-fase/simulado/${r.id}`);
     } catch (e) { setErro(e instanceof Error ? e.message : "Erro ao criar o simulado."); setOcupado(""); }
   }
 
   const a = areas.find((x) => x.id === area);
-  const pecas = (props ?? []).filter((p) => p.tipo === "peca");
-  const discursivas = (props ?? []).filter((p) => p.tipo === "discursiva");
+  const oficiais = (props ?? []).filter((p) => p.fonte === "fgv" && p.exame_numero);
+  const outras = (props ?? []).filter((p) => !(p.fonte === "fgv" && p.exame_numero));
+  const pecas = outras.filter((p) => p.tipo === "peca");
+  const discursivas = outras.filter((p) => p.tipo === "discursiva");
+  const exames: { numero: number; nome: string; itens: Prop[] }[] = [];
+  for (const p of oficiais) {
+    const ult = exames[exames.length - 1];
+    if (ult && ult.numero === p.exame_numero) ult.itens.push(p);
+    else exames.push({ numero: p.exame_numero as number, nome: p.exame ?? `${p.exame_numero}º Exame`, itens: [p] });
+  }
 
   const Linha = ({ p }: { p: Prop }) => (
     <div className="li">
@@ -136,15 +146,40 @@ export default function SegundaFase() {
             <div className="card stack" style={{ marginTop: 0 }}>
               <button className="btn primary block" disabled={!!ocupado} onClick={() => nova("peca")}>{ocupado === "peca" ? "Buscando…" : "Nova peça"}</button>
               <button className="btn block" disabled={!!ocupado} onClick={() => nova("discursiva")}>{ocupado === "discursiva" ? "Buscando…" : "Nova discursiva"}</button>
-              <button className="btn accent block" disabled={!!ocupado || !!sim} onClick={simulado}>{ocupado === "sim" ? "Preparando…" : "🏛️ Simulado completo (5 h)"}</button>
+              <button className="btn accent block" disabled={!!ocupado || !!sim} onClick={() => simulado()}>{ocupado === "sim" ? "Preparando…" : "🏛️ Simulado completo (5 h)"}</button>
             </div>
           </div>
 
           {!props ? <div className="loading">Carregando propostas…</div> : (
             <>
-              <h3 style={{ margin: "18px 0 8px" }}>Peças profissionais · {a.nome}</h3>
+              {exames.length > 0 && (
+                <>
+                  <h3 style={{ margin: "18px 0 4px" }}>Provas oficiais da FGV · {a.nome}</h3>
+                  <p className="tiny muted" style={{ margin: "0 0 8px" }}>
+                    {exames.length} exames, com enunciado, gabarito comentado e distribuição dos pontos copiados do padrão de respostas publicado pela FGV.
+                    A IA corrige pela tabela oficial.
+                  </p>
+                  <div className="list">
+                    {exames.map((ex) => (
+                      <details key={ex.numero} className="li" style={{ display: "block" }}>
+                        <summary className="row between" style={{ cursor: "pointer", listStyle: "none" }}>
+                          <span><strong>{ex.nome}</strong> <span className="tiny muted">· {ex.itens.length === 5 ? "peça + 4 questões" : `${ex.itens.length} de 5 itens`}</span></span>
+                          {ex.itens.length === 5 && (
+                            <button className="btn sm" disabled={!!ocupado || !!sim}
+                              onClick={(e) => { e.preventDefault(); simulado({ numero: ex.numero, nome: ex.nome }); }}>
+                              {ocupado === `sim${ex.numero}` ? "Preparando…" : "Fazer como simulado (5 h)"}
+                            </button>
+                          )}
+                        </summary>
+                        <div className="list" style={{ marginTop: 8 }}>{ex.itens.map((p) => <Linha key={p.id} p={p} />)}</div>
+                      </details>
+                    ))}
+                  </div>
+                </>
+              )}
+              <h3 style={{ margin: "18px 0 8px" }}>Peças profissionais inéditas · {a.nome}</h3>
               <div className="list">{pecas.length ? pecas.map((p) => <Linha key={p.id} p={p} />) : <div className="li small muted">Nenhuma peça ainda. Toque em Nova peça.</div>}</div>
-              <h3 style={{ margin: "18px 0 8px" }}>Questões discursivas</h3>
+              <h3 style={{ margin: "18px 0 8px" }}>Questões discursivas inéditas</h3>
               <div className="list">{discursivas.length ? discursivas.map((p) => <Linha key={p.id} p={p} />) : <div className="li small muted">Nenhuma discursiva ainda.</div>}</div>
             </>
           )}

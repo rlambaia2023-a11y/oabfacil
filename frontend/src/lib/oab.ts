@@ -43,6 +43,8 @@ export type ItemEspelho = { item: string; pontos: number; palavras_chave?: strin
 export type Proposta = {
   id: string; area_id: number; area: string; tipo: "peca" | "discursiva"; titulo: string; enunciado: string;
   valor: number; fonte: string; exame: string | null; peca_esperada?: string | null; espelho?: ItemEspelho[];
+  fonte_url?: string | null; observacao?: string | null;
+  gabarito_comentado?: string | null; distribuicao_pontos?: string | null;
 };
 
 export type Correcao = {

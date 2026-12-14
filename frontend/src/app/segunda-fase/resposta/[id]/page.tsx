@@ -129,6 +129,12 @@ export default function RespostaPage() {
         </div>
         <h2 style={{ margin: "10px 0 6px", fontSize: "1.1rem" }}>{p.titulo}</h2>
         <p style={{ whiteSpace: "pre-wrap", lineHeight: 1.65, margin: 0 }}>{p.enunciado}</p>
+        {(p.observacao || p.fonte_url) && (
+          <p className="tiny muted" style={{ margin: "10px 0 0" }}>
+            {p.observacao}{p.observacao && p.fonte_url ? " " : ""}
+            {p.fonte_url && <a href={p.fonte_url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--brand)" }}>PDF oficial da FGV ↗</a>}
+          </p>
+        )}
       </div>
 
       {r.pode_editar ? (
@@ -227,11 +233,30 @@ export default function RespostaPage() {
 
       {p.espelho && !r.pode_editar && (
         <details className="card">
-          <summary style={{ cursor: "pointer", fontWeight: 700 }}>Ver o padrão de resposta (espelho)</summary>
-          {p.peca_esperada && <p className="small" style={{ marginTop: 10 }}><strong>Peça cabível:</strong> {p.peca_esperada}</p>}
-          <ol className="small" style={{ lineHeight: 1.6, paddingLeft: 18 }}>
-            {p.espelho.map((it, i) => <li key={i}>{it.item} <strong>({nota2(it.pontos)})</strong></li>)}
-          </ol>
+          <summary style={{ cursor: "pointer", fontWeight: 700 }}>
+            {p.gabarito_comentado ? "Ver o padrão de respostas oficial da FGV" : "Ver o padrão de resposta (espelho)"}
+          </summary>
+          {p.gabarito_comentado ? (
+            <>
+              <h4 style={{ margin: "12px 0 4px" }}>Gabarito comentado</h4>
+              <p className="small" style={{ whiteSpace: "pre-wrap", lineHeight: 1.6, margin: 0 }}>{p.gabarito_comentado}</p>
+              <h4 style={{ margin: "14px 0 4px" }}>Distribuição dos pontos</h4>
+              <ol className="small" style={{ lineHeight: 1.6, paddingLeft: 18 }}>
+                {(p.espelho ?? []).map((it, i) => <li key={i} style={{ whiteSpace: "pre-wrap" }}>{it.item} <strong>(até {nota2(it.pontos)})</strong></li>)}
+              </ol>
+              <p className="tiny muted" style={{ margin: 0 }}>
+                Texto copiado do padrão de respostas publicado pela FGV.
+                {p.fonte_url && <> <a href={p.fonte_url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--brand)" }}>Abrir o PDF oficial ↗</a></>}
+              </p>
+            </>
+          ) : (
+            <>
+              {p.peca_esperada && <p className="small" style={{ marginTop: 10 }}><strong>Peça cabível:</strong> {p.peca_esperada}</p>}
+              <ol className="small" style={{ lineHeight: 1.6, paddingLeft: 18 }}>
+                {p.espelho.map((it, i) => <li key={i}>{it.item} <strong>({nota2(it.pontos)})</strong></li>)}
+              </ol>
+            </>
+          )}
         </details>
       )}
 
