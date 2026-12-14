@@ -44,6 +44,9 @@ function Resposta({ item, onApagar }: { item: Item; onApagar?: () => void }) {
       <Markdown texto={item.resposta} />
       {item.fontes.length > 0 && (
         <div style={{ borderTop: "1px solid var(--line)", marginTop: 10, paddingTop: 10 }}>
+          <div style={{ marginBottom: 6 }}>
+            <span className="pill ok">Conferida na web</span>
+          </div>
           <div className="tiny" style={{ fontWeight: 700, color: "var(--ink-2)", marginBottom: 6 }}>
             Fontes consultadas ({item.fontes.length})
           </div>
@@ -56,9 +59,9 @@ function Resposta({ item, onApagar }: { item: Item; onApagar?: () => void }) {
           </ol>
         </div>
       )}
-      {item.conferida_na_web === false && (
+      {item.fontes.length === 0 && (
         <div className="tiny" style={{ marginTop: 10, background: "var(--warn-50)", color: "var(--warn)", borderRadius: 8, padding: "6px 10px" }}>
-          A busca na web não respondeu desta vez. Esta resposta veio só do conhecimento da IA, sem conferência de fontes: vale checar antes de usar em aula.
+          Sem fontes conferidas nesta resposta: a busca na web não retornou fontes, então ela veio só do conhecimento da IA. Vale checar a lei seca antes de usar em aula.
         </div>
       )}
       <div className="row between" style={{ marginTop: 10 }}>

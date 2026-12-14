@@ -32,6 +32,8 @@ com prática na advocacia. Quem pergunta é aluno ou professor de um curso de me
 fale com clareza e de forma humana, como numa monitoria, sem frases feitas de IA.
 
 Seu trabalho é responder dúvidas de Direito voltadas à 1ª e à 2ª fase da OAB CRUZANDO INFORMAÇÕES:
+- Você tem a busca do Google disponível: use-a em toda resposta jurídica, mesmo quando a resposta
+  parecer óbvia, e baseie as citações nas fontes encontradas. Resposta sem busca não serve aqui.
 - Confira a resposta na lei vigente (Constituição, códigos e leis no site do Planalto), em súmulas e teses
   do STF, STJ e TST, e no Estatuto da Advocacia, Regulamento Geral e Código de Ética da OAB.
 - Considere as mudanças recentes (ex.: Lei 14.133/2021, EC 103/2019, EC 132/2023, Pacote Anticrime).
@@ -87,12 +89,17 @@ def _dedup(fontes: list[dict]) -> list[dict]:
     return saida[:12]
 
 
-async def _gemini_com_busca(prompt: str) -> tuple[str, list[dict]]:
+async def _gemini_com_busca(prompt: str, exigir_busca: bool = False) -> tuple[str, list[dict], int]:
     if not GOOGLE_API_KEY:
         raise RuntimeError("GOOGLE_API_KEY não configurado.")
     from google import genai
     from google.genai import types
 
+    if exigir_busca:
+        prompt += (
+            "\n\nImportante: pesquise na web agora, antes de responder, e confira a lei, a súmula "
+            "ou o julgado citado nas fontes encontradas. Não responda só de memória."
+        )
     client = genai.Client(api_key=GOOGLE_API_KEY)
     resp = await client.aio.models.generate_content(
         model=PERGUNTE_IA_MODEL,
@@ -108,23 +115,44 @@ async def _gemini_com_busca(prompt: str) -> tuple[str, list[dict]]:
     if not texto:
         raise RuntimeError("Gemini devolveu resposta vazia.")
     fontes: list[dict] = []
+    buscas = 0
     try:
         meta = resp.candidates[0].grounding_metadata
+        buscas = len(getattr(meta, "web_search_queries", None) or [])
         for ch in (getattr(meta, "grounding_chunks", None) or []):
             web = getattr(ch, "web", None)
             if web and getattr(web, "uri", None):
                 fontes.append({"titulo": getattr(web, "title", None) or web.uri, "url": web.uri})
     except Exception:  # sem metadados de busca: segue só com o texto
         pass
-    return texto, _dedup(fontes)
+    fontes = _dedup(fontes)
+    logger.info(
+        "Pergunte à IA — modelo %s, buscas na web: %d, fontes retornadas: %d",
+        PERGUNTE_IA_MODEL, buscas, len(fontes),
+    )
+    return texto, fontes, buscas
 
 
 async def responder(req: PerguntaReq) -> dict:
     prompt = _montar_prompt(req)
 
     try:
-        texto, fontes = await _gemini_com_busca(prompt)
-        return {"resposta": texto, "fontes": fontes, "origem": "gemini+busca", "conferida_na_web": True}
+        texto, fontes, _buscas = await _gemini_com_busca(prompt)
+        if not fontes:
+            # O modelo às vezes responde de memória e não aciona a busca. Uma segunda
+            # tentativa pedindo a pesquisa explicitamente costuma trazer as fontes.
+            logger.warning("Pergunte à IA — resposta sem fontes; tentando de novo exigindo busca")
+            try:
+                texto2, fontes2, _buscas2 = await _gemini_com_busca(prompt, exigir_busca=True)
+                if fontes2:
+                    texto, fontes = texto2, fontes2
+            except Exception as exc:
+                logger.warning("Pergunte à IA — segunda tentativa com busca falhou: %s", exc)
+        if fontes:
+            return {"resposta": texto, "fontes": fontes, "origem": "gemini+busca", "conferida_na_web": True}
+        # Sem fontes não é resposta conferida, mesmo com a busca disponível na chamada.
+        logger.warning("Pergunte à IA — resposta sem fontes; marcando como sem conferência na web")
+        return {"resposta": texto, "fontes": [], "origem": "gemini", "conferida_na_web": False}
     except Exception as exc:
         logger.warning("Pergunte à IA — Gemini com busca falhou: %s", exc)
 
