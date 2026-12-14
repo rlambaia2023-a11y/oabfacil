@@ -24,8 +24,9 @@ CLIENT_ID = os.getenv("GOOGLE_DRIVE_CLIENT_ID", "").strip()
 CLIENT_SECRET = os.getenv("GOOGLE_DRIVE_CLIENT_SECRET", "").strip()
 _dominio = os.getenv("RAILWAY_PUBLIC_DOMAIN", "backend-production-d6519479.up.railway.app")
 REDIRECT_URI = os.getenv("GOOGLE_DRIVE_REDIRECT") or f"https://{_dominio}/api/admin/backup/google/callback"
-ESCOPOS = "https://www.googleapis.com/auth/drive.file https://www.googleapis.com/auth/userinfo.email openid"
+ESCOPOS = "https://www.googleapis.com/auth/drive https://www.googleapis.com/auth/userinfo.email openid"
 NOME_PASTA = os.getenv("GOOGLE_DRIVE_PASTA", "Backups OAB Fácil")
+FOLDER_ID_FIXO = os.getenv("GOOGLE_DRIVE_FOLDER_ID", "").strip()
 MANTER = int(os.getenv("GOOGLE_DRIVE_MANTER", "30") or 30)     # quantos backups guardar na pasta
 
 
@@ -62,10 +63,10 @@ async def _gravar(pool, chave: str, valor) -> None:
 
 async def status(pool) -> dict:
     conta = await _ler(pool, "gdrive_conta")
-    pasta = await _ler(pool, "gdrive_pasta_id")
+    pasta = FOLDER_ID_FIXO or await _ler(pool, "gdrive_pasta_id")
     return {"configurado": configurado(), "conectado": bool(conta and await _ler(pool, "gdrive_token")),
             "conta": conta, "pasta_link": f"https://drive.google.com/drive/folders/{pasta}" if pasta else None,
-            "redirect_uri": REDIRECT_URI}
+            "pasta_fixa": bool(FOLDER_ID_FIXO), "redirect_uri": REDIRECT_URI}
 
 
 async def desconectar(pool) -> None:
@@ -137,6 +138,9 @@ async def _access_token(pool) -> str:
 
 
 async def _pasta(pool, at: str) -> str:
+    # Se uma pasta específica foi configurada via env var, usa ela diretamente
+    if FOLDER_ID_FIXO:
+        return FOLDER_ID_FIXO
     h = {"Authorization": f"Bearer {at}"}
     pid = await _ler(pool, "gdrive_pasta_id")
     if pid:
