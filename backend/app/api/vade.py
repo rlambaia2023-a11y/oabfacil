@@ -165,7 +165,7 @@ async def questoes_relacionadas(area: str, tema: str = Query("", max_length=200)
         """SELECT id, enunciado, alternativa_a, alternativa_b, alternativa_c, alternativa_d,
                   gabarito, topico, disciplina_id
            FROM oab_questoes
-           WHERE ativa = TRUE AND (
+           WHERE ativo AND (
                ($1::int IS NOT NULL AND disciplina_id = $1::int)
                OR topico ILIKE $2
                OR enunciado ILIKE $2

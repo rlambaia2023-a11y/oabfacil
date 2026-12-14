@@ -812,7 +812,7 @@ async def flashcards(disciplina: Optional[str] = None, topico: Optional[str] = N
     pool = await _pool()
     uid = usuario["id"]
 
-    cond = ["q.ativa = TRUE"]
+    cond = ["q.ativo"]
     params: list = [uid]
 
     if disciplina:
