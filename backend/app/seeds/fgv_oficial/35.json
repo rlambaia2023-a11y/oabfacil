@@ -3,78 +3,15 @@
  "numero": 35,
  "aplicada_em": "2022-07-03",
  "gabarito_definitivo": true,
- "fonte_caderno": "http://oab.fgv.br/arq/638/686848_OAB222%20Advogado%20(EOU)%20Tipo%201.pdf",
+ "fonte_caderno": "https://s.oab.org.br/arquivos/2022/07/8a9013e0-4603-4d44-b235-72cd97ba651b.pdf",
  "fonte_gabarito": "http://oab.fgv.br/arq/638/474880_GABARITOS%20DEFINITIVOS_XXXV_EXAME_DE_ORDEM.pdf",
  "anuladas": [
-  50,
-  59
+  47,
+  62
  ],
  "questoes": [
   {
    "numero": 1,
-   "gabarito": "C",
-   "enunciado": "Vitor deseja se candidatar ao Cargo de Conselheiro Seccional da OAB. Ao estudar a legislação aplicável, Vitor concluiu que poderia concorrer ao cargo em questão, ainda que",
-   "a": "estivesse em atraso com o pagamento da anuidade.",
-   "b": "exercesse efetivamente a profissão há menos de 3 (três) anos.",
-   "c": "ocupasse cargo de provimento efetivo em órgão da Administração Pública indireta.",
-   "d": "tivesse sido condenado por infração disciplinar resultante da prática de crime há mais de um ano, mesmo sem ter obtido a reabilitação criminal."
-  },
-  {
-   "numero": 2,
-   "gabarito": "D",
-   "enunciado": "Maria, advogada, sente falta de confiança na relação profissional que mantém com Pedro, cliente que representa em ação judicial. Maria externa essa impressão a Pedro, mas as dúvidas existentes não são dissipadas. Maria decide, então, renunciar ao mandato. Considerando essa situação hipotética, é correto afirmar que o ato de renúncia ao patrocínio",
-   "a": "excluirá a responsabilidade de Maria por danos eventualmente causados a Pedro após dez dias da notificação, salvo se for substituída antes do término desse prazo.",
-   "b": "obrigará Maria a depositar em juízo bens, valores e documentos que lhe hajam sido confiados e ainda estejam em seu poder.",
-   "c": "fará cessar de imediato a responsabilidade profissional de Maria pelo acompanhamento da causa.",
-   "d": "deverá ser feita sem menção do motivo que a determinou."
-  },
-  {
-   "numero": 3,
-   "gabarito": "B",
-   "enunciado": "Em certa comarca, em razão da insuficiência do número de defensores públicos em atuação, o Juiz Caio nomeou o advogado Pedro para defender um réu juridicamente necessitado. Quanto aos honorários a serem recebidos por Pedro, assinale a afirmativa correta.",
-   "a": "Pedro apenas terá direito ao recebimento de honorários na hipótese de a parte contrária ser sucumbente, a serem pagos pelo autor.",
-   "b": "Pedro tem direito a honorários fixados pelo juiz, independentemente de sucumbência, a serem pagos pelo Estado, segundo a tabela organizada pelo Conselho Seccional da OAB.",
-   "c": "Pedro tem direito a honorários fixados pelo juiz, independentemente de sucumbência, a serem pagos pela Defensoria Pública, segundo a tabela organizada pelo Defensor Público Geral do Estado.",
-   "d": "Pedro apenas terá direito ao recebimento de honorários na hipótese de a parte contrária ser sucumbente, a serem pagos pela Defensoria Pública."
-  },
-  {
-   "numero": 4,
-   "gabarito": "D",
-   "enunciado": "Antônio, economista sem formação jurídica, e Pedro, advogado, ambos estudiosos da Análise Econômica do Direito, desejam constituir sociedade de advogados que também fornecerá aos seus clientes serviços de consultoria na área econômica. Ao analisar a possibilidade de registro desse empreendimento, que consideram inovador, Antônio e Pedro concluíram, corretamente, que",
-   "a": "poderá ser efetivado, já que é permitido o registro, nos cartórios de registro civil de pessoas jurídicas e nas juntas comerciais, de sociedade que inclua, entre outras finalidades, a atividade de advocacia.",
-   "b": "não poderá ser efetivado, já que somente são admitidas a registro as sociedades de advogados que explorem ciências sociais complementares à advocacia.",
-   "c": "poderá ser efetivado, desde que a razão social tenha o nome de, pelo menos, um advogado responsável pela sociedade.",
-   "d": "não poderá ser efetivado, já que não são admitidas a registro as sociedades de advogados que incluam como sócio pessoa não inscrita como advogado ou totalmente proibida de advogar."
-  },
-  {
-   "numero": 5,
-   "gabarito": "C",
-   "enunciado": "João é estagiário de Direito. É vedado a João praticar isoladamente – isto é, sem atuar em conjunto com o advogado ou o defensor público que o supervisiona – o seguinte ato:",
-   "a": "assinar petições de juntada de documentos a processos judiciais.",
-   "b": "obter junto aos escrivães e chefes de secretarias certidões de peças de processos em curso.",
-   "c": "comparecer à prática de atos extrajudiciais, sem autorização ou substabelecimento do advogado.",
-   "d": "retirar e devolver autos em cartório, assinando a respectiva carga."
-  },
-  {
-   "numero": 6,
-   "gabarito": "C",
-   "enunciado": "O advogado Cauã Silva foi presidente de certo Conselho Seccional da OAB, tendo seu mandato se encerrado há mais de uma década. Desde então, embora tenha permanecido como aguerrido defensor das prerrogativas e dos direitos dos advogados, Cauã não mais concorreu a nenhum cargo na OAB. Considerando a situação hipotética narrada, assinale a afirmativa correta.",
-   "a": "Cauã, quando cessado seu mandato, deixou de integrar o Conselho Seccional da OAB.",
-   "b": "Cauã permanece como membro honorário do Conselho Seccional da OAB, mas não tem direito de voto ou de voz nas sessões.",
-   "c": "Cauã é ainda membro honorário do Conselho Seccional da OAB e o será de forma vitalícia, tendo, contudo, apenas direito de voz nas sessões.",
-   "d": "Cauã permanece como membro honorário do Conselho Seccional da OAB, a quem são conferidos os direitos a voz e voto nas sessões do Conselho. PROVA APLICADA EM 03/07/2022 ϰ"
-  },
-  {
-   "numero": 7,
-   "gabarito": "B",
-   "enunciado": "Antônio, brasileiro, formou-se em Direito em uma renomada Universidade de certo país da América do Sul. Lá, conheceu e casou- se com uma nacional daquele país, Ana, que também se formou em Direito na mencionada universidade. Já graduados, Ana e Antônio decidiram mudar-se para o Brasil, e exercer a advocacia em Minas Gerais, uma vez que se especializaram em determinado ramo do Direito em que há bastante similitude com o Direito do país de origem de Ana. Considerando o caso narrado, assinale a afirmativa correta.",
-   "a": "É vedado a Ana o exercício da advocacia no Brasil, salvo, a título precatório, como consultora em Direito Internacional, se não cursar novamente a graduação no nosso país. Antônio, em via diversa, poderá inscrever-se como advogado desde que prove seu título de graduação, obtido na universidade estrangeira, que este seja revalidado e que seja aprovado no Exame de Ordem, cumpridos os demais requisitos legais.",
-   "b": "Tanto Ana quanto Antônio poderão inscrever-se como advogados, desde que provem seus títulos de graduação, obtidos na universidade estrangeira, que estes sejam revalidados e que eles sejam aprovados no Exame de Ordem, cumpridos os demais requisitos legais.",
-   "c": "É vedado a Ana o exercício da advocacia no Brasil, salvo, a título precatório, como consultora em Direito Internacional, se não cursar novamente a graduação no nosso país. Antônio poderá inscrever-se como advogado desde que prove seu título de graduação, obtido na universidade estrangeira, independentemente de revalidação, e que seja aprovado no Exame de Ordem, cumpridos os demais requisitos legais.",
-   "d": "É vedado a Ana e a Antônio o exercício da advocacia no Brasil, salvo, a título precatório, como consultores no Direito estrangeiro, se não cursarem novamente a graduação no nosso país."
-  },
-  {
-   "numero": 8,
    "gabarito": "A",
    "enunciado": "O estagiário de Direito Jefferson Santos, com o objetivo de divulgar a qualidade de seus serviços, realizou publicidade considerada irregular por meio da Internet, por resultar em captação de clientela, nos termos do Código de Ética e Disciplina da OAB. Quanto aos instrumentos admitidos no caso em análise, assinale a afirmativa correta.",
    "a": "É admitida a celebração de termo de ajustamento de conduta, tanto no âmbito dos Conselhos Seccionais quanto do Conselho Federal, para fazer cessar a publicidade irregular praticada.",
@@ -83,43 +20,88 @@
    "d": "Não é permitida a celebração de termo de ajustamento de conduta, tendo em vista a natureza da infração resultante da publicidade irregular narrada."
   },
   {
-   "numero": 9,
-   "gabarito": "B",
-   "enunciado": "A calamidade dos que não têm direitos não decorre do fato de terem sido privados da vida, da liberdade ou da procura da felicidade... Sua situação angustiante não resulta do fato de não serem iguais perante a lei, mas sim de não existirem mais leis para eles... Hannah Arendt A filósofa Hannah Arendt, em seu livro As Origens do Totalitarismo, aborda a trágica realidade daqueles que, com os eventos da II Guerra Mundial, perderam não apenas seu lar, mas a proteção do governo. Com isso, ficaram destituídos de seus direitos e, também, sem a quem pudessem recorrer. Diante disso, Hannah Arendt afirma que, antes de todos os direitos fundamentais, há um primeiro direito a ser garantido pela própria humanidade. Assinale a opção que o apresenta.",
-   "a": "O direito à liberdade de consciência e credo.",
-   "b": "O direito a ter direitos, isto é, de pertencer à humanidade.",
-   "c": "O direito de resistência contra governos tiranos.",
-   "d": "O direito à igualdade e de não ser oprimido."
+   "numero": 2,
+   "gabarito": "D",
+   "enunciado": "Antônio, economista sem formação jurídica, e Pedro, advogado, ambos estudiosos da Análise Econômica do Direito, desejam constituir sociedade de advogados que também fornecerá aos seus clientes serviços de consultoria na área econômica. Ao analisar a possibilidade de registro desse empreendimento, que consideram inovador, Antônio e Pedro concluíram, corretamente, que",
+   "a": "poderá ser efetivado, já que é permitido o registro, nos cartórios de registro civil de pessoas jurídicas e nas juntas comerciais, de sociedade que inclua, entre outras finalidades, a atividade de advocacia.",
+   "b": "não poderá ser efetivado, já que somente são admitidas a registro as sociedades de advogados que explorem ciências sociais complementares à advocacia.",
+   "c": "poderá ser efetivado, desde que a razão social tenha o nome de, pelo menos, um advogado responsável pela sociedade.",
+   "d": "não poderá ser efetivado, já que não são admitidas a registro as sociedades de advogados que incluam como sócio pessoa não inscrita como advogado ou totalmente proibida de advogar."
   },
   {
-   "numero": 10,
+   "numero": 3,
+   "gabarito": "C",
+   "enunciado": "O advogado Cauã Silva foi presidente de certo Conselho Seccional da OAB, tendo seu mandato se encerrado há mais de uma década. Desde então, embora tenha permanecido como aguerrido defensor das prerrogativas e dos direitos dos advogados, Cauã não mais concorreu a nenhum cargo na OAB. Considerando a situação hipotética narrada, assinale a afirmativa correta.",
+   "a": "Cauã, quando cessado seu mandato, deixou de integrar o Conselho Seccional da OAB.",
+   "b": "Cauã permanece como membro honorário do Conselho Seccional da OAB, mas não tem direito de voto ou de voz nas sessões.",
+   "c": "Cauã é ainda membro honorário do Conselho Seccional da OAB e o será de forma vitalícia, tendo, contudo, apenas direito de voz nas sessões.",
+   "d": "Cauã permanece como membro honorário do Conselho Seccional da OAB, a quem são conferidos os direitos a voz e voto nas sessões do Conselho."
+  },
+  {
+   "numero": 4,
+   "gabarito": "D",
+   "enunciado": "Maria, advogada, sente falta de confiança na relação profissional que mantém com Pedro, cliente que representa em ação judicial. Maria externa essa impressão a Pedro, mas as dúvidas existentes não são dissipadas. Maria decide, então, renunciar ao mandato. Considerando essa situação hipotética, é correto afirmar que o ato de renúncia ao patrocínio",
+   "a": "excluirá a responsabilidade de Maria por danos eventualmente causados a Pedro após dez dias da notificação, salvo se for substituída antes do término desse prazo.",
+   "b": "obrigará Maria a depositar em juízo bens, valores e documentos que lhe hajam sido confiados e ainda estejam em seu poder.",
+   "c": "fará cessar de imediato a responsabilidade profissional de Maria pelo acompanhamento da causa.",
+   "d": "deverá ser feita sem menção do motivo que a determinou."
+  },
+  {
+   "numero": 5,
+   "gabarito": "B",
+   "enunciado": "Em certa comarca, em razão da insuficiência do número de defensores públicos em atuação, o Juiz Caio nomeou o advogado Pedro para defender um réu juridicamente necessitado. Quanto aos honorários a serem recebidos por Pedro, assinale a afirmativa correta.",
+   "a": "Pedro apenas terá direito ao recebimento de honorários na hipótese de a parte contrária ser sucumbente, a serem pagos pelo autor.",
+   "b": "Pedro tem direito a honorários fixados pelo juiz, independentemente de sucumbência, a serem pagos pelo Estado, segundo a tabela organizada pelo Conselho Seccional da OAB.",
+   "c": "Pedro tem direito a honorários fixados pelo juiz, independentemente de sucumbência, a serem pagos pela Defensoria Pública, segundo a tabela organizada pelo Defensor Público Geral do Estado.",
+   "d": "Pedro apenas terá direito ao recebimento de honorários na hipótese de a parte contrária ser sucumbente, a serem pagos pela Defensoria Pública. PROVA APLICADA EM 03/07/2022 ϰ"
+  },
+  {
+   "numero": 6,
+   "gabarito": "B",
+   "enunciado": "Antônio, brasileiro, formou-se em Direito em uma renomada Universidade de certo país da América do Sul. Lá, conheceu e casou- se com uma nacional daquele país, Ana, que também se formou em Direito na mencionada universidade. Já graduados, Ana e Antônio decidiram mudar-se para o Brasil, e exercer a advocacia em Minas Gerais, uma vez que se especializaram em determinado ramo do Direito em que há bastante similitude com o Direito do país de origem de Ana. Considerando o caso narrado, assinale a afirmativa correta.",
+   "a": "É vedado a Ana o exercício da advocacia no Brasil, salvo, a título precatório, como consultora em Direito Internacional, se não cursar novamente a graduação no nosso país. Antônio, em via diversa, poderá inscrever-se como advogado desde que prove seu título de graduação, obtido na universidade estrangeira, que este seja revalidado e que seja aprovado no Exame de Ordem, cumpridos os demais requisitos legais.",
+   "b": "Tanto Ana quanto Antônio poderão inscrever-se como advogados, desde que provem seus títulos de graduação, obtidos na universidade estrangeira, que estes sejam revalidados e que eles sejam aprovados no Exame de Ordem, cumpridos os demais requisitos legais.",
+   "c": "É vedado a Ana o exercício da advocacia no Brasil, salvo, a título precatório, como consultora em Direito Internacional, se não cursar novamente a graduação no nosso país. Antônio poderá inscrever-se como advogado desde que prove seu título de graduação, obtido na universidade estrangeira, independentemente de revalidação, e que seja aprovado no Exame de Ordem, cumpridos os demais requisitos legais.",
+   "d": "É vedado a Ana e a Antônio o exercício da advocacia no Brasil, salvo, a título precatório, como consultores no Direito estrangeiro, se não cursarem novamente a graduação no nosso país."
+  },
+  {
+   "numero": 7,
+   "gabarito": "C",
+   "enunciado": "João é estagiário de Direito. É vedado a João praticar isoladamente – isto é, sem atuar em conjunto com o advogado ou o defensor público que o supervisiona – o seguinte ato:",
+   "a": "assinar petições de juntada de documentos a processos judiciais.",
+   "b": "obter junto aos escrivães e chefes de secretarias certidões de peças de processos em curso.",
+   "c": "comparecer à prática de atos extrajudiciais, sem autorização ou substabelecimento do advogado.",
+   "d": "retirar e devolver autos em cartório, assinando a respectiva carga."
+  },
+  {
+   "numero": 8,
+   "gabarito": "C",
+   "enunciado": "Vitor deseja se candidatar ao Cargo de Conselheiro Seccional da OAB. Ao estudar a legislação aplicável, Vitor concluiu que poderia concorrer ao cargo em questão, ainda que",
+   "a": "estivesse em atraso com o pagamento da anuidade.",
+   "b": "exercesse efetivamente a profissão há menos de 3 (três) anos.",
+   "c": "ocupasse cargo de provimento efetivo em órgão da Administração Pública indireta.",
+   "d": "tivesse sido condenado por infração disciplinar resultante da prática de crime há mais de um ano, mesmo sem ter obtido a reabilitação criminal."
+  },
+  {
+   "numero": 9,
    "gabarito": "B",
    "enunciado": "É possível que, diante de um caso concreto, seja aceitável a aplicação tanto de uma lei geral quanto de uma lei especial. Isso, segundo Norberto Bobbio, em seu livro Teoria do Ordenamento Jurídico, caracteriza uma situação de antinomia. Assinale a opção que, segundo o autor na obra em referência, apresenta a solução que deve ser adotada.",
    "a": "Deve ser feita uma ponderação de princípios entre a lei geral e a lei especial, de forma que a lei que se revelar menos razoável seja revogada.",
    "b": "Deve prevalecer a lei especial sobre a lei geral, de forma que a lei geral seja derrogada, isto é, caia parcialmente.",
    "c": "Deve ser verificada a data de edição de ambas as leis, pois, nesse tipo de conflito entre lei geral e lei especial, deve prevalecer aquela que for posterior.",
-   "d": "Deve prevalecer a lei geral sobre a lei especial, pois essa prevalência da lei geral é um momento ineliminável de desenvolvimento de um ordenamento jurídico. PROVA APLICADA EM 03/07/2022 ϱ"
+   "d": "Deve prevalecer a lei geral sobre a lei especial, pois essa prevalência da lei geral é um momento ineliminável de desenvolvimento de um ordenamento jurídico."
+  },
+  {
+   "numero": 10,
+   "gabarito": "B",
+   "enunciado": "A calamidade dos que não têm direitos não decorre do fato de terem sido privados da vida, da liberdade ou da procura da felicidade... Sua situação angustiante não resulta do fato de não serem iguais perante a lei, mas sim de não existirem mais leis para eles... Hannah Arendt A filósofa Hannah Arendt, em seu livro As Origens do Totalitarismo, aborda a trágica realidade daqueles que, com os eventos da II Guerra Mundial, perderam não apenas seu lar, mas a proteção do governo. Com isso, ficaram destituídos de seus direitos e, também, sem a quem pudessem recorrer. Diante disso, Hannah Arendt afirma que, antes de todos os direitos fundamentais, há um primeiro direito a ser garantido pela própria humanidade. Assinale a opção que o apresenta.",
+   "a": "O direito à liberdade de consciência e credo.",
+   "b": "O direito a ter direitos, isto é, de pertencer à humanidade.",
+   "c": "O direito de resistência contra governos tiranos.",
+   "d": "O direito à igualdade e de não ser oprimido. PROVA APLICADA EM 03/07/2022 ϱ"
   },
   {
    "numero": 11,
-   "gabarito": "B",
-   "enunciado": "Diante do desafio de promover maior proteção às florestas, à fauna e à flora, reiteradamente atingidas por incêndios e desmatamentos, organizações não-governamentais resolvem provocar o Poder Público, a fim de que sejam adotadas providências concretas para manutenção do equilíbrio climático. Porém, sem saber quais os entes federativos que seriam constitucionalmente competentes para agir na direção almejada, buscam maiores esclarecimentos com competente advogado(a). No âmbito da competência comum estabelecida pela Constituição Federal de 1988, assinale a opção que apresenta a orientação recebida.",
-   "a": "A União deve atuar legislando privativamente a respeito da referida proteção, sendo que, aos demais entes federativos, restará tão somente cumprir as normas editadas pela União, sem que possam suplementá-la.",
-   "b": "A União, os Estados, o Distrito Federal e os Municípios são todos competentes para promover a referida proteção, sendo os termos dessa cooperação fixados em legislação primária produzida pelo Congresso Nacional, com quórum de aprovação de maioria absoluta.",
-   "c": "A União e os Estados dividirão, com exclusividade, as responsabilidades inerentes à produção das normas e à atuação administrativa, tendo por pressuposto o fato de ter o constituinte originário brasileiro, na Constituição de 1988, adotado uma típica federação de 2º grau.",
-   "d": "A referida proteção é uma tarefa precípua da União, podendo o Presidente da República, no uso de suas atribuições constitucionais, se considerar conveniente, delegar tarefas específicas aos Estados, ao Distrito Federal e aos Municípios."
-  },
-  {
-   "numero": 12,
-   "gabarito": "B",
-   "enunciado": "Um agente público federal, em entrevista a jornal de grande circulação, expressou sua insatisfação com o baixo índice de desenvolvimento econômico e social de aproximadamente 25 por cento do amplo território ocupado pelo Estado Alfa, mais precisamente da parte sul do Estado. Por entender que a autoridade estadual não possui os recursos necessários para implementar políticas que desenvolvam essa região, afirma que faz parte da agenda do governo federal transformar a referida área em território federal. O Governador de Alfa, preocupado com o teor do pronunciamento, solicita que os procuradores do Estado informem se tal medida é possível, segundos os parâmetros estabelecidos na Constituição Federal de 1988. O corpo jurídico, então, responde que",
-   "a": "embora na atual configuração da República Federativa do Brasil não conste nenhum território federal, caso venha a ser criado, constituirá um ente dotado de autonomia política plena.",
-   "b": "embora não exista território federal na atual configuração da República Federativa do Brasil, a Constituição Federal de 1988 prevê, expressamente, a possibilidade de sua criação.",
-   "c": "em respeito ao princípio da autonomia estadual, somente seria possível a criação de território pelo Governador de Alfa, a quem caberia a responsabilidade pela gestão.",
-   "d": "ainda que o Brasil já tenha tido territórios federais, a Constituição Federal não prevê tal modalidade, o que afasta a possibilidade de sua criação."
-  },
-  {
-   "numero": 13,
    "gabarito": "B",
    "enunciado": "Doralice, brasileira, funcionária de uma empresa italiana situada em Roma (Itália), conheceu Rocco, italiano, e com ele se casa. Em Milão, em 1998, nasceu Giuseppe, filho do casal, sendo registrado unicamente em repartição pública italiana. Porém, recentemente, Giuseppe, que sempre demonstrou grande afinidade com a cultura brasileira, externou a seus pais e amigos duas ambições: adquirir a nacionalidade brasileira e integrar os quadros do Itamarati, na condição de diplomata brasileiro. Ele procura, então, um escritório de advocacia no Brasil para conhecer as condições necessárias para atingir seus objetivos. De acordo com o sistema jurídico-constitucional brasileiro, Giuseppe",
    "a": "poderá exercer qualquer cargo público no âmbito da República Federativa do Brasil, uma vez que, por ser filho de pessoa detentora da nacionalidade brasileira, já possui a condição de brasileiro nato.",
@@ -128,34 +110,34 @@
    "d": "não poderá seguir a carreira diplomática pela República Federativa do Brasil, já que sua situação concreta apenas lhe oferece a possibilidade de adquirir a nacionalidade brasileira pela via da naturalização."
   },
   {
+   "numero": 12,
+   "gabarito": "B",
+   "enunciado": "Diante do desafio de promover maior proteção às florestas, à fauna e à flora, reiteradamente atingidas por incêndios e desmatamentos, organizações não-governamentais resolvem provocar o Poder Público, a fim de que sejam adotadas providências concretas para manutenção do equilíbrio climático. Porém, sem saber quais os entes federativos que seriam constitucionalmente competentes para agir na direção almejada, buscam maiores esclarecimentos com competente advogado(a). No âmbito da competência comum estabelecida pela Constituição Federal de 1988, assinale a opção que apresenta a orientação recebida.",
+   "a": "A União deve atuar legislando privativamente a respeito da referida proteção, sendo que, aos demais entes federativos, restará tão somente cumprir as normas editadas pela União, sem que possam suplementá-la.",
+   "b": "A União, os Estados, o Distrito Federal e os Municípios são todos competentes para promover a referida proteção, sendo os termos dessa cooperação fixados em legislação primária produzida pelo Congresso Nacional, com quórum de aprovação de maioria absoluta.",
+   "c": "A União e os Estados dividirão, com exclusividade, as responsabilidades inerentes à produção das normas e à atuação administrativa, tendo por pressuposto o fato de ter o constituinte originário brasileiro, na Constituição de 1988, adotado uma típica federação de 2º grau.",
+   "d": "A referida proteção é uma tarefa precípua da União, podendo o Presidente da República, no uso de suas atribuições constitucionais, se considerar conveniente, delegar tarefas específicas aos Estados, ao Distrito Federal e aos Municípios."
+  },
+  {
+   "numero": 13,
+   "gabarito": "B",
+   "enunciado": "Um agente público federal, em entrevista a jornal de grande circulação, expressou sua insatisfação com o baixo índice de desenvolvimento econômico e social de aproximadamente 25 por cento do amplo território ocupado pelo Estado Alfa, mais precisamente da parte sul do Estado. Por entender que a autoridade estadual não possui os recursos necessários para implementar políticas que desenvolvam essa região, afirma que faz parte da agenda do governo federal transformar a referida área em território federal. O Governador de Alfa, preocupado com o teor do pronunciamento, solicita que os procuradores do Estado informem se tal medida é possível, segundos os parâmetros estabelecidos na Constituição Federal de 1988. O corpo jurídico, então, responde que",
+   "a": "embora na atual configuração da República Federativa do Brasil não conste nenhum território federal, caso venha a ser criado, constituirá um ente dotado de autonomia política plena.",
+   "b": "embora não exista território federal na atual configuração da República Federativa do Brasil, a Constituição Federal de 1988 prevê, expressamente, a possibilidade de sua criação.",
+   "c": "em respeito ao princípio da autonomia estadual, somente seria possível a criação de território pelo Governador de Alfa, a quem caberia a responsabilidade pela gestão.",
+   "d": "ainda que o Brasil já tenha tido territórios federais, a Constituição Federal não prevê tal modalidade, o que afasta a possibilidade de sua criação."
+  },
+  {
    "numero": 14,
-   "gabarito": "D",
-   "enunciado": "Lei ordinária do município Alfa dispôs que os benefícios de assistência social voltados à reabilitação das pessoas com deficiência passariam a ser condicionados ao pagamento de contribuição à seguridade social pelos beneficiários. Sobre a questão em comento, com base no texto constitucional, assinale a afirmativa correta.",
-   "a": "Embora a lei seja materialmente compatível com o texto da Constituição de 1988, a competência legislativa para dispor sobre a defesa e reabilitação de pessoas com deficiência é privativa do Estado.",
-   "b": "A lei ordinária do município Alfa apresenta vício material, já que a reabilitação das pessoas com deficiência é matéria estranha à assistência social.",
-   "c": "A lei em comento, embora materialmente adequada ao texto constitucional, apresenta vício de forma, já que apenas lei complementar pode dispor sobre matérias afetas à assistência social.",
-   "d": "Trata-se de lei inconstitucional, uma vez que a Constituição de 1988 estabelece que os benefícios da assistência social serão prestados a quem deles necessitar, independentemente de contribuição à seguridade social. PROVA APLICADA EM 03/07/2022 ϲ"
-  },
-  {
-   "numero": 15,
-   "gabarito": "C",
-   "enunciado": "No Preâmbulo da Constituição do Estado Alfa consta: “Nós, Deputados Estaduais Constituintes, no pleno exercício dos poderes outorgados pelo artigo 11 do Ato das Disposições Transitórias da Constituição da República Federativa do Brasil, promulgada em 5 de outubro de 1988, reunidos em Assembleia, no pleno exercício do mandato, de acordo com a vontade política dos cidadãos deste Estado, dentro dos limites autorizados pelos princípios constitucionais que disciplinam a Federação Brasileira, promulgamos, sob a proteção de Deus, a presente Constituição do Estado Alfa.” Diante de tal fragmento e de acordo com a teoria do poder constituinte, o ato em tela deve ser corretamente enquadrado como forma de expressão legítima do poder constituinte",
-   "a": "originário.",
-   "b": "derivado difuso.",
-   "c": "derivado decorrente.",
-   "d": "derivado reformador."
-  },
-  {
-   "numero": 16,
    "gabarito": "A",
    "enunciado": "O Juízo da 10ª Vara Criminal do Estado Alfa, com base nos elementos probatórios dos autos, defere medida de busca e apreensão a ser realizada na residência de João. Devido à intensa movimentação de pessoas durante o período diurno, bem como para evitar a destruição deliberada de provas, o delegado de polícia determina que as diligências necessárias ao cumprimento da ordem sejam realizadas à noite, quando João estaria dormindo, aumentando as chances de sucesso da incursão. Sobre o caso hipotético narrado, com base no texto constitucional, assinale a afirmativa correta.",
    "a": "A inviolabilidade de domicílio, embora possa ser relativizada em casos pontuais, não autoriza que as diligências necessárias ao cumprimento do mandado de busca e apreensão na residência de João sejam efetivadas durante o período noturno.",
    "b": "A incursão policial na residência de João se justificaria apenas em caso de flagrante delito, mas, inexistindo a situação de flagrância, o mandado de busca e apreensão expedido pelo Juízo da 10ª Vara Criminal do Estado Alfa é nulo.",
    "c": "O cumprimento da medida de busca e apreensão durante o período noturno é justificado pelas razões invocadas pelo Delegado, de modo que a inviolabilidade de domicílio cede espaço à efetividade e à imperatividade dos atos estatais.",
-   "d": "A inviolabidade de domicílio não é uma garantia absoluta e, estando a ordem expedida pelo Juízo da 10ª Vara Criminal devidamente fundamentada, o seu cumprimento pode ser realizado a qualquer hora do dia ou da noite."
+   "d": "A inviolabidade de domicílio não é uma garantia absoluta e, estando a ordem expedida pelo Juízo da 10ª Vara Criminal devidamente fundamentada, o seu cumprimento pode ser realizado a qualquer hora do dia ou da noite. PROVA APLICADA EM 03/07/2022 ϲ"
   },
   {
-   "numero": 17,
+   "numero": 15,
    "gabarito": "B",
    "enunciado": "Em decisão de mérito proferida em sede de ação direta de inconstitucionalidade (ADI), os Ministros do Supremo Tribunal Federal declararam inconstitucional o Art. 3º da Lei X. Na oportunidade, não houve discussão acerca da possibilidade de modulação dos efeitos temporais da referida decisão. Sobre a hipótese, segundo o sistema jurídico-constitucional brasileiro, assinale a afirmativa correta.",
    "a": "A decisão está eivada de vício, pois é obrigatória a discussão acerca da extensão dos efeitos temporais concedidos à decisão que declara a inconstitucionalidade.",
@@ -164,13 +146,31 @@
    "d": "A decisão em tela possui eficácia temporal ex nunc, já que, no caso acima apresentado, esse é o efeito obrigatório."
   },
   {
+   "numero": 16,
+   "gabarito": "D",
+   "enunciado": "Lei ordinária do município Alfa dispôs que os benefícios de assistência social voltados à reabilitação das pessoas com deficiência passariam a ser condicionados ao pagamento de contribuição à seguridade social pelos beneficiários. Sobre a questão em comento, com base no texto constitucional, assinale a afirmativa correta.",
+   "a": "Embora a lei seja materialmente compatível com o texto da Constituição de 1988, a competência legislativa para dispor sobre a defesa e reabilitação de pessoas com deficiência é privativa do Estado.",
+   "b": "A lei ordinária do município Alfa apresenta vício material, já que a reabilitação das pessoas com deficiência é matéria estranha à assistência social.",
+   "c": "A lei em comento, embora materialmente adequada ao texto constitucional, apresenta vício de forma, já que apenas lei complementar pode dispor sobre matérias afetas à assistência social.",
+   "d": "Trata-se de lei inconstitucional, uma vez que a Constituição de 1988 estabelece que os benefícios da assistência social serão prestados a quem deles necessitar, independentemente de contribuição à seguridade social."
+  },
+  {
+   "numero": 17,
+   "gabarito": "C",
+   "enunciado": "No Preâmbulo da Constituição do Estado Alfa consta: “Nós, Deputados Estaduais Constituintes, no pleno exercício dos poderes outorgados pelo artigo 11 do Ato das Disposições Transitórias da Constituição da República Federativa do Brasil, promulgada em 5 de outubro de 1988, reunidos em Assembleia, no pleno exercício do mandato, de acordo com a vontade política dos cidadãos deste Estado, dentro dos limites autorizados pelos princípios constitucionais que disciplinam a Federação Brasileira, promulgamos, sob a proteção de Deus, a presente Constituição do Estado Alfa.” Diante de tal fragmento e de acordo com a teoria do poder constituinte, o ato em tela deve ser corretamente enquadrado como forma de expressão legítima do poder constituinte",
+   "a": "originário.",
+   "b": "derivado difuso.",
+   "c": "derivado decorrente.",
+   "d": "derivado reformador."
+  },
+  {
    "numero": 18,
    "gabarito": "C",
    "enunciado": "O Conselho Nacional dos Direitos Humanos (CNDH), assim denominado pela Lei nº 12.986/14 e vinculado à administração pública federal, é um importante órgão de proteção dos direitos no Brasil. Você, que atua na defesa dos Direitos Humanos, tomou conhecimento de uma violação de um direito social previsto no Pacto Internacional dos Direitos Econômicos e Sociais. Assim, você avalia a possibilidade de levar tal situação ao conhecimento do Conselho Nacional dos Direitos Humanos (CNDH). Diante disso, assinale a opção que corresponde às corretas incumbência e atribuição desse Conselho.",
    "a": "Assessorar o Congresso Nacional em matéria relativa aos Direitos Humanos e avaliar eventuais projetos de leis que envolvam os Direitos Humanos que tenham sido propostos por deputados federais e senadores da República.",
    "b": "Representar o Brasil perante a Comissão Interamericana de Direitos Humanos quando da apuração, por esta Comissão, de denúncia de violação de Direitos Humanos resultante da ação ou omissão do Estado brasileiro.",
    "c": "Receber representações ou denúncias de condutas ou situações contrárias aos Direitos Humanos e apurar as respectivas responsabilidades, aplicando sanções de advertência, censura pública ou recomendação para afastamento de cargo.",
-   "d": "Representar, em juízo, as vítimas de violações de Direitos Humanos, naquelas ações judiciais reparadoras de direitos que forem impetradas pelo próprio CNDH no âmbito de jurisdição especial do Superior Tribunal de Justiça. PROVA APLICADA EM 03/07/2022 ϳ"
+   "d": "Representar, em juízo, as vítimas de violações de Direitos Humanos, naquelas ações judiciais reparadoras de direitos que forem impetradas pelo próprio CNDH no âmbito de jurisdição especial do Superior Tribunal de Justiça."
   },
   {
    "numero": 19,
@@ -179,19 +179,10 @@
    "a": "o controle de compatibilidade material e formal entre a legislação brasileira e o que está disposto, em geral, na Constituição Federal.",
    "b": "a verificação da compatibilidade entre as leis de um Estado (legislação doméstica) e as normas dos tratados internacionais de Direitos Humanos firmados e incorporados à legislação do país.",
    "c": "a análise hermenêutica que propõe uma interpretação das normas de Direitos Humanos, de maneira a adequá-las àquilo que estabelece a legislação interna do país.",
-   "d": "a busca da conformidade da Constituição e da legislação doméstica àquilo que está convencionado nas normas do Direito Natural, pois essas são logicamente anteriores e moralmente superiores."
+   "d": "a busca da conformidade da Constituição e da legislação doméstica àquilo que está convencionado nas normas do Direito Natural, pois essas são logicamente anteriores e moralmente superiores. PROVA APLICADA EM 03/07/2022 ϳ"
   },
   {
    "numero": 20,
-   "gabarito": "B",
-   "enunciado": "Thomas, inglês, e Marta, brasileira, que se conheceram na Inglaterra, são grandes admiradores das praias brasileiras, motivo pelo qual resolvem se casar em Natal, cidade de domicílio de Marta. Em seguida, constituem como seu primeiro domicílio conjugal a capital inglesa. O casal, que havia se mudado para Portugal passados cinco anos do início do vínculo conjugal, resolve lá se divorciar. Os consortes não tiveram filhos e, durante o matrimônio, adquiriram bens em Portugal, bem como um imóvel em Natal, onde passavam férias. Acerca do caso narrado, e com base no que dispõem o Código de Processo Civil e a Lei de Introdução às Normas do Direito Brasileiro, assinale a afirmativa correta.",
-   "a": "O casal poderia buscar as autoridades consulares brasileiras em Portugal para a realização do divórcio, sendo consensual.",
-   "b": "Se consensual o divórcio, a sentença estrangeira que o decreta produz efeitos no Brasil, independentemente de homologação pelo Superior Tribunal de Justiça.",
-   "c": "Se o casal não fez opção expressa pelo regime de comunhão parcial de bens, deverá ser observado o regime legal previsto no Código Civil brasileiro, haja vista que o casamento fora celebrado no país.",
-   "d": "Inexistindo acordo entre os cônjuges a respeito da partilha do imóvel situado no Brasil, é possível a homologação da sentença proferida pelo Poder Judiciário português que decretou o divórcio, inclusive no ponto em que determina a partilha do referido bem."
-  },
-  {
-   "numero": 21,
    "gabarito": "C",
    "enunciado": "Pablo acaba de chegar do Uruguai e pretende se fixar em Uruguaiana (RS) como residente fronteiriço. Desconhecendo seus direitos como residente fronteiriço, ele procura você, como advogado(a), para receber a orientação jurídica adequada. Em relação aos direitos de Pablo, como residente fronteiriço, assinale a opção que apresenta, corretamente, a orientação recebida.",
    "a": "A abrangência do espaço geográfico, autorizada pelo documento de residente fronteiriço de Pablo, será o território nacional.",
@@ -200,13 +191,22 @@
    "d": "A fim de facilitar a sua livre circulação, poderá ser concedido a Pablo, mediante requerimento, visto temporário em seu passaporte para a realização de atos da vida civil."
   },
   {
+   "numero": 21,
+   "gabarito": "B",
+   "enunciado": "Thomas, inglês, e Marta, brasileira, que se conheceram na Inglaterra, são grandes admiradores das praias brasileiras, motivo pelo qual resolvem se casar em Natal, cidade de domicílio de Marta. Em seguida, constituem como seu primeiro domicílio conjugal a capital inglesa. O casal, que havia se mudado para Portugal passados cinco anos do início do vínculo conjugal, resolve lá se divorciar. Os consortes não tiveram filhos e, durante o matrimônio, adquiriram bens em Portugal, bem como um imóvel em Natal, onde passavam férias. Acerca do caso narrado, e com base no que dispõem o Código de Processo Civil e a Lei de Introdução às Normas do Direito Brasileiro, assinale a afirmativa correta.",
+   "a": "O casal poderia buscar as autoridades consulares brasileiras em Portugal para a realização do divórcio, sendo consensual.",
+   "b": "Se consensual o divórcio, a sentença estrangeira que o decreta produz efeitos no Brasil, independentemente de homologação pelo Superior Tribunal de Justiça.",
+   "c": "Se o casal não fez opção expressa pelo regime de comunhão parcial de bens, deverá ser observado o regime legal previsto no Código Civil brasileiro, haja vista que o casamento fora celebrado no país.",
+   "d": "Inexistindo acordo entre os cônjuges a respeito da partilha do imóvel situado no Brasil, é possível a homologação da sentença proferida pelo Poder Judiciário português que decretou o divórcio, inclusive no ponto em que determina a partilha do referido bem."
+  },
+  {
    "numero": 22,
    "gabarito": "C",
-   "enunciado": "Marcelo, servidor do Estado X, verificando sua conta bancária, percebeu que houve a retenção a maior do imposto sobre a renda (IRRF) incidente sobre sua remuneração. Objetivando receber a quantia recolhida a maior de volta, Marcelo ajuizou ação de repetição de indébito, incluindo, no polo passivo, o Estado X. Sobre a hipótese descrita, assinale a afirmativa correta.",
-   "a": "O imposto sobre a renda é um tributo de competência exclusiva da União, e, portanto, o polo passivo deve ser integrado pela União.",
-   "b": "Marcelo não possui legitimidade ativa para propor a ação de repetição de indébito, visto que não suportou o ônus tributário.",
-   "c": "Somente o Estado X tem legitimidade para figurar no polo passivo da ação de restituição de indébito do imposto sobre a renda retido na fonte proposta por seus servidores.",
-   "d": "Tanto o Estado X quanto a União deveriam figurar solidariamente no polo passivo da ação de repetição de indébito. PROVA APLICADA EM 03/07/2022 ϴ"
+   "enunciado": "O Estado Alfa concedeu por lei ordinária, observadas as regras orçamentárias, isenção de IPVA para automóveis exclusivamente elétricos, fundamentando que a tributação possui uma importante função extrafiscal e objetivos ecológicos. José é proprietário de um automóvel registrado perante o DETRAN do Estado Alfa, movido a biogás, combustível considerado inovador e não poluente, produzido a partir de resíduos orgânicos como lixo, cana, biomassa etc. e refinado em biometano para abastecer carros. Desejando José obter para si o mesmo benefício fiscal dos carros elétricos, ele contrata você, como advogado(a), para fins de requerimento administrativo da isenção. Diante desse cenário, assinale a afirmativa correta.",
+   "a": "É possível a concessão do benefício fiscal por analogia e interpretação extensiva aos automóveis movidos a combustível de biogás.",
+   "b": "É possível a concessão do benefício fiscal, tendo em vista a função extrafiscal e o objetivo ecológio do combustível de biogás.",
+   "c": "Não é possível a concessão do benefício fiscal aos automóveis movidos a biogás, pois deve ser interpretada literalmente a legislação que dispõe sobre a outorga de isenção.",
+   "d": "Não é possível a concessão do benefício fiscal aos automóveis movidos a biogás, tendo em vista ser necessário comprovar os benefícios ecológicos por meio de perícia técnica, procedimento vedado na esfera administrativa."
   },
   {
    "numero": 23,
@@ -215,7 +215,7 @@
    "a": "São inválidas e ilegais, por inexistir a obrigação tributária principal, e aplica-se a regra de que a obrigação acessória segue a obrigação principal.",
    "b": "São válidas e legais, porque o descumprimento da obrigação acessória, mesmo por empresa imune, converte-se em obrigação principal relativamente à penalidade pecuniária.",
    "c": "Só poderiam ser exigidas caso a imunidade tributária daquela empresa não fosse reconhecida ou revogada.",
-   "d": "São inválidas e ilegais, porque a imunidade tributária veda, também, a exigência de cumprimento de obrigações acessórias."
+   "d": "São inválidas e ilegais, porque a imunidade tributária veda, também, a exigência de cumprimento de obrigações acessórias. PROVA APLICADA EM 03/07/2022 ϴ"
   },
   {
    "numero": 24,
@@ -228,24 +228,33 @@
   },
   {
    "numero": 25,
-   "gabarito": "C",
-   "enunciado": "O Estado Alfa concedeu por lei ordinária, observadas as regras orçamentárias, isenção de IPVA para automóveis exclusivamente elétricos, fundamentando que a tributação possui uma importante função extrafiscal e objetivos ecológicos. José é proprietário de um automóvel registrado perante o DETRAN do Estado Alfa, movido a biogás, combustível considerado inovador e não poluente, produzido a partir de resíduos orgânicos como lixo, cana, biomassa etc. e refinado em biometano para abastecer carros. Desejando José obter para si o mesmo benefício fiscal dos carros elétricos, ele contrata você, como advogado(a), para fins de requerimento administrativo da isenção. Diante desse cenário, assinale a afirmativa correta.",
-   "a": "É possível a concessão do benefício fiscal por analogia e interpretação extensiva aos automóveis movidos a combustível de biogás.",
-   "b": "É possível a concessão do benefício fiscal, tendo em vista a função extrafiscal e o objetivo ecológio do combustível de biogás.",
-   "c": "Não é possível a concessão do benefício fiscal aos automóveis movidos a biogás, pois deve ser interpretada literalmente a legislação que dispõe sobre a outorga de isenção.",
-   "d": "Não é possível a concessão do benefício fiscal aos automóveis movidos a biogás, tendo em vista ser necessário comprovar os benefícios ecológicos por meio de perícia técnica, procedimento vedado na esfera administrativa."
-  },
-  {
-   "numero": 26,
    "gabarito": "A",
    "enunciado": "A sociedade empresária ABC Ltda. foi criada em janeiro de 2020 e estabelecida no município Alfa. É especializada em recauchutagem de pneus, atividade na qual o cliente entrega os pneus do seu automóvel ao estabelecimento para que esses passem por um complexo processo de recuperação da borracha e de sua forma (raspagem, colagem, vulcanização etc.), transformando o pneu velho e desgastado em um pneu novo para uso do respectivo cliente em seu automóvel. Antes de iniciar suas atividades, ainda na fase de regularização fiscal, você é chamado(a) para emitir parecer sobre qual imposto incidirá naquela operação. Diante desse cenário, incidirá",
    "a": "o Imposto sobre Serviços (ISS), uma vez que a atividade da sociedade empresária é realizada por encomenda do proprietário do automóvel, dono dos pneus.",
    "b": "o Imposto sobre Circulação de Mercadorias e Serviços (ICMS), uma vez que, na operação descrita, os pneus são considerados mercadorias.",
    "c": "o Imposto sobre Produtos Industrializados (IPI), uma vez que, na operação descrita, há um processo de industrialização na recauchutagem dos pneus, na espécie transformação.",
-   "d": "o Imposto sobre Circulação de Mercadorias e Serviços (ICMS), uma vez que, nessa operação, os pneus são considerados mercadorias, acrescido do Imposto sobre Produtos Industrializados (IPI), uma vez que há um processo de industrialização na operação. PROVA APLICADA EM 03/07/2022 ϵ"
+   "d": "o Imposto sobre Circulação de Mercadorias e Serviços (ICMS), uma vez que, nessa operação, os pneus são considerados mercadorias, acrescido do Imposto sobre Produtos Industrializados (IPI), uma vez que há um processo de industrialização na operação."
+  },
+  {
+   "numero": 26,
+   "gabarito": "C",
+   "enunciado": "Marcelo, servidor do Estado X, verificando sua conta bancária, percebeu que houve a retenção a maior do imposto sobre a renda (IRRF) incidente sobre sua remuneração. Objetivando receber a quantia recolhida a maior de volta, Marcelo ajuizou ação de repetição de indébito, incluindo, no polo passivo, o Estado X. Sobre a hipótese descrita, assinale a afirmativa correta.",
+   "a": "O imposto sobre a renda é um tributo de competência exclusiva da União, e, portanto, o polo passivo deve ser integrado pela União.",
+   "b": "Marcelo não possui legitimidade ativa para propor a ação de repetição de indébito, visto que não suportou o ônus tributário.",
+   "c": "Somente o Estado X tem legitimidade para figurar no polo passivo da ação de restituição de indébito do imposto sobre a renda retido na fonte proposta por seus servidores.",
+   "d": "Tanto o Estado X quanto a União deveriam figurar solidariamente no polo passivo da ação de repetição de indébito."
   },
   {
    "numero": 27,
+   "gabarito": "A",
+   "enunciado": "João é servidor público federal, ocupando o cargo efetivo de Analista Judiciário em determinado Tribunal. A autoridade competente do Tribunal recebeu uma denúncia anônima, devidamente circunstanciada, narrando que João revelou segredo, do qual se apropriou em razão do cargo, consistente no conteúdo de uma interceptação telefônica determinada judicialmente e ainda mantida em sigilo, a terceiro. O Tribunal instaurou preliminarmente sindicância, a qual, após a obtenção de elementos suficientes, resultou na instauração de processo administrativo disciplinar (PAD), iniciado por portaria devidamente motivada. O PAD, atualmente, está em fase de inquérito administrativo. No caso em tela, em razão de ter o PAD se iniciado por meio de notícia apócrifa, eventual alegação de sua nulidade pela defesa técnica de João",
+   "a": "não merece prosperar, pois é permitida a instauração de processo administrativo disciplinar com base em denúncia anônima, face ao poder-dever de autotutela imposto à Administração.",
+   "b": "merece prosperar, por violação ao princípio administrativo da publicidade, e a alegação deve ser feita até a apresentação de relatório pela comissão do PAD, que é composta por três servidores estáveis.",
+   "c": "não merece prosperar, pois já houve preclusão, eis que tal argumento deveria ter sido apresentado na fase de instauração do PAD, até cento e vinte dias após a publicação do ato que constituiu a comissão.",
+   "d": "merece prosperar, por violação aos princípios constitucionais do contraditório e de ampla defesa, pois o servidor público representado tem o direito subjetivo de conhecer e contraditar o autor da representação. PROVA APLICADA EM 03/07/2022 ϵ"
+  },
+  {
+   "numero": 28,
    "gabarito": "B",
    "enunciado": "Em decorrência das queimadas que têm assolado certo bioma, os municípios vizinhos Alfa, Beta e Gama, nacionalmente conhecidos pelo turismo ambiental promovido na localidade e drasticamente afetados pelo fogo, decidiram formalizar um consórcio público com vistas a promover a proteção ao meio ambiente. No respectivo protocolo de intenções, os entes federativos estabeleceram a denominação - Protetivus -, a finalidade, o prazo de duração, a sede do consórcio e a previsão de que o consórcio é associação pública, dentre outras cláusulas necessárias. Diante dessa situação hipotética, em consonância com a legislação de regência, assinale a afirmativa correta.",
    "a": "A associação pública Protetivus não poderá integrar a Administração Indireta dos municípios Alfa, Beta e Gama.",
@@ -254,43 +263,7 @@
    "d": "A edição de Decreto por cada um dos municípios envolvidos é suficiente para que a associação pública Protetivus adquira personalidade jurídica."
   },
   {
-   "numero": 28,
-   "gabarito": "A",
-   "enunciado": "João é servidor público federal, ocupando o cargo efetivo de Analista Judiciário em determinado Tribunal. A autoridade competente do Tribunal recebeu uma denúncia anônima, devidamente circunstanciada, narrando que João revelou segredo, do qual se apropriou em razão do cargo, consistente no conteúdo de uma interceptação telefônica determinada judicialmente e ainda mantida em sigilo, a terceiro. O Tribunal instaurou preliminarmente sindicância, a qual, após a obtenção de elementos suficientes, resultou na instauração de processo administrativo disciplinar (PAD), iniciado por portaria devidamente motivada. O PAD, atualmente, está em fase de inquérito administrativo. No caso em tela, em razão de ter o PAD se iniciado por meio de notícia apócrifa, eventual alegação de sua nulidade pela defesa técnica de João",
-   "a": "não merece prosperar, pois é permitida a instauração de processo administrativo disciplinar com base em denúncia anônima, face ao poder-dever de autotutela imposto à Administração.",
-   "b": "merece prosperar, por violação ao princípio administrativo da publicidade, e a alegação deve ser feita até a apresentação de relatório pela comissão do PAD, que é composta por três servidores estáveis.",
-   "c": "não merece prosperar, pois já houve preclusão, eis que tal argumento deveria ter sido apresentado na fase de instauração do PAD, até cento e vinte dias após a publicação do ato que constituiu a comissão.",
-   "d": "merece prosperar, por violação aos princípios constitucionais do contraditório e de ampla defesa, pois o servidor público representado tem o direito subjetivo de conhecer e contraditar o autor da representação."
-  },
-  {
    "numero": 29,
-   "gabarito": "A",
-   "enunciado": "O município Gama almeja realizar licitação para a escolha de um projeto urbanístico, de cunho técnico especializado, de natureza preponderantemente cultural, para a revitalização de seu centro histórico. Para tanto, fez publicar o respectivo edital com as especificações determinadas por lei. Sobre a hipótese, segundo a nova de Lei de Licitações (Lei nº 14.133/21), assinale a afirmativa correta.",
-   "a": "O vencedor da licitação deverá ceder ao município Gama os direitos patrimoniais relativos ao projeto e autorizar sua execução conforme juízo de conveniência e oportunidade das autoridades competentes.",
-   "b": "A elaboração do projeto técnico mencionado corresponde a serviço comum, de modo que a modalidade de licitação aplicável pelo município Gama é o pregão.",
-   "c": "A modalidade de licitação a ser utilizada pelo município Gama é o diálogo competitivo, porque a Nova Lei de Licitações não prevê o concurso.",
-   "d": "A licitação deverá ser realizada como concurso público de provas e títulos, tal como ocorre com a admissão de pessoal, para fins de remunerar o projeto vencedor."
-  },
-  {
-   "numero": 30,
-   "gabarito": "C",
-   "enunciado": "A Associação Gama é uma instituição religiosa que se dedica à promoção da assistência social e almeja obter recursos financeiros junto ao governo federal a fim de fomentar suas atividades. Para tanto, seus representantes acreditam que a melhor alternativa é a qualificação como Organização da Sociedade Civil de Interesse Público – OSCIP, razão pela qual procuram você, como advogado(a), a fim de esclarecer as peculiaridades relacionadas à legislação de regência (Lei nº 9.790/99). Acerca da situação hipotética apresentada, assinale a afirmativa correta.",
-   "a": "A qualificação da Associação Gama como OSCIP é ato discricionário, que deve ser pleiteado junto ao Ministério da Justiça.",
-   "b": "Após a sua qualificação como OSCIP, a Associação Gama deverá formalizar contrato de gestão com a Administração Pública para a transferência de recursos financeiros.",
-   "c": "A Associação Gama não poderá ser qualificada como OSCIP, pois as instituições religiosas não são passíveis de tal qualificação.",
-   "d": "O estatuto social da Associação Gama precisa vedar a participação de servidores públicos na composição de conselho ou diretoria, a fim de que ela possa ser qualificada como OSCIP. PROVA APLICADA EM 03/07/2022 ϭϬ"
-  },
-  {
-   "numero": 31,
-   "gabarito": "A",
-   "enunciado": "O Estado Alfa pretende firmar com sociedade empresária ou consórcio privado contrato de concessão patrocinada de serviços públicos para manutenção de uma rodovia estadual, precedida de obra pública, sob o regime jurídico da chamada parceria público- privada. O Estado Alfa iniciou os trâmites legais para a contratação, e a sociedade empresária Delta está interessada em ser contratada. Visando calcular os riscos, em especial tirar dúvidas sobre o pedágio que será cobrado dos usuários e as providências administrativas que deve adotar previamente para ser contratada, a sociedade empresária Delta buscou orientação em escritório de advocacia especializado na matéria. Na qualidade de advogado(a) que compareceu à reunião para prestar esclarecimentos à sociedade empresária Delta, você informou ao sócio-administrador, com base na Lei nº 11.079/04, que a concessionária prestará o serviço cobrando",
-   "a": "dos usuários determinado valor pela tarifa e percebendo uma remuneração adicional paga pelo poder público concedente, e, antes da celebração do contrato, deverá ser constituída sociedade de propósito específico, incumbida de implantar e gerir o objeto da parceria.",
-   "b": "do Estado Alfa, na qualidade de usuário direto ou indireto dos serviços, o valor total da tarifa, e, antes da celebração do contrato, deverá ser constituída sociedade empresária subsidiária, incumbida de planejar o objeto da parceria.",
-   "c": "dos usuários valor como tarifa que seja suficiente para, de forma integral, arcar com e manter o equilíbrio econômico e financeiro do contrato, sem contribuição do poder público concedente, e a contratação será precedida de licitação na modalidade concorrência.",
-   "d": "do Estado Alfa, na qualidade de usuário indireto dos serviços, o valor da metade da tarifa, e a contratação será precedida de licitação na modalidade concorrência ou pregão, de acordo com o valor estimado do contrato."
-  },
-  {
-   "numero": 32,
    "gabarito": "B",
    "enunciado": "Em janeiro de 2022, João, na qualidade de Secretário de Educação do município Alfa, de forma culposa, praticou ato que causou lesão ao erário municipal, na medida em que permitiu, por negligência, a aquisição de bem consistente em material escolar por preço superior ao de mercado. O Ministério Público ajuizou ação civil pública por ato de improbidade administrativa em face de João, imputando-lhe a prática de ato omisso e culposo que ensejou superfaturamento em prejuízo ao Município, bem como requereu a condenação do Secretário Municipal a todas as sanções previstas na Lei de Improbidade Administrativa. Após ser citado, João procurou você, como advogado(a), para defendê-lo. Com base na Lei nº 8.429/92 (com as alterações introduzidas pela Lei nº 14.230/21), você redigiu a contestação, alegando que, atualmente, não mais existe ato de improbidade administrativa",
    "a": "omissivo, pois a nova legislação exige conduta comissiva, livre e consciente do agente, caracterizada por um atuar positivo por parte do sujeito ativo do ato de improbidade, para fins de caracterização de ato ímprobo.",
@@ -299,16 +272,34 @@
    "d": "que enseje mero dano ao erário, pois é imprescindível que o sujeito ativo do ato de improbidade tenha também atentado contra os princípios da administração pública, direta ou indiretamente."
   },
   {
-   "numero": 33,
-   "gabarito": "B",
-   "enunciado": "Após regular processo administrativo de licenciamento ambiental, o Estado Alfa, por meio de seu órgão ambiental competente, deferiu licença de operação para a sociedade empresária Gama realizar atividade de frigorífico e abatedouro de bovinos. Durante o prazo de validade da licença, no entanto, a sociedade empresária Gama descumpriu algumas condicionantes da licença relacionadas ao tratamento dos efluentes industriais, praticando infração ambiental. Diante da inércia fiscalizatória do órgão licenciador, o município onde o empreendimento está instalado, por meio de seu órgão ambiental competente, exerceu o poder de polícia e lavrou auto de infração em desfavor da sociedade empresária Gama. No caso em tela, a conduta do município é",
-   "a": "lícita, pois, apesar de competir, em regra, ao órgão estadual lavrar auto de infração ambiental, o município pode lavrar o auto e, caso o órgão estadual também o lavre, prevalecerá o que foi lavrado primeiro.",
-   "b": "lícita, pois, apesar de competir, em regra, ao órgão estadual licenciador lavrar auto de infração ambiental, o município atuou legitimamente, diante da inércia do órgão estadual.",
-   "c": "ilícita, pois compete privativamente ao órgão estadual responsável pelo licenciamento da atividade lavrar auto de infração ambiental, vedada a atuação do município.",
-   "d": "ilícita, pois, apesar de competir, em regra, ao órgão estadual licenciador lavrar auto de infração ambiental, em caso de sua inércia, apenas a União poderia suplementar a atividade de fiscalização ambiental. PROVA APLICADA EM 03/07/2022 1ϭ"
+   "numero": 30,
+   "gabarito": "C",
+   "enunciado": "A Associação Gama é uma instituição religiosa que se dedica à promoção da assistência social e almeja obter recursos financeiros junto ao governo federal a fim de fomentar suas atividades. Para tanto, seus representantes acreditam que a melhor alternativa é a qualificação como Organização da Sociedade Civil de Interesse Público – OSCIP, razão pela qual procuram você, como advogado(a), a fim de esclarecer as peculiaridades relacionadas à legislação de regência (Lei nº 9.790/99). Acerca da situação hipotética apresentada, assinale a afirmativa correta.",
+   "a": "A qualificação da Associação Gama como OSCIP é ato discricionário, que deve ser pleiteado junto ao Ministério da Justiça.",
+   "b": "Após a sua qualificação como OSCIP, a Associação Gama deverá formalizar contrato de gestão com a Administração Pública para a transferência de recursos financeiros.",
+   "c": "A Associação Gama não poderá ser qualificada como OSCIP, pois as instituições religiosas não são passíveis de tal qualificação.",
+   "d": "O estatuto social da Associação Gama precisa vedar a participação de servidores públicos na composição de conselho ou diretoria, a fim de que ela possa ser qualificada como OSCIP."
   },
   {
-   "numero": 34,
+   "numero": 31,
+   "gabarito": "A",
+   "enunciado": "O município Gama almeja realizar licitação para a escolha de um projeto urbanístico, de cunho técnico especializado, de natureza preponderantemente cultural, para a revitalização de seu centro histórico. Para tanto, fez publicar o respectivo edital com as especificações determinadas por lei. Sobre a hipótese, segundo a nova de Lei de Licitações (Lei nº 14.133/21), assinale a afirmativa correta.",
+   "a": "O vencedor da licitação deverá ceder ao município Gama os direitos patrimoniais relativos ao projeto e autorizar sua execução conforme juízo de conveniência e oportunidade das autoridades competentes.",
+   "b": "A elaboração do projeto técnico mencionado corresponde a serviço comum, de modo que a modalidade de licitação aplicável pelo município Gama é o pregão.",
+   "c": "A modalidade de licitação a ser utilizada pelo município Gama é o diálogo competitivo, porque a Nova Lei de Licitações não prevê o concurso.",
+   "d": "A licitação deverá ser realizada como concurso público de provas e títulos, tal como ocorre com a admissão de pessoal, para fins de remunerar o projeto vencedor. PROVA APLICADA EM 03/07/2022 ϭϬ"
+  },
+  {
+   "numero": 32,
+   "gabarito": "A",
+   "enunciado": "O Estado Alfa pretende firmar com sociedade empresária ou consórcio privado contrato de concessão patrocinada de serviços públicos para manutenção de uma rodovia estadual, precedida de obra pública, sob o regime jurídico da chamada parceria público- privada. O Estado Alfa iniciou os trâmites legais para a contratação, e a sociedade empresária Delta está interessada em ser contratada. Visando calcular os riscos, em especial tirar dúvidas sobre o pedágio que será cobrado dos usuários e as providências administrativas que deve adotar previamente para ser contratada, a sociedade empresária Delta buscou orientação em escritório de advocacia especializado na matéria. Na qualidade de advogado(a) que compareceu à reunião para prestar esclarecimentos à sociedade empresária Delta, você informou ao sócio-administrador, com base na Lei nº 11.079/04, que a concessionária prestará o serviço cobrando",
+   "a": "dos usuários determinado valor pela tarifa e percebendo uma remuneração adicional paga pelo poder público concedente, e, antes da celebração do contrato, deverá ser constituída sociedade de propósito específico, incumbida de implantar e gerir o objeto da parceria.",
+   "b": "do Estado Alfa, na qualidade de usuário direto ou indireto dos serviços, o valor total da tarifa, e, antes da celebração do contrato, deverá ser constituída sociedade empresária subsidiária, incumbida de planejar o objeto da parceria.",
+   "c": "dos usuários valor como tarifa que seja suficiente para, de forma integral, arcar com e manter o equilíbrio econômico e financeiro do contrato, sem contribuição do poder público concedente, e a contratação será precedida de licitação na modalidade concorrência.",
+   "d": "do Estado Alfa, na qualidade de usuário indireto dos serviços, o valor da metade da tarifa, e a contratação será precedida de licitação na modalidade concorrência ou pregão, de acordo com o valor estimado do contrato."
+  },
+  {
+   "numero": 33,
    "gabarito": "D",
    "enunciado": "A sociedade empresária Beta atua no ramo de produção de produtos agrotóxicos, com regular licença ambiental, e vem cumprindo satisfatoriamente todas as condicionantes da licença. Ocorre que, por um acidente causado pela queda de um raio em uma das caldeiras de produção, houve vazamento de material tóxico, que causou grave contaminação do solo, subsolo e lençol freático. Não obstante a sociedade empresária tenha adotado, de plano, algumas medidas iniciais para mitigar e remediar parte dos impactos, fato é que ainda subsiste considerável passivo ambiental a ser remediado. Tendo em vista que a sociedade empresária Beta parou de atender às determinações administrativas do órgão ambiental competente, o Ministério Público ajuizou ação civil pública visando à remediação ambiental da área. Na qualidade de advogado(a) da sociedade empresária Beta, para que seu cliente decida se irá ou não celebrar acordo judicial com o MP, você lhe informou que, no caso em tela, a responsabilidade civil por danos ambiental é",
    "a": "afastada, haja vista que a atividade desenvolvida pelo empreendedor era lícita e estava devidamente licenciada.",
@@ -317,16 +308,16 @@
    "d": "objetiva e está fundada na teoria do risco integral, de maneira que não se aplicam as excludentes do dever de reparar o dano do caso fortuito e força maior."
   },
   {
-   "numero": 35,
-   "gabarito": "D",
-   "enunciado": "Raquel resolve sair para comemorar sua efetivação como advogada no escritório em que estagiava e se encontra com seus amigos em um bar. Logo ao entrar no local, o garçom a convida para realizar um breve cadastro a fim de lhe fornecer um cartão que a habilitaria a consumir no local. Ao realizar o cadastro, Raquel se surpreende com as inúmeras informações requeridas pelo garçom, a saber: nome completo, data de nascimento, CPF, identidade, nome dos pais, endereço, e-mail e estado civil. Inconformada, Raquel se recusa a fornecer os dados, alegando haver clara violação à Lei Geral de Proteção de Dados Pessoais, ao que o garçom responde que, sem o fornecimento de todas as informações, o cartão não seria gerado e, por consequência, ela não poderia consumir no local. Com base nessas informações, assinale a afirmativa correta.",
-   "a": "É válida a coleta de tais dados pelo bar, haja vista que foi requerido o consentimento expresso e destacado da consumidora.",
-   "b": "A coleta de tais dados pelo bar é regular, uma vez que não constituem dados pessoais sensíveis, o que inviabilizaria o seu tratamento.",
-   "c": "É válida a exigência de tais dados, pois trata-se de política da empresa, no caso do bar, não cabendo à consumidora questionar a forma de utilização dos mesmos.",
-   "d": "A exigência de tais dados viola o princípio da necessidade, pois os dados requeridos não são proporcionais às finalidades do tratamento de dados relativos ao funcionamento de um bar."
+   "numero": 34,
+   "gabarito": "B",
+   "enunciado": "Após regular processo administrativo de licenciamento ambiental, o Estado Alfa, por meio de seu órgão ambiental competente, deferiu licença de operação para a sociedade empresária Gama realizar atividade de frigorífico e abatedouro de bovinos. Durante o prazo de validade da licença, no entanto, a sociedade empresária Gama descumpriu algumas condicionantes da licença relacionadas ao tratamento dos efluentes industriais, praticando infração ambiental. Diante da inércia fiscalizatória do órgão licenciador, o município onde o empreendimento está instalado, por meio de seu órgão ambiental competente, exerceu o poder de polícia e lavrou auto de infração em desfavor da sociedade empresária Gama. No caso em tela, a conduta do município é",
+   "a": "lícita, pois, apesar de competir, em regra, ao órgão estadual lavrar auto de infração ambiental, o município pode lavrar o auto e, caso o órgão estadual também o lavre, prevalecerá o que foi lavrado primeiro.",
+   "b": "lícita, pois, apesar de competir, em regra, ao órgão estadual licenciador lavrar auto de infração ambiental, o município atuou legitimamente, diante da inércia do órgão estadual.",
+   "c": "ilícita, pois compete privativamente ao órgão estadual responsável pelo licenciamento da atividade lavrar auto de infração ambiental, vedada a atuação do município.",
+   "d": "ilícita, pois, apesar de competir, em regra, ao órgão estadual licenciador lavrar auto de infração ambiental, em caso de sua inércia, apenas a União poderia suplementar a atividade de fiscalização ambiental. PROVA APLICADA EM 03/07/2022 1ϭ"
   },
   {
-   "numero": 36,
+   "numero": 35,
    "gabarito": "C",
    "enunciado": "Maurício, ator, 23 anos, e Fernanda, atriz, 25 anos, diagnosticados com Síndrome de Down, não curatelados, namoram há 3 anos. Em 2019, enquanto procuravam uma atividade laborativa em sua área, tanto Maurício quanto Fernanda buscaram, em processos diferentes, a fixação de tomada de decisão apoiada para o auxílio nas decisões relativas à celebração de diversas espécies de contratos, a qual se processou seguindo todos os trâmites adequados deferidos pelo Poder Judiciário. Assim, os pais de Maurício tornaram-se seus apoiadores e os pais de Fernanda, os apoiadores dela. Em 2021, Fernanda e Maurício assinaram contratos com uma emissora de TV, também assinados por seus respectivos apoiadores. Como precisarão morar próximo à emissora, o casal terá de mudar-se de sua cidade e, por isso, está buscando alugar um apartamento. Nesta conjuntura, Maurício e Fernanda conheceram Miguel, proprietário do imóvel que o casal pretende locar. Sobre a situação apresentada, conforme a legislação brasileira, assinale a afirmativa correta.",
    "a": "Maurício e Fernanda são incapazes em razão do diagnóstico de Síndrome de Down.",
@@ -335,16 +326,43 @@
    "d": "Miguel, em razão da capacidade civil de Maurício e de Fernanda, fica proibido de exigir que os apoiadores de ambos contra- assinem o contrato de locação, caso ele seja realmente celebrado."
   },
   {
-   "numero": 37,
+   "numero": 36,
    "gabarito": "D",
    "enunciado": "João da Silva, buscando acomodar os quatro filhos, conforme cada um ia se casando, construiu casas sucessivas em cima de seu imóvel, localizado no Morro Santa Marta, na cidade do Rio de Janeiro. Cada uma das casas é uma unidade distinta da original, construídas como unidades autônomas. Com o casamento de Carlos, seu filho mais novo, ele já havia erguido quatro unidades imobiliárias autônomas, constituídas em matrícula própria, além do pavimento original, onde João reside com sua esposa, Sirlene. No entanto, pouco tempo depois, João assume que tivera uma filha fora do casamento e resolve construir mais uma casa, em cima do pavimento de Carlos, a fim de que sua filha possa residir com seu marido. Sobre a hipótese apresentada, assinale a afirmativa correta.",
    "a": "João poderá construir nova laje, desde que tal construção não seja feita no subsolo, pois o direito real de laje só abrange a cessão de superfícies superiores em relação à construção-base.",
    "b": "João poderá construir a casa para sua filha, tendo em vista se tratar de direito real de superfície e por ser ele o proprietário da construção-base.",
    "c": "João não poderá construir a casa para sua filha, uma vez que o direito real de laje se limita a apenas quatro pavimentos adicionais à construção-base.",
-   "d": "João só poderá construir a casa para sua filha mediante autorização expressa dos titulares das demais lajes, respeitadas as posturas edilícias e urbanísticas vigentes. PROVA APLICADA EM 03/07/2022 1Ϯ"
+   "d": "João só poderá construir a casa para sua filha mediante autorização expressa dos titulares das demais lajes, respeitadas as posturas edilícias e urbanísticas vigentes."
+  },
+  {
+   "numero": 37,
+   "gabarito": "D",
+   "enunciado": "Raquel resolve sair para comemorar sua efetivação como advogada no escritório em que estagiava e se encontra com seus amigos em um bar. Logo ao entrar no local, o garçom a convida para realizar um breve cadastro a fim de lhe fornecer um cartão que a habilitaria a consumir no local. Ao realizar o cadastro, Raquel se surpreende com as inúmeras informações requeridas pelo garçom, a saber: nome completo, data de nascimento, CPF, identidade, nome dos pais, endereço, e-mail e estado civil. Inconformada, Raquel se recusa a fornecer os dados, alegando haver clara violação à Lei Geral de Proteção de Dados Pessoais, ao que o garçom responde que, sem o fornecimento de todas as informações, o cartão não seria gerado e, por consequência, ela não poderia consumir no local. Com base nessas informações, assinale a afirmativa correta.",
+   "a": "É válida a coleta de tais dados pelo bar, haja vista que foi requerido o consentimento expresso e destacado da consumidora.",
+   "b": "A coleta de tais dados pelo bar é regular, uma vez que não constituem dados pessoais sensíveis, o que inviabilizaria o seu tratamento.",
+   "c": "É válida a exigência de tais dados, pois trata-se de política da empresa, no caso do bar, não cabendo à consumidora questionar a forma de utilização dos mesmos.",
+   "d": "A exigência de tais dados viola o princípio da necessidade, pois os dados requeridos não são proporcionais às finalidades do tratamento de dados relativos ao funcionamento de um bar."
   },
   {
    "numero": 38,
+   "gabarito": "B",
+   "enunciado": "Carlos alugou um imóvel de sua propriedade a Amanda para fins residenciais pelo prazo de 30 meses. Dez meses após a celebração do contrato de locação, Carlos vendeu o imóvel locado para Patrícia, que denunciou o contrato, concedendo a Amanda o prazo de 90 dias para a desocupação do imóvel. Diante desse cenário, assinale a afirmativa correta.",
+   "a": "Carlos não poderia alienar o imóvel a Patrícia, pois ainda estava vigente o prazo de locação.",
+   "b": "A alienação é possível, mas, se o contrato contiver cláusula de vigência em caso de alienação e estiver averbado junto à matrícula do imóvel, Patrícia deve respeitar o prazo da locação.",
+   "c": "Não há nenhum óbice à alienação do imóvel por Carlos a Patrícia e, uma vez realizada, o contrato de locação com Amanda é automaticamente desfeito.",
+   "d": "Carlos tem o direito de vender o imóvel durante o prazo de locação, mas, nessa hipótese, a compradora Patrícia estará necessariamente vinculada ao contrato de locação celebrado anteriormente, devendo cumprir o prazo inicialmente pactuado por Carlos com Amanda. PROVA APLICADA EM 03/07/2022 1Ϯ"
+  },
+  {
+   "numero": 39,
+   "gabarito": "C",
+   "enunciado": "Renatinho, conhecido influencer digital, conquistou, ao longo dos anos, muitos seguidores e amealhou vultoso patrimônio. Renatinho é o único filho de Carla e Júlio, que se divorciaram quando Renatinho tinha três anos de idade. Carla nunca concordou com as atividades de influencer digital desenvolvidas pelo filho, pois achava que ele deveria se dedicar aos estudos. Júlio, por outro lado, sempre incentivou bastante o filho e, inclusive, sempre atuou como gestor da carreira e do patrimônio de Renatinho. Aos 15 de março de 2022, Renatinho completou 16 anos e, na semana seguinte, realizou seu testamento sob a forma pública, sem mencionar tal fato para nenhum dos seus pais. Em maio de 2022, Carla e Júlio, em comum acordo e atendendo ao pedido de Renatinho, emancipam seu único filho. E, para tristeza de todos, em julho de 2022, Renatinho vem a óbito em acidente de carro, que também levou o motorista à morte. Com a abertura da sucessão, seus pais foram surpreendidos com a existência do testamento e, mais ainda, com o fato de Renatinho ter destinado toda a parte disponível para a constituição de uma fundação. Diante da situação hipoteticamente narrada, assinale a afirmativa correta.",
+   "a": "O testamento de Renatinho é válido, pois em que pese a incapacidade civil relativa no momento da sua feitura, a emancipação concedida por seus pais retroage e tem o efeito de convalidar o ato.",
+   "b": "O testamento de Renatinho é válido em razão dos efeitos da emancipação concedida por seus pais, no entanto, a destinação patrimonial é ineficaz, visto que só podem ser chamadas a suceder na sucessão testamentária pessoas jurídicas já previamente constituídas.",
+   "c": "O testamento de Renatinho é válido, pois a lei civil assegura aos maiores de 16 anos a possibilidade de testar, bem como a possibilidade de serem chamados a suceder, na sucessão testamentária, as pessoas jurídicas cuja organização for determinada pelo testador sob a forma de fundação.",
+   "d": "A deixa testamentária para a constituição de uma fundação seria válida, no entanto, em razão de o testamento ter sido realizado quando Renatinho tinha apenas 16 anos e não emancipado, o testamento todo será invalidado."
+  },
+  {
+   "numero": 40,
    "gabarito": "D",
    "enunciado": "Sônia e Theodoro estavam casados há 7 anos, sobre o regime da comunhão parcial de bens, quando o último veio a óbito. Desde o casamento, o casal residia em uma belíssima cobertura na praia de Copacabana, que Theodoro havia comprado há mais de 20 anos, ou seja, muito antes do casamento. Após o falecimento de Theodoro, seus filhos do primeiro casamento procuraram Sônia e pediram a ela que entregasse o imóvel, alegando que, como ele não foi adquirido na constância do casamento, a viúva não teria direito sucessório sobre o bem. Diante do caso narrado, assinale a afirmativa correta.",
    "a": "Como Sônia era casada com Theodoro pelo regime da comunhão parcial de bens, ela herda apenas os bens adquiridos na constância do casamento.",
@@ -353,31 +371,13 @@
    "d": "Os filhos do Theodoro não têm razão, pois, ao cônjuge sobrevivente, qualquer que seja o regime de bens, será assegurado, sem prejuízo da participação que lhe caiba na herança, o direito real de habitação do imóvel destinado à residência da família, desde que seja o único daquela natureza a inventariar."
   },
   {
-   "numero": 39,
+   "numero": 41,
    "gabarito": "D",
    "enunciado": "Paulo é pai de Olívia, que tem três anos. Paulo é separado de Letícia, mãe de Olívia, e não detém a guarda da criança. Por sentença judicial, ficou fixado o valor de R$3.000,00 a título de pensão alimentícia em favor de Olívia. Paulo deixou de pagar a pensão alimentícia nos últimos cinco meses e, ajuizada uma ação de execução contra ele, não foi possível encontrar patrimônio suficiente para fazer frente às obrigações inadimplidas. Entretanto, Paulo é também sócio da sociedade Paulo Compra e Venda de Joias Ltda., sociedade que tem patrimônio considerável. Diante desse cenário, assinale a afirmativa correta.",
    "a": "Tendo em vista a absoluta autonomia da pessoa jurídica em relação aos seus sócios, não é possível, em nenhuma hipótese, que, na ação de execução, Olívia atinja o patrimônio da pessoa jurídica Paulo Compra e Venda de Joias Ltda.",
    "b": "É possível a desconsideração inversa da personalidade jurídica, a fim de se atingir o patrimônio da sociedade Paulo Compra e Venda de Joias Ltda., independentemente de restar configurada a situação de abuso da personalidade jurídica.",
    "c": "Ainda que se comprove o abuso da personalidade jurídica, a legislação apenas reconhece a hipótese de desconsideração direta da personalidade jurídica, não se admitindo a desconsideração inversa, razão pela qual não é possível que Olívia atinja o patrimônio da sociedade Paulo Compra e Venda de Joias Ltda.",
-   "d": "É possível a desconsideração inversa da personalidade jurídica, a fim de que Olívia atinja o patrimônio da sociedade Paulo Compra e Venda de Joias Ltda., caso se considere que Paulo praticou desvio de finalidade ou confusão patrimonial."
-  },
-  {
-   "numero": 40,
-   "gabarito": "B",
-   "enunciado": "Carlos alugou um imóvel de sua propriedade a Amanda para fins residenciais pelo prazo de 30 meses. Dez meses após a celebração do contrato de locação, Carlos vendeu o imóvel locado para Patrícia, que denunciou o contrato, concedendo a Amanda o prazo de 90 dias para a desocupação do imóvel. Diante desse cenário, assinale a afirmativa correta.",
-   "a": "Carlos não poderia alienar o imóvel a Patrícia, pois ainda estava vigente o prazo de locação.",
-   "b": "A alienação é possível, mas, se o contrato contiver cláusula de vigência em caso de alienação e estiver averbado junto à matrícula do imóvel, Patrícia deve respeitar o prazo da locação.",
-   "c": "Não há nenhum óbice à alienação do imóvel por Carlos a Patrícia e, uma vez realizada, o contrato de locação com Amanda é automaticamente desfeito.",
-   "d": "Carlos tem o direito de vender o imóvel durante o prazo de locação, mas, nessa hipótese, a compradora Patrícia estará necessariamente vinculada ao contrato de locação celebrado anteriormente, devendo cumprir o prazo inicialmente pactuado por Carlos com Amanda."
-  },
-  {
-   "numero": 41,
-   "gabarito": "C",
-   "enunciado": "Renatinho, conhecido influencer digital, conquistou, ao longo dos anos, muitos seguidores e amealhou vultoso patrimônio. Renatinho é o único filho de Carla e Júlio, que se divorciaram quando Renatinho tinha três anos de idade. Carla nunca concordou com as atividades de influencer digital desenvolvidas pelo filho, pois achava que ele deveria se dedicar aos estudos. Júlio, por outro lado, sempre incentivou bastante o filho e, inclusive, sempre atuou como gestor da carreira e do patrimônio de Renatinho. Aos 15 de março de 2022, Renatinho completou 16 anos e, na semana seguinte, realizou seu testamento sob a forma pública, sem mencionar tal fato para nenhum dos seus pais. Em maio de 2022, Carla e Júlio, em comum acordo e atendendo ao pedido de Renatinho, emancipam seu único filho. E, para tristeza de todos, em julho de 2022, Renatinho vem a óbito em acidente de carro, que também levou o motorista à morte. Com a abertura da sucessão, seus pais foram surpreendidos com a existência do testamento e, mais ainda, com o fato de Renatinho ter destinado toda a parte disponível para a constituição de uma fundação. Diante da situação hipoteticamente narrada, assinale a afirmativa correta.",
-   "a": "O testamento de Renatinho é válido, pois em que pese a incapacidade civil relativa no momento da sua feitura, a emancipação concedida por seus pais retroage e tem o efeito de convalidar o ato.",
-   "b": "O testamento de Renatinho é válido em razão dos efeitos da emancipação concedida por seus pais, no entanto, a destinação patrimonial é ineficaz, visto que só podem ser chamadas a suceder na sucessão testamentária pessoas jurídicas já previamente constituídas.",
-   "c": "O testamento de Renatinho é válido, pois a lei civil assegura aos maiores de 16 anos a possibilidade de testar, bem como a possibilidade de serem chamados a suceder, na sucessão testamentária, as pessoas jurídicas cuja organização for determinada pelo testador sob a forma de fundação.",
-   "d": "A deixa testamentária para a constituição de uma fundação seria válida, no entanto, em razão de o testamento ter sido realizado quando Renatinho tinha apenas 16 anos e não emancipado, o testamento todo será invalidado. PROVA APLICADA EM 03/07/2022 1ϯ"
+   "d": "É possível a desconsideração inversa da personalidade jurídica, a fim de que Olívia atinja o patrimônio da sociedade Paulo Compra e Venda de Joias Ltda., caso se considere que Paulo praticou desvio de finalidade ou confusão patrimonial. PROVA APLICADA EM 03/07/2022 1ϯ"
   },
   {
    "numero": 42,
@@ -417,30 +417,21 @@
   },
   {
    "numero": 46,
-   "gabarito": "C",
-   "enunciado": "Júlio de Castilhos, credor com garantia real da Companhia Cruz Alta, em recuperação judicial, após instalada a assembleia de credores em segunda convocação, propôs a suspensão da deliberação sobre a votação do plano para que três cláusulas do documento fossem ajustadas. A proposta obteve aceitação dos credores presentes e o apoio da recuperanda. Considerando os fatos narrados, deve-se considerar a deliberação sobre a suspensão da assembleia",
-   "a": "válida, eis que é permitido aos credores decidir pela suspensão da assembleia-geral, que deverá ser encerrada no prazo de até 15 (quinze) dias, contados da data da deliberação.",
-   "b": "inválida, eis que a assembleia não pode ser suspensa diante de ter sido instalada em segunda convocação e deverá o juiz convocar nova assembleia no prazo de até 5 (cinco) dias.",
-   "c": "válida, eis que é permitido aos credores decidir pela suspensão da assembleia-geral, que deverá ser encerrada no prazo de até 90 (noventa) dias, contados da data de sua instalação.",
-   "d": "inválida, eis que a suspensão de assembleia é uma característica do procedimento de aprovação do plano especial para micro e pequenas empresas, e a recuperanda não pode utilizá-lo por ser companhia."
-  },
-  {
-   "numero": 47,
-   "gabarito": "D",
-   "enunciado": "Riqueza Comércio de Artigos Eletrônicos Ltda. sacou duplicata na modalidade cartular em face de Papelaria Sul Brasil Ltda., que foi devidamente aceita, com vencimento no dia 25 de março de 2022. Antes do vencimento, a duplicata foi endossada para Saudades Fomento Mercantil S/A. No dia do vencimento, a duplicata não foi paga, porém, no dia seguinte, foi prestado aval em branco datado pelo avalista Antônio Carlos. Acerca da validade e do cabimento do aval dado na duplicata após o vencimento, assinale a afirmativa correta.",
-   "a": "É nulo o aval após o vencimento na duplicata, por vedação expressa no Código Civil, diante da omissão da Lei nº 5.474/68 (Lei de Duplicatas).",
-   "b": "É válido o aval na duplicata após o vencimento, desde que o título ainda não tenha sido endossado na data da prestação do aval.",
-   "c": "É nulo o aval na duplicata cartular, sendo permitido apenas na duplicata escritural e mediante registro do título perante o agente escriturador.",
-   "d": "É válido o aval dado na duplicata antes ou após o vencimento, por previsão expressa na Lei de Duplicatas (Lei nº 5.474/68)."
-  },
-  {
-   "numero": 48,
    "gabarito": "D",
    "enunciado": "A empresa de viagens Balneário Gaivota Ltda. teve sua falência decretada com fundamento na impontualidade no pagamento de crédito no valor de R$ 610.000,00 (seiscentos e dez mil reais). Na relação de credores apresentada pela falida para efeito de publicação consta o crédito em favor do Banco Princesa S/A. no valor, atualizado até a data da falência, de R$ 90.002, 50 (noventa mil e dois reais e cinquenta centavos), garantido por constituição de propriedade fiduciária. Ao ler a relação de credores e constatar tal crédito, é correto afirmar que",
    "a": "o crédito do Banco Princesa S/A. não se submeterá aos efeitos da falência, e prevalecerão as condições contratuais originais assumidas pela devedora antes da falência perante o fiduciário.",
    "b": "o crédito do Banco Princesa S/A. submeter-se-á aos efeitos da falência, porém o bem garantido pela propriedade fiduciária será alienado de imediato para pagamento aos credores extraconcursais.",
    "c": "o crédito do Banco Princesa S/A. não se submeterá aos efeitos da falência, permitindo ao falido permanecer na posse do imóvel até o encerramento da falência.",
-   "d": "o crédito do Banco Princesa S/A. submeter-se-á aos efeitos da falência e será pago na ordem dos créditos concursais, ressalvado o direito de o credor pleitear a restituição do bem. PROVA APLICADA EM 03/07/2022 1ϱ"
+   "d": "o crédito do Banco Princesa S/A. submeter-se-á aos efeitos da falência e será pago na ordem dos créditos concursais, ressalvado o direito de o credor pleitear a restituição do bem."
+  },
+  {
+   "numero": 48,
+   "gabarito": "D",
+   "enunciado": "Riqueza Comércio de Artigos Eletrônicos Ltda. sacou duplicata na modalidade cartular em face de Papelaria Sul Brasil Ltda., que foi devidamente aceita, com vencimento no dia 25 de março de 2022. Antes do vencimento, a duplicata foi endossada para Saudades Fomento Mercantil S/A. No dia do vencimento, a duplicata não foi paga, porém, no dia seguinte, foi prestado aval em branco datado pelo avalista Antônio Carlos. Acerca da validade e do cabimento do aval dado na duplicata após o vencimento, assinale a afirmativa correta.",
+   "a": "É nulo o aval após o vencimento na duplicata, por vedação expressa no Código Civil, diante da omissão da Lei nº 5.474/68 (Lei de Duplicatas).",
+   "b": "É válido o aval na duplicata após o vencimento, desde que o título ainda não tenha sido endossado na data da prestação do aval.",
+   "c": "É nulo o aval na duplicata cartular, sendo permitido apenas na duplicata escritural e mediante registro do título perante o agente escriturador.",
+   "d": "É válido o aval dado na duplicata antes ou após o vencimento, por previsão expressa na Lei de Duplicatas (Lei nº 5.474/68). PROVA APLICADA EM 03/07/2022 1ϱ"
   },
   {
    "numero": 49,
@@ -452,40 +443,49 @@
    "d": "Trata-se de empresária individual em razão do exercício de profissão intelectual com emprego de elemento de empresa pela manutenção da página na Internet."
   },
   {
+   "numero": 50,
+   "gabarito": "C",
+   "enunciado": "Júlio de Castilhos, credor com garantia real da Companhia Cruz Alta, em recuperação judicial, após instalada a assembleia de credores em segunda convocação, propôs a suspensão da deliberação sobre a votação do plano para que três cláusulas do documento fossem ajustadas. A proposta obteve aceitação dos credores presentes e o apoio da recuperanda. Considerando os fatos narrados, deve-se considerar a deliberação sobre a suspensão da assembleia",
+   "a": "válida, eis que é permitido aos credores decidir pela suspensão da assembleia-geral, que deverá ser encerrada no prazo de até 15 (quinze) dias, contados da data da deliberação.",
+   "b": "inválida, eis que a assembleia não pode ser suspensa diante de ter sido instalada em segunda convocação e deverá o juiz convocar nova assembleia no prazo de até 5 (cinco) dias.",
+   "c": "válida, eis que é permitido aos credores decidir pela suspensão da assembleia-geral, que deverá ser encerrada no prazo de até 90 (noventa) dias, contados da data de sua instalação.",
+   "d": "inválida, eis que a suspensão de assembleia é uma característica do procedimento de aprovação do plano especial para micro e pequenas empresas, e a recuperanda não pode utilizá-lo por ser companhia."
+  },
+  {
    "numero": 51,
    "gabarito": "A",
-   "enunciado": "Com o objetivo de obter tratamento médico adequado e internação em hospital particular, Pedro propõe uma demanda judicial em face do Plano de Saúde X, com pedido de tutela provisória de urgência incidental. Concedida a tutela provisória, devidamente cumprida pelo réu, é proferida sentença pela improcedência do pedido apresentado por Pedro, a qual transita em julgado diante da ausência de interposição de qualquer recurso. O réu, então, apresenta, em juízo, requerimento para que Pedro repare os prejuízos decorrentes da efetivação da tutela provisória anteriormente deferida, com o pagamento de indenização referente a todo o tratamento médico dispensado. Diante de tal situação, é correto afirmar que, de acordo com o Código de Processo Civil,",
-   "a": "o autor responde pelo prejuízo que a efetivação da tutela provisória de urgência causar ao réu, dentre outras hipóteses, se a sentença lhe for desfavorável.",
-   "b": "por se contrapor aos princípios do acesso à justiça e da inafastabilidade do controle jurisdicional, não há previsão legal de indenização pelos prejuízos eventualmente causados pelo autor com a efetivação da tutela provisória.",
-   "c": "a liquidação e a cobrança da indenização referentes ao prejuízo sofrido pelo réu pela efetivação da tutela de urgência, seguindo a regra geral, devem ser objeto de ação própria, descabendo a apresentação do requerimento nos próprios autos em que a medida foi concedida.",
-   "d": "a indenização pretendida pelo réu afasta a possibilidade de reparação por eventual dano processual, sendo inacumuláveis os potenciais prejuízos alegados pelas partes."
+   "enunciado": "Pedro, representado por sua genitora, propõe ação de alimentos em face de João, seu genitor, que residia em Recife. Após desconstituir o advogado que atuou na fase de conhecimento, em Belo Horizonte, onde o autor morava quando do início da demanda, a genitora de Pedro procura você, na qualidade de advogado(a), indagando sobre a possibilidade de que o cumprimento de sentença tramite no município de São Paulo, onde, atualmente, ela e o filho residem, ressalvado que o genitor não mudou de endereço. Diante de tal quadro, é correto afirmar que",
+   "a": "o cumprimento de sentença pode ser realizado em São Paulo, embora também pudesse ocorrer em Belo Horizonte, perante o juízo que decidiu a causa no primeiro grau de jurisdição.",
+   "b": "o cumprimento não pode ser realizado em São Paulo, tendo em vista que a competência é determinada no momento do registro ou da distribuição da petição inicial, razão pela qual são irrelevantes as modificações do estado de fato ou de direito ocorridas posteriormente.",
+   "c": "o cumprimento de sentença somente pode ser realizado São Paulo, uma vez que a mudança de endereço altera critério de natureza absoluta, de forma que não há opção.",
+   "d": "o cumprimento de sentença somente pode ocorrer em Recife, onde o genitor reside."
   },
   {
    "numero": 52,
-   "gabarito": "B",
-   "enunciado": "Proposta uma demanda judicial com a presença de 150 autores no polo ativo, a parte ré, regularmente citada, peticiona nos autos apenas e exclusivamente no sentido de que seja limitado o número de litigantes, informando, ainda, que sua contestação será apresentada no momento oportuno. A parte autora, então, se antecipando à conclusão dos autos ao magistrado competente, requer que o réu seja considerado revel, por não ter apresentado sua contestação no momento oportuno. Com base no Código de Processo Civil, é correto afirmar que",
-   "a": "o juiz pode limitar o litisconsórcio facultativo quanto ao número de litigantes nas fases de conhecimento ou de liquidação de sentença, sendo vedada tal limitação na execução, por esta pressupor a formação de litisconsórcio necessário.",
-   "b": "o requerimento de limitação do litisconsórcio facultativo quanto ao número de litigantes interrompe o prazo para manifestação ou resposta, que recomeçará da intimação da decisão que solucionar a questão.",
-   "c": "o fato de o réu não ter apresentado sua contestação no prazo regular tem como consequência a incidência de pleno direito da revelia material, que pode ser revertida caso acolhido o requerimento de limitação do litisconsórcio.",
-   "d": "apresentado requerimento de limitação do número de litigantes com base apenas no potencial prejuízo ao direito de defesa do réu, deve o magistrado limitar sua análise a tal argumento, sendo vedado decidir com base em fundamento diverso, ainda que oportunizada a manifestação prévia das partes. PROVA APLICADA EM 03/07/2022 1ϲ"
-  },
-  {
-   "numero": 53,
    "gabarito": "C",
    "enunciado": "João ajuizou ação de indenização por danos materiais e morais contra Carla. Ao examinar a petição inicial, o juiz competente entendeu que a causa dispensava fase instrutória e, independentemente da citação de Carla, julgou liminarmente improcedente o pedido de João, visto que contrário a enunciado de súmula do Superior Tribunal de Justiça. Nessa situação hipotética, assinale a opção que indica o recurso que João deverá interpor.",
    "a": "Agravo de instrumento, uma vez que o julgamento de improcedência liminar do pedido ocorre por meio da prolação de decisão interlocutória agravável.",
    "b": "Agravo de instrumento, tendo em vista há urgência decorrente da inutilidade do julgamento da questão em recurso de apelação.",
    "c": "Apelação, sendo facultado ao juiz retratar-se, no prazo de cinco dias, do julgamento liminar de improcedente do pedido.",
-   "d": "Apelação, sendo o recurso distribuído diretamente a um relator do tribunal, que será responsável por intimar a parte contrária a apresentar resposta à apelação em quinze dias."
+   "d": "Apelação, sendo o recurso distribuído diretamente a um relator do tribunal, que será responsável por intimar a parte contrária a apresentar resposta à apelação em quinze dias. PROVA APLICADA EM 03/07/2022 1ϲ"
   },
   {
-   "numero": 54,
+   "numero": 53,
    "gabarito": "C",
    "enunciado": "No âmbito de um contrato de prestação de serviços celebrado entre as sociedades empresárias Infraestrutura S.A. e Campo Lindo S.A., foi prevista cláusula compromissória arbitral, na qual as partes acordaram que qualquer litígio de natureza patrimonial decorrente do contrato seria submetido a um tribunal arbitral. Surgido o conflito, e havendo resistência de Infraestrutura S.A. quanto à instituição da arbitragem, assinale a opção que representa a conduta que pode ser adotada por Campo Lindo S.A.",
    "a": "Campo Lindo S.A. pode adotar medida coercitiva, mediante autorização do tribunal arbitral, para que Infraestrutura S.A. se submeta forçosamente ao procedimento arbitral, em respeito à cláusula compromissória firmada no contrato de prestação de serviço.",
    "b": "Campo Lindo S.A. pode submeter o conflito à jurisdição arbitral, ainda que sem participação de Infraestrutura S.A., o qual será considerado revel e contra si presumir-se-ão verdadeiras todas as alegações de fato formuladas pelo requerente Campo Lindo S.A.",
    "c": "Campo Lindo S.A. pode requerer a citação de Infraestrutura S.A. para comparecer em juízo no intuito de lavrar compromisso arbitral, designando o juiz audiência especial com esse fim.",
    "d": "Campo Lindo S.A. pode ajuizar ação judicial contra Infraestrutura S.A., para que o Poder Judiciário resolva o mérito do conflito decorrente do contrato de prestação de serviço celebrado entre as partes."
+  },
+  {
+   "numero": 54,
+   "gabarito": "B",
+   "enunciado": "Proposta uma demanda judicial com a presença de 150 autores no polo ativo, a parte ré, regularmente citada, peticiona nos autos apenas e exclusivamente no sentido de que seja limitado o número de litigantes, informando, ainda, que sua contestação será apresentada no momento oportuno. A parte autora, então, se antecipando à conclusão dos autos ao magistrado competente, requer que o réu seja considerado revel, por não ter apresentado sua contestação no momento oportuno. Com base no Código de Processo Civil, é correto afirmar que",
+   "a": "o juiz pode limitar o litisconsórcio facultativo quanto ao número de litigantes nas fases de conhecimento ou de liquidação de sentença, sendo vedada tal limitação na execução, por esta pressupor a formação de litisconsórcio necessário.",
+   "b": "o requerimento de limitação do litisconsórcio facultativo quanto ao número de litigantes interrompe o prazo para manifestação ou resposta, que recomeçará da intimação da decisão que solucionar a questão.",
+   "c": "o fato de o réu não ter apresentado sua contestação no prazo regular tem como consequência a incidência de pleno direito da revelia material, que pode ser revertida caso acolhido o requerimento de limitação do litisconsórcio.",
+   "d": "apresentado requerimento de limitação do número de litigantes com base apenas no potencial prejuízo ao direito de defesa do réu, deve o magistrado limitar sua análise a tal argumento, sendo vedado decidir com base em fundamento diverso, ainda que oportunizada a manifestação prévia das partes."
   },
   {
    "numero": 55,
@@ -495,6 +495,214 @@
    "b": "Ana Sávia não deve ser citada, pois existe litisconsórcio passivo facultativo entre os cônjuges em ação que verse sobre direito real imobiliário, salvo quando casados sob o regime de separação absoluta de bens.",
    "c": "Ana Sávia não deve ser citada, pois não existe litisconsórcio passivo necessário entre os cônjuges em ação que verse sobre direito real imobiliário.",
    "d": "Ana Sávia deve ser citada, pois existe litisconsórcio passivo necessário entre os cônjuges em ação que verse sobre direito real imobiliário, salvo quando casados sob o regime de separação absoluta de bens."
+  },
+  {
+   "numero": 56,
+   "gabarito": "A",
+   "enunciado": "Com o objetivo de obter tratamento médico adequado e internação em hospital particular, Pedro propõe uma demanda judicial em face do Plano de Saúde X, com pedido de tutela provisória de urgência incidental. Concedida a tutela provisória, devidamente cumprida pelo réu, é proferida sentença pela improcedência do pedido apresentado por Pedro, a qual transita em julgado diante da ausência de interposição de qualquer recurso. O réu, então, apresenta, em juízo, requerimento para que Pedro repare os prejuízos decorrentes da efetivação da tutela provisória anteriormente deferida, com o pagamento de indenização referente a todo o tratamento médico dispensado. Diante de tal situação, é correto afirmar que, de acordo com o Código de Processo Civil,",
+   "a": "o autor responde pelo prejuízo que a efetivação da tutela provisória de urgência causar ao réu, dentre outras hipóteses, se a sentença lhe for desfavorável.",
+   "b": "por se contrapor aos princípios do acesso à justiça e da inafastabilidade do controle jurisdicional, não há previsão legal de indenização pelos prejuízos eventualmente causados pelo autor com a efetivação da tutela provisória.",
+   "c": "a liquidação e a cobrança da indenização referentes ao prejuízo sofrido pelo réu pela efetivação da tutela de urgência, seguindo a regra geral, devem ser objeto de ação própria, descabendo a apresentação do requerimento nos próprios autos em que a medida foi concedida.",
+   "d": "a indenização pretendida pelo réu afasta a possibilidade de reparação por eventual dano processual, sendo inacumuláveis os potenciais prejuízos alegados pelas partes. PROVA APLICADA EM 03/07/2022 1ϳ"
+  },
+  {
+   "numero": 57,
+   "gabarito": "C",
+   "enunciado": "Paulo Filho pretende ajuizar uma ação de cobrança em face de Arnaldo José, tendo em vista um contrato de compra e venda firmado entre ambos. As alegações de fato propostas por Paulo podem ser comprovadas apenas documentalmente, e existe uma tese firmada em julgamento de casos repetitivos. Ao questionar seu advogado sobre sua pretensão, Paulo Filho buscou saber se existia a possibilidade de que lhe fosse concedida uma tutela de evidência, com o intuito de sanar o problema da forma mais célere. Como advogado(a) de Paulo, assinale a afirmativa correta.",
+   "a": "A tutela da evidência será concedida, caso seja demonstrado o perigo de dano ou o risco ao resultado útil do processo, quando as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de casos repetitivos ou em súmula vinculante.",
+   "b": "A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao resultado útil do processo, somente quando ficar caracterizado o abuso do direito de defesa ou o manifesto propósito protelatório da parte.",
+   "c": "A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao resultado útil do processo, quando as alegações de fato puderem ser comprovadas apenas documentalmente e houver tese firmada em julgamento de casos repetitivos ou em súmula vinculante.",
+   "d": "A tutela da evidência será concedida, independentemente da demonstração de perigo de dano ou de risco ao resultado útil do processo, somente quando a petição inicial for instruída com prova documental suficiente dos fatos constitutivos do direito do autor, a que o réu não oponha prova capaz de gerar dúvida razoável."
+  },
+  {
+   "numero": 58,
+   "gabarito": "A",
+   "enunciado": "No dia 31/12/2020, na casa da genitora da vítima, Fausto, com 39 anos, enquanto conversava com Ana Vitória, de 12 anos de idade, sem violência ou grave ameaça à pessoa, passava as mãos nos seios e nádegas da adolescente, conduta flagrada pela mãe da menor, que imediatamente acionou a polícia, sendo Fausto preso em flagrante. Preocupada com eventual represália e tendo interesse em ver o autor do fato punido, em especial porque sabe que Fausto cumpre pena em livramento condicional por condenação com trânsito em julgado pelo crime de latrocínio, a família de Ana Vitória procura você, na condição de advogado(a), para esclarecimento sobre a conduta praticada. Por ocasião da consulta jurídica, deverá ser esclarecido que o crime em tese praticado por Fausto é o de",
+   "a": "estupro de vulnerável (Art. 217-A do CP), não fazendo jus Fausto, em caso de eventual condenação, a novo livramento condicional.",
+   "b": "importunação sexual (Art. 215-A do CP), não fazendo jus Fausto, em caso de eventual condenação, a novo livramento condicional.",
+   "c": "estupro de vulnerável (Art. 217-A do CP), podendo Fausto, em caso de condenação, após cumprimento de determinado tempo de pena e observados os requisitos subjetivos, obter novo livramento condicional.",
+   "d": "importunação sexual (Art. 215-A do CP), podendo Fausto, em caso de condenação, após cumprimento de determinado tempo de pena e observados os requisitos subjetivos, obter novo livramento condicional."
+  },
+  {
+   "numero": 59,
+   "gabarito": "C",
+   "enunciado": "Paulo foi condenado, com trânsito em julgado pela prática do crime de lesão corporal grave, à pena de 1 ano e oito meses de reclusão, tendo o trânsito ocorrido em 14 de abril de 2016. Uma vez que preenchia os requisitos legais, o magistrado houve, por bem, conceder a ele o benefício da suspensão condicional da pena pelo período de 2 anos. Por ter cumprido todas as condições impostas, teve sua pena extinta em 18 de abril de 2018. No dia 15 de maio de 2021, Paulo foi preso pela prática do crime de roubo. Diante do caso narrado, caso Paulo venha a ser condenado pela prática do crime de roubo, deverá ser considerado",
+   "a": "reincidente, na medida em que, uma vez condenado com trânsito em julgado, o agente não recupera a primariedade.",
+   "b": "reincidente, em razão de não ter passado o prazo desde a extinção da pena pelo crime anterior.",
+   "c": "primário, em razão de ter cumprido o prazo para a recuperação de primariedade.",
+   "d": "primário, em razão de a reincidência exigir a prática do mesmo tipo penal, o que não ocorreu no caso de Paulo."
+  },
+  {
+   "numero": 60,
+   "gabarito": "A",
+   "enunciado": "Natan, com 21 anos de idade, praticou, no dia 03 de fevereiro de 2020, crime de apropriação indébita simples. Considerando a pena do delito e a primariedade técnica, já que apenas respondia outra ação penal pela suposta prática de injúria racial, foi oferecida pelo Ministério Público proposta de acordo de não persecução penal, que foi aceita pelo agente e por sua defesa técnica. Natan, 15 dias após o acordo, procura seu(sua) advogado(a) e demonstra intenção de não cumprir as condições acordadas, indagando sobre aspectos relacionadas ao prazo prescricional aplicável ao Ministério Público para oferecimento da denúncia. O",
+   "a": "enquanto não cumprido o acordo de não persecução penal, não correrá o prazo da prescrição da pretensão punitiva.",
+   "b": "será o prazo prescricional da pretensão punitiva pela pena em abstrato reduzido pela metade, em razão da idade de Natan.",
+   "c": "poderá, ultrapassado o prazo de 03 anos, haver reconhecimento da prescrição da pretensão punitiva com base na pena ideal ou hipotética.",
+   "d": "poderá, ultrapassado o prazo legal, haver reconhecimento da prescrição da pretensão punitiva entre a data dos fatos e do recebimento da denúncia, considerando pena em concreto aplicada em eventual sentença. PROVA APLICADA EM 03/07/2022 1ϴ"
+  },
+  {
+   "numero": 61,
+   "gabarito": "C",
+   "enunciado": "Para satisfazer sentimento pessoal, já que tinha grande relação de amizade com Joana, Alan, na condição de funcionário público, deixou de praticar ato de ofício em benefício da amiga. O supervisor de Alan, todavia, identificou o ocorrido e praticou o ato que Alan havia omitido, informando os fatos em procedimento administrativo próprio. Após a conclusão do procedimento administrativo, o Ministério Público denunciou Alan pelo crime de corrupção passiva consumado, destacando que a vantagem obtida poderia ser de qualquer natureza para tipificação do delito. Confirmados os fatos durante a instrução, caberá à defesa técnica de Alan pleitear sob o ponto de vista técnico, no momento das alegações finais,",
+   "a": "o reconhecimento da tentativa em relação ao crime de corrupção passiva.",
+   "b": "a desclassificação para o crime de prevaricação, na forma tentada.",
+   "c": "a desclassificação para o crime de prevaricação, na forma consumada.",
+   "d": "o reconhecimento da prática do crime de condescendência criminosa, na forma consumada."
+  },
+  {
+   "numero": 63,
+   "gabarito": "D",
+   "enunciado": "Breno, policial civil, estressado em razão do trabalho, resolveu acampar em local deserto, no meio de uma trilha cercada apenas por vegetação. Após dois dias, já sentindo o tédio do local deserto, longe de qualquer residência, para distrair a mente, pegou sua arma de fogo, calibre permitido, devidamente registrada e cujo porte era autorizado, e efetuou um disparo para o alto para testar a capacidade da sua mão esquerda, já que, a princípio, seria destro. Ocorre que, em razão do disparo, policiais militares realizaram diligência e localizaram o imputado, sendo apreendida sua arma de fogo e verificado que um dos números do registro havia naturalmente se apagado em razão do desgaste do tempo. Confirmados os fatos, Breno foi denunciado pelos crimes de porte de arma de fogo com numeração suprimida e disparo de arma de fogo (Art. 15 e Art. 16, §1º, inciso IV, ambos da Lei nº 10.826/03, em concurso material). Após a instrução, provados todos os fatos acima narrados, você, como advogado(a) de Breno, deverá requerer, sob o ponto de vista técnico, em sede de alegações finais,",
+   "a": "a absolvição em relação ao crime de porte de arma com numeração suprimida, restando apenas o crime de disparo de arma de fogo, menos grave, que é expressamente subsidiário.",
+   "b": "a absorção do crime de disparo de arma de fogo pelo de porte de arma de fogo com numeração suprimida, considerando que é expressamente subsidiário.",
+   "c": "o reconhecimento do concurso formal de delitos, afastando-se o concurso material.",
+   "d": "a absolvição em relação a ambos os delitos."
+  },
+  {
+   "numero": 64,
+   "gabarito": "B",
+   "enunciado": "Rodrigo responde ação penal pela suposta prática do crime de venda irregular de arma de fogo de uso restrito, na condição de preso. O magistrado veio a tomar conhecimento de que Rodrigo seria pai de uma criança de 11 anos de idade e que seria o único responsável pelo menor, que, inclusive, foi encaminhado ao abrigo por não ter outros familiares ou pessoas amigas capazes de garantir seus cuidados. Com esse fundamento, substituiu, de ofício, a prisão preventiva por prisão domiciliar. Rodrigo, intimado da decisão, entrou em contato com seu(sua) advogado(a) em busca de esclarecimentos sobre o cabimento da medida e suas consequências. A defesa técnica de Rodrigo deverá esclarecer que a concessão da prisão domiciliar foi",
+   "a": "adequada, e o tempo recolhido em casa justifica o reconhecimento de detração do período de cumprimento, que deverá ser observado na execução da pena, mas não no momento da fixação do regime inicial do cumprimento de pena.",
+   "b": "adequada, e o tempo recolhido em casa justifica o reconhecimento de detração do período de cumprimento, que poderá ser observado no momento da fixação do regime inicial de cumprimento de pena.",
+   "c": "inadequada, pois somente admitida para as mulheres que sejam mães de crianças menores de 12 anos.",
+   "d": "adequada, mas não justifica o reconhecimento de detração. PROVA APLICADA EM 03/07/2022 1ϵ"
+  },
+  {
+   "numero": 65,
+   "gabarito": "D",
+   "enunciado": "Magda é servidora pública federal, trabalhando como professora em instituição de Ensino Superior mantida pela União no Estado do Rio de Janeiro. Magda vem a ser vítima de ofensa à sua honra subjetiva em sala de aula, sendo chamada de “piranha” e “vagabunda” por Márcio, aluno que ficara revoltado com sua reprovação em disciplina ministrada por Magda. Nessa situação, assinale a afirmativa correta.",
+   "a": "Magda só pode ajuizar queixa-crime contra Márcio, imputando- lhe crime de injúria.",
+   "b": "Magda só pode oferecer representação contra Márcio, imputando-lhe crime de injúria.",
+   "c": "Magda não pode ajuizar queixa-crime nem oferecer representação contra Márcio, imputando-lhe crime de injúria.",
+   "d": "Magda pode optar entre ajuizar queixa-crime ou oferecer representação contra Márcio, imputando-lhe crime de injúria."
+  },
+  {
+   "numero": 66,
+   "gabarito": "C",
+   "enunciado": "Caio, primário e de bons antecedentes, sem envolvimento pretérito com o aparato policial ou judicial, foi denunciado pela suposta prática do crime de tráfico de drogas. Em sua entrevista particular com seu advogado, esclareceu que, de fato, estaria com as drogas, mas que as mesmas seriam destinadas ao seu próprio uso. Indagou, então, à sua defesa técnica sobre as consequências que poderiam advir do acolhimento pelo magistrado de sua versão a ser apresentada em interrogatório. Considerando apenas as informações expostas, o(a) advogado(a) deverá esclarecer ao seu cliente que, caso o magistrado entenda que as drogas seriam destinadas apenas ao uso de Caio, deverá o julgador",
+   "a": "condenar o réu, de imediato, pelo crime de porte de drogas para consumo próprio, aplicando o instituto da mutatio libelli.",
+   "b": "condenar o réu, de imediato, pelo crime de porte de drogas para consumo próprio, aplicando o instituto da emendatio libelli.",
+   "c": "reconhecer que não foi praticado o crime de tráfico de drogas e encaminhar os autos ao Ministério Público para analisar eventual proposta de transação penal.",
+   "d": "reconhecer que não foi praticado o crime de tráfico de drogas e encaminhar os autos ao Ministério Público para analisar proposta de suspensão condicional do processo, mas não transação penal, diante do procedimento especial previsto na Lei de Drogas."
+  },
+  {
+   "numero": 67,
+   "gabarito": "D",
+   "enunciado": "Tendo sido admitido a cursar uma universidade nos Estados Unidos da América (EUA), cuja apresentação deveria ocorrer em 05 (cinco) dias, Lucas verificou que o seu passaporte brasileiro estava vencido e entrou em contato com Bento, na cidade de Algarve, no Estado do Paraná, o qual lhe entregaria um passaporte feito pelo mesmo, idêntico ao expedido pelas autoridades brasileiras. Lucas fez a transferência da quantia de R$ 5.000,00 (cinco mil reais) para a conta corrente de Bento numa agência bancária situada na cidade de Vigo (PR). Confirmado o depósito, Lucas se encontrou com Bento no interior de um hospital federal, onde o primeiro aguardava uma consulta, na cidade de Antonésia (PR). Já no aeroporto de São Paulo, Lucas apresentou às autoridades brasileiras o passaporte feito por Bento, oportunidade em que a polícia federal constatou que o mesmo era falso. Lucas foi preso em flagrante delito. O Ministério Público do Estado de São Paulo ofereceu denúncia contra Lucas pelo crime de uso de documento falso, a qual foi recebida pelo juízo da 48ª Vara Criminal da Comarca da Capital (SP), oportunidade em que foi posto em liberdade, sendo-lhe impostas duas medidas cautelares diversas da prisão. O advogado de Lucas foi intimado para apresentar resposta à acusação, oportunidade em que se insurgiu contra a incompetência absoluta do juízo da 48ª Vara Criminal da Comarca da Capital (SP). Assinale a opção que indica a peça processual em que o advogado de Lucas deverá arguir a relatada incompetência.",
+   "a": "Exceção de incompetência, por entender que o juízo natural seria uma das Varas Criminais da Comarca de Vigo (PR), onde se consumou o crime imputado, haja vista que a compra do passaporte se aperfeiçoou na cidade em que Bento possuía conta bancária e recebeu a quantia de R$ 5.000,00 (cinco mil reais).",
+   "b": "Na própria resposta à acusação, sustentando que o juízo natural seria uma das Varas Criminais da Comarca de Algarve (PR), onde o passaporte falso foi confeccionado.",
+   "c": "Na própria resposta à acusação, por entender que o juízo natural seria uma das Varas Criminais Federais da Seção Judiciária do Estado do Paraná, em razão de Bento ter entregue o passaporte falsificado no interior de um hospital federal na cidade de Antonésia (PR), onde Lucas aguardava uma consulta.",
+   "d": "Exceção de incompetência, por entender que o juízo natural seria uma das Varas Criminais Federais da Seção Judiciária do Estado de São Paulo, em razão de Lucas ter tentado embarcar para os EUA manuseando o passaporte falso confeccionado por Bento. PROVA APLICADA EM 03/07/2022 ϮϬ"
+  },
+  {
+   "numero": 68,
+   "gabarito": "B",
+   "enunciado": "Policiais militares, ao avistarem Jairo roubar um carro no município de Toledo (PB), passaram a persegui-lo logo após a subtração, o que se deu ininterruptamente durante 28 (vinte e oito) horas. Por terem perdido de vista Jairo quando estavam prestes a ingressar no município de Córdoba (PB), os policiais militares se dirigiram à Delegacia de Polícia de Toledo para confecção do Boletim de Ocorrência. Antes que fosse finalizado o Boletim de Ocorrência, a Delegacia Policial de Toledo recebeu uma ligação telefônica do lesado (Luiz), informando que Jairo, na posse do seu carro (roubado), estava sentado numa mesa de bar naquele município tomando cerveja. Os policiais militares e os policiais da Distrital se deslocaram até o referido bar, encontrando Jairo como descrito no telefonema do lesado, apenas de chinelo e bermuda, portando uma carteira de identidade e a quantia de R$ 50,00 (cinquenta) reais. Nada mais foi encontrado com Jairo, que negou a autoria do crime. Jairo foi preso em flagrante delito e lavrado o respectivo auto pelo Delegado de Polícia, cujo despacho que determinou o recolhimento à prisão do indiciado teve como fundamento a situação de quase- flagrante, já que a diligência não havia sido encerrada e nem encerrado o Boletim de Ocorrência. Os policiais militares que efetuaram a perseguição reconheceram Jairo como o motorista que dirigia o carro roubado. O lesado (Luiz) também foi ouvido e reconheceu Jairo pessoalmente. A família de Jairo contratou você, como advogado(a), para participar da audiência de custódia na Comarca de Toledo e requerer a sua liberdade. Assinale a opção que indica o fundamento da sua manifestação nessa audiência para colocar Jairo em liberdade.",
+   "a": "A prisão de Jairo era ilegal, pois a perseguição, ainda que não cessada como constou do despacho da autoridade policial, exigia que o carro fosse apreendido para comprovar a materialidade do crime.",
+   "b": "A prisão de Jairo era ilegal, pois, ainda que fosse, inicialmente, uma situação de quase-flagrante (ou flagrante imprópio), a perseguição foi encerrada em Toledo, tanto que os policiais militares se dirigiram à Delegacia de Polícia do município para confecção do Boletim de Ocorrência. Restava cessada a situação a caracterizar um flagrante delito. Posterior prisão cautelar somente caberia por ordem judicial.",
+   "c": "A prisão de Jairo era ilegal, pois o Código de Processo Penal somente autoriza a prisão em flagrante delito quando o agente está cometendo o crime, acaba de cometê-lo (flagrante real) ou é encontrado, logo depois, com instrumentos, armas, objetos ou papéis que façam presumir ser ele o autor da infração penal (flagrante presumido).",
+   "d": "A prisão de Jairo era ilegal, pois o Código de Processo Penal autoriza a prisão em flagrante delito quando o agente é perseguido, logo após, pela autoridade em situação que faça presumir ser autor da infração (quase-flagrante), não podendo passar a perseguição de 24 (vinte e quatro) horas."
+  },
+  {
+   "numero": 69,
+   "gabarito": "D",
+   "enunciado": "Joel está sendo processado por crime de estelionato na Vara Criminal da Comarca de Estoril. Na peça de resposta à acusação, o Dr. Roberto, advogado de Joel, arrolou 03 (três) testemunhas. Dentre elas, estava Olinto Silva, residente na Comarca de Vieiras. O juízo da Vara Criminal da Comarca de Estoril determinou a expedição de carta precatória ao juízo da Vara Criminal da Comarca de Vieiras com a finalidade de ser ouvido Olinto Silva, notificando o Promotor de Justiça e o Defensor Público. Na Vara Criminal da Comarca de Vieiras, o juiz designou a audiência para oitiva de Olinto Silva, notificando somente o Ministério Público, não obstante haver Defensor Público na comarca. Realizada a oitiva de Olinto Silva, a deprecata foi devolvida ao Juízo da Vara Criminal da Comarca de Estoril. Recebida a carta precatória, o Dr. Roberto tomou ciência do seu cumprimento. Assinale a opção que apresenta a providência que o advogado de Joel deve tomar em sua defesa.",
+   "a": "Requerer ao Juízo da Vara Criminal da Comarca de Estoril a declaração de nulidade da audiência de oitiva de Olinto Silva, que se deu na Vara Criminal da Comarca de Vieiras, por ter sido realizado aquele ato processual sem a intimação do Defensor Público.",
+   "b": "Requerer ao Juízo da Vara Criminal da Comarca de Vieiras a declaração de nulidade da audiência de oitiva de Olinto Silva, em razão de ter ocorrido aquele ato processual sem que tenha sido intimado como advogado de Joel.",
+   "c": "Requerer ao Juízo da Vara Criminal da Comarca de Vieiras a declaração de nulidade da audiência de oitiva de Olinto Silva, em razão de ter ocorrido aquele ato processual sem que tenha sido intimado o Defensor Público.",
+   "d": "Requerer ao Juízo da Vara Criminal da Comarca de Estoril a declaração de nulidade do processo a partir da expedição da carta precatória ao Juízo da Vara Criminal da Comarca de Vieiras, como também a dos atos que dela diretamente dependessem ou fossem consequência, haja vista que, como advogado de Joel, não foi intimado da remessa da referida carta ao juízo deprecado."
+  },
+  {
+   "numero": 70,
+   "gabarito": "B",
+   "enunciado": "Rogéria trabalha como eletricista na companhia de energia elétrica da sua cidade, cumprindo jornada diária de 6 horas, de 2ª a 6ª feira, com intervalo de 1 hora para refeição. Em um sábado por mês, Rogéria precisa permanecer na sede da companhia por 12 horas para atender imediatamente a eventuais emergências (queda de energia, estouro de transformador ou outras urgências). Para isso, a empresa mantém um local reservado com cama, armário e espaço de lazer, até porque não se sabe se haverá, de fato, algum chamado. De acordo com a CLT, assinale a opção que indica a denominação desse período no qual Rogéria permanecerá na empresa aguardando eventual convocação para o trabalho e como esse tempo será remunerado.",
+   "a": "Sobreaviso; será pago na razão de 1/3 do salário normal.",
+   "b": "Prontidão; será pago na razão de 2/3 do salário-hora normal.",
+   "c": "Hora extra; será pago com adicional de 50%.",
+   "d": "Etapa; será pago com adicional de 100%. PROVA APLICADA EM 03/07/2022 2ϭ"
+  },
+  {
+   "numero": 71,
+   "gabarito": "C",
+   "enunciado": "Sheila e Irene foram admitidas em uma empresa de material de construção, sendo Sheila mediante contrato de experiência por 90 dias e Irene, contratada por prazo indeterminado. Ocorre que, 60 dias após o início do trabalho, o empregador resolveu dispensar ambas as empregadas porque elas não mostraram o perfil esperado, dispondo-se a pagar todas as indenizações e multas previstas em Lei para extinguir os contratos. No momento da comunicação do desligamento, ambas as empregadas informaram que estavam grávidas com 1 mês de gestação, mostrando os respectivos laudos de ultrassonografia. Considerando a situação de fato, a previsão legal e o entendimento consolidado do TST, assinale a afirmativa correta.",
+   "a": "As duas empregadas poderão ser dispensadas.",
+   "b": "Somente Sheila poderá ser desligada porque o seu contrato é a termo.",
+   "c": "Sheila e Irene não poderão ser desligadas em virtude da gravidez.",
+   "d": "Apenas Irene poderá ser desligada, desde que haja autorização judicial."
+  },
+  {
+   "numero": 72,
+   "gabarito": "C",
+   "enunciado": "A sociedade empresária Transportes Canela Ltda., que realiza transporte rodoviário de passageiros, abriu processo seletivo para a contratação de motoristas profissionais e despachantes. Interessados nos cargos ofertados, Sérgio se apresentou como candidato ao cargo de motorista e Bárbara, ao cargo de despachante. A sociedade exigiu de ambos a realização de exame toxicológico para detecção de drogas ilícitas como condição para a admissão. Considerando a situação de fato e a previsão legal, assinale a afirmativa correta.",
+   "a": "Em hipótese alguma, o exame poderia ser feito, uma vez que viola a intimidade dos trabalhadores.",
+   "b": "O exame pode ser feito em ambos os empregados, desde que haja prévia autorização judicial.",
+   "c": "O exame seria válido para Sérgio por expressa previsão legal, mas seria ilegal para Bárbara.",
+   "d": "É possível o exame em Bárbara se houver fundada desconfiança da empresa, mas, para Sérgio, não pode ser realizado."
+  },
+  {
+   "numero": 73,
+   "gabarito": "B",
+   "enunciado": "Pedro Paulo joga futebol em um clube de sua cidade, que é classificado como formador, e possui com o referido clube um contrato de formação. Recentemente, recebeu uma proposta para assinar seu primeiro contrato profissional. Sabedor de que não há nenhum outro clube interessado em assinar um primeiro contrato especial de trabalho desportivo como profissional, Pedro Paulo consultou você, como advogado(a), para saber acerca da duração do referido contrato. Diante disso, observada a Lei Geral do Desporto, assinale a afirmativa correta.",
+   "a": "O contrato poderá ter prazo indeterminado.",
+   "b": "O contrato poderá ter duração máxima de cinco anos.",
+   "c": "O contrato poderá ter duração máxima de três anos.",
+   "d": "Não há prazo máximo estipulado, desde que seja por prazo determinado."
+  },
+  {
+   "numero": 74,
+   "gabarito": "A",
+   "enunciado": "A churrascaria Boi Gordo tem movimento variado ao longo dos diversos meses do ano. A variação também ocorre em algumas semanas, razão pela qual decidiu contratar alguns empregados por meio do chamado contrato intermitente. Diante disso, esses pretensos empregados ficaram com dúvidas e consultaram você, como advogado(a), para esclarecer algumas questões. Assinale a opção que indica, corretamente, o esclarecimento prestado.",
+   "a": "O tempo de resposta do empregado em relação à convocação para algum trabalho é de um dia útil para responder ao chamado, e o silêncio gera presunção de recusa.",
+   "b": "O empregador poderá convocar o empregado de um dia para o outro, sendo a antecedência de um dia útil, portanto.",
+   "c": "Para o empregado existe um limite de recusas por mês. Extrapolado o número de três recusas no mês, considerar-se-á rompido o contrato.",
+   "d": "O contrato intermitente pode ser tácito ou expresso, verbal ou escrito."
+  },
+  {
+   "numero": 75,
+   "gabarito": "B",
+   "enunciado": "Paulo Sampaio foi chamado para uma entrevista de emprego em uma empresa de tecnologia. Sabendo que, se contratado, desenvolverá projetos de aplicativos para smartphones, dentre outras invenções, resolveu consultar você, como advogado(a), para saber sobre a propriedade intelectual sobre tais invenções, sendo certo que não foi tratada nenhuma condição contratual até agora. Diante disso, de acordo com a redação da CLT em vigor, assinale a afirmativa correta.",
+   "a": "Na qualidade de empregado, toda a propriedade sobre as invenções será do empregador.",
+   "b": "No curso do contrato de trabalho, as invenções realizadas pessoalmente pelo empregado, mas com utilização de equipamentos fornecidos pelo empregador, serão de propriedade comum, em partes iguais, salvo se o contrato de trabalho tiver por objeto pesquisa científica.",
+   "c": "O empregador poderá explorar a invenção a qualquer tempo sem limitação de prazo após a concessão da patente, uma vez que se trata de contrato de trabalho.",
+   "d": "A propriedade do invento deverá ser dividida proporcionalmente após a apuração da contribuição do empregado e o investimento em equipamentos feito pelo empregador. PROVA APLICADA EM 03/07/2022 2Ϯ"
+  },
+  {
+   "numero": 76,
+   "gabarito": "C",
+   "enunciado": "Jeane era cuidadora de Dulce, uma senhora de idade que veio a falecer. A família de Dulce providenciou o pagamento das verbas devidas pelo extinção do contrato, mas, logo após, Jeane ajuizou ação contra o espólio, postulando o pagamento, em dobro, de 3 (três) períodos de férias alegadamente não quitadas. Designada audiência, a inventariante do espólio informou que não tinha qualquer documento de pagamento de Jeane, pois era a falecida quem guardava e organizava toda a documentação. Por não ter provas, a inventariante concordou em realizar um acordo no valor de R$ 6.000,00 (seis mil reais), pagos no ato, por transferência PIX, e homologado de imediato pelo juiz. Passados 7 (sete) dias da audiência, quando fazia a arrumação das coisas deixadas por Dulce para destinar à doação, a inventariante encontrou, no fundo de uma gaveta, os recibos de pagamento das 3 (três) férias que Jeane reclamava, devidamente assinadas pela então empregada. Diante da situação retratada, da previsão na CLT e do entendimento consolidado do TST, assinale a afirmativa correta.",
+   "a": "Nada poderá ser feito pela inventariante, porque o acordo homologado faz coisa julgada material.",
+   "b": "A parte interessada poderá interpor recurso ordinário contra a decisão homologatória.",
+   "c": "A inventariante poderá ajuizar ação rescisória para desconstituir o acordo.",
+   "d": "Deverá ser ajuizada ação de cobrança contra Jeane para reaver o valor pago."
+  },
+  {
+   "numero": 78,
+   "gabarito": "A",
+   "enunciado": "Seu escritório atua exclusivamente na área trabalhista e participará de uma licitação a ser realizada por uma grande empresa pública para escolha de escritórios de advocacia das mais diversas áreas de atuação. Assim sendo, a fim de elaborar a proposta a ser enviada para licitação, você foi incumbido de indicar quais processos seriam da competência da Justiça do Trabalho. Diante disso, considerando o entendimento jurisprudencial consolidado do TST, bem como a Constituição da República Federativa do Brasil, são da competência da Justiça do Trabalho",
+   "a": "as ações relativas às penalidades administrativas impostas aos empregadores pelos órgãos de fiscalização das relações de trabalho.",
+   "b": "as causas que envolvam servidores públicos estatutários e os entes de direito público interno.",
+   "c": "os conflitos de competência instaurados entre juízes do trabalho e juízes de direito da justiça comum estadual.",
+   "d": "as ações que visem a determinar o recolhimento de todas as contribuições previdenciárias oriundas da relação de emprego."
+  },
+  {
+   "numero": 79,
+   "gabarito": "A",
+   "enunciado": "Em determinada reclamação trabalhista, que se encontra na fase de execução, não foram localizados bens da sociedade empresária executada, motivando o credor a instaurar o incidente de desconsideração de personalidade jurídica (IDPJ), para direcionar a execução contra os sócios atuais da empresa. Os sócios foram, então, citados para manifestação. Diante da situação retratada e da previsão da CLT, assinale a afirmativa correta.",
+   "a": "É desnecessária a garantia do juízo para que a manifestação do sócio seja apreciada.",
+   "b": "A CLT determina que haja a garantia do juízo, mas com fiança bancária ou seguro garantia judicial.",
+   "c": "A Lei determina que haja garantia do juízo em 50% para que a manifestação do sócio seja analisada.",
+   "d": "Será necessário garantir o juízo com bens ou dinheiro para o sócio ter a sua manifestação apreciada. PROVA APLICADA EM 03/07/2022 2ϯ"
+  },
+  {
+   "numero": 80,
+   "gabarito": "A",
+   "enunciado": "As entidades, mesmo as filantrópicas, podem ser empregadoras e, portanto, reclamadas na Justiça do Trabalho. A entidade filantrópica Beta foi condenada em uma reclamação trabalhista movida por uma ex-empregada e, após transitado em julgado e apurado o valor em liquidação, que seguiu todos os trâmites de regência, o juiz homologou o crédito da exequente no valor de R$ 25.000,00 (vinte e cinco mil reais). A ex-empregadora entende que o valor está em desacordo com a coisa julgada, pois, nas suas contas, o valor devido é bem menor, algo em torno de 50% do que foi homologado e cobrado. Sobre o caso, diante do que dispõe a CLT, assinale a afirmativa correta.",
+   "a": "Para ajuizar embargos à execução, a entidade, por ser filantrópica, não precisará garantir o juízo.",
+   "b": "Por ser entidade filantrópica, a Lei expressamente proíbe o ajuizamento de embargos à execução.",
+   "c": "É possível o ajuizamento dos embargos, desde que a entidade filantrópica deposite nos autos os R$ 25.000,00 (vinte e cinco mil reais).",
+   "d": "Os embargos somente poderão ser apreciados se a entidade depositar o valor que reconhece ser devido. PROVA APLICADA EM 03/07/2022 2ϰ"
   }
- ]
+ ],
+ "tipo_caderno": 2
 }

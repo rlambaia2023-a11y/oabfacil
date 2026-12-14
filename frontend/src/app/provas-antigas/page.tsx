@@ -61,7 +61,7 @@ export default function ProvasAntigasPage() {
         <div>
           <h1>Provas anteriores da OAB</h1>
           <p className="muted">
-            Questões oficiais da 1ª fase, copiadas dos cadernos e gabaritos publicados pela FGV
+            Questões oficiais da 1ª fase, copiadas dos cadernos e gabaritos publicados pela FGV e pela OAB
             {provas.length > 0 && <> — {provas.length} exames, {totalQuestoes.toLocaleString("pt-BR")} questões</>}.
           </p>
         </div>
@@ -78,7 +78,8 @@ export default function ProvasAntigasPage() {
           <div className="stack">
             {provas.map((p) => <ProvaCard key={p.exame} prova={p} />)}
             <p className="tiny muted">
-              Enunciados, alternativas e gabaritos são os oficiais da FGV (caderno Tipo 1). Questões anuladas ficam fora.
+              Enunciados, alternativas e gabaritos são os oficiais da FGV (caderno Tipo 1, ou outro tipo quando o Tipo 1
+              não está mais publicado). Questões anuladas ficam fora.
               Disciplina, tópico, comentário e macetes são gerados pela IA para apoiar o estudo.
             </p>
           </div>

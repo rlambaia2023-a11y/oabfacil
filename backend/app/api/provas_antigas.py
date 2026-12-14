@@ -248,7 +248,7 @@ EXPLICACAO_PENDENTE = "Gabarito oficial FGV: letra {g}. Comentário em preparaç
 
 
 class QuestaoOficial(BaseModel):
-    numero: int = Field(ge=1, le=80)
+    numero: int = Field(ge=1, le=100)  # 2010.2 teve 100 questões
     gabarito: str = Field(pattern="^[A-D]$")
     enunciado: str = Field(min_length=40, max_length=12000)
     a: str = Field(min_length=1, max_length=3000)
@@ -262,10 +262,12 @@ class ProvaOficialReq(BaseModel):
     numero: int = Field(ge=1, le=99)
     aplicada_em: date_type
     gabarito_definitivo: bool
-    fonte_caderno: str = Field(pattern=r"^https?://oab\.fgv\.br/")
-    fonte_gabarito: str = Field(pattern=r"^https?://oab\.fgv\.br/")
+    tipo_caderno: int = Field(1, ge=1, le=4)
+    # FGV, ou o espelho oficial da OAB (Conselho Federal / OAB-RJ) quando a FGV tirou o arquivo do ar
+    fonte_caderno: str = Field(pattern=r"^https?://(oab\.fgv\.br|www\.oabrj\.org\.br|s\.oab\.org\.br)/")
+    fonte_gabarito: str = Field(pattern=r"^https?://(oab\.fgv\.br|www\.oabrj\.org\.br|s\.oab\.org\.br)/")
     anuladas: list[int] = []
-    questoes: list[QuestaoOficial] = Field(min_length=1, max_length=80)
+    questoes: list[QuestaoOficial] = Field(min_length=1, max_length=100)
 
 
 async def _classificar(pool, questoes: list[QuestaoOficial]) -> dict[int, tuple[int, str]]:
@@ -317,7 +319,8 @@ async def importar_prova_oficial(req: ProvaOficialReq, bg: BackgroundTasks, usua
         raise HTTPException(503, f"A IA não classificou as questões {faltam}. Tente de novo.")
 
     obs = (
-        f"Fonte oficial FGV — caderno Tipo 1: {req.fonte_caderno} | gabarito: {req.fonte_gabarito}. "
+        f"Fonte oficial — caderno Tipo {req.tipo_caderno}: {req.fonte_caderno} | gabarito: {req.fonte_gabarito}. "
+        + (f"Numeração das questões conforme o caderno Tipo {req.tipo_caderno}. " if req.tipo_caderno != 1 else "")
         + ("Gabarito definitivo." if req.gabarito_definitivo else
            "A FGV publicou só o gabarito preliminar neste exame; anulações posteriores podem não constar.")
         + (f" Questões anuladas (fora do banco): {', '.join(map(str, req.anuladas))}." if req.anuladas else "")

@@ -48,6 +48,7 @@ export default function ExameDetalhe() {
 
   const data = prova.aplicada_em ? new Date(`${prova.aplicada_em.slice(0, 10)}T12:00:00`).toLocaleDateString("pt-BR") : null;
   const preliminar = prova.observacoes?.includes("gabarito preliminar");
+  const tipoCaderno = prova.observacoes?.match(/conforme o caderno Tipo (\d)/)?.[1];
 
   return (
     <div className="stack">
@@ -57,6 +58,7 @@ export default function ExameDetalhe() {
           <h1 style={{ marginTop: 4 }}>{prova.exame} de Ordem Unificado</h1>
           <p className="muted">
             {data && <>Aplicado em {data} · </>}{questoes.length} questões oficiais
+            {tipoCaderno && <> · numeração do caderno Tipo {tipoCaderno}</>}
             {placar.total > 0 && <> · você acertou <strong>{placar.certas}/{placar.total}</strong></>}
           </p>
         </div>
