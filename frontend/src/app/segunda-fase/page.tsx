@@ -96,7 +96,10 @@ export default function SegundaFase() {
             Peça (5,0) + 4 questões discursivas (1,25 cada), 5 horas, aprovação com 6,0. A IA corrige pelo espelho e o mentor revisa a nota.
           </p>
         </div>
-        <Link href="/segunda-fase/minhas" className="btn">Minhas respostas</Link>
+        <div className="row" style={{ gap: 8 }}>
+          <Link href="/vade" className="btn">📘 Mapa do Vade</Link>
+          <Link href="/segunda-fase/minhas" className="btn">Minhas respostas</Link>
+        </div>
       </div>
 
       {erro && <div className="card" style={{ color: "var(--bad)", marginBottom: 12 }}>{erro}</div>}

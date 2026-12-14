@@ -1,0 +1,578 @@
+{
+  "atualizado": "2026-12-13",
+  "aviso": "Mapa de localização na legislação seca. Os números de artigos seguem o texto vigente em dez/2026; confira sempre na edição do seu Vade, porque leis mudam. O que não está em lei (doutrina, jurisprudência que não virou súmula) aparece marcado como 'fora do Vade'.",
+  "formato_itens": ["etapa", "tema", "onde", "nota"],
+  "areas": [
+    {
+      "slug": "trabalho",
+      "nome": "Direito do Trabalho",
+      "escolha": {
+        "vade": "alta",
+        "resumo": "Direito e processo no mesmo livro (CLT), súmulas e OJs do TST permitidas na consulta e três peças que concentram quase toda a cobrança. Em contrapartida, historicamente aprova pouco.",
+        "aprovacao_historica": "17%",
+        "pecas_dominantes": "Recurso Ordinário e Contestação (13x cada), Reclamação Trabalhista (8x)"
+      },
+      "leis_base": ["CLT (Decreto-Lei 5.452/43)", "CF/88, arts. 7º a 11 e 114", "CPC (aplicação subsidiária, CLT art. 769)", "Súmulas e OJs do TST"],
+      "sumulas": [
+        ["Súmula 6 TST", "equiparação salarial (requisitos e ônus)"],
+        ["Súmula 85 TST", "compensação de jornada"],
+        ["Súmula 128 TST", "depósito recursal"],
+        ["Súmula 153 TST", "prescrição só pode ser arguida na instância ordinária"],
+        ["Súmula 212 TST", "ônus da prova do término do contrato é do empregador"],
+        ["Súmula 331 TST", "terceirização e responsabilidade subsidiária"],
+        ["Súmula 338 TST", "jornada: ônus da prova e cartões de ponto"]
+      ],
+      "pecas": [
+        {
+          "id": "reclamacao",
+          "peca": "Reclamação Trabalhista",
+          "quando_cabe": "Você representa o empregado e ainda não há processo.",
+          "itens": [
+            ["competência", "Competência material da Justiça do Trabalho", "CF, art. 114", ""],
+            ["competência", "Foro: local da prestação de serviços", "CLT, art. 651", "Mesmo se contratado em outro lugar; ver §§ 1º a 3º para viajantes e serviço no exterior."],
+            ["requisitos", "Requisitos da reclamação escrita", "CLT, art. 840, § 1º", "Designação do juízo, qualificação das partes, breve exposição dos fatos, pedido certo e determinado com indicação do valor, data e assinatura."],
+            ["requisitos", "Pedido sem valor: extinção sem resolução de mérito", "CLT, art. 840, § 3º", ""],
+            ["requisitos", "Rito sumaríssimo (até 40 salários mínimos)", "CLT, arts. 852-A a 852-I", ""],
+            ["prazo", "Prescrição bienal e quinquenal", "CF, art. 7º, XXIX; CLT, art. 11", "Dois anos após o fim do contrato, alcançando os últimos cinco anos."],
+            ["pedidos", "Justiça gratuita", "CLT, art. 790, §§ 3º e 4º", ""],
+            ["pedidos", "Honorários de sucumbência (5% a 15%)", "CLT, art. 791-A", ""],
+            ["pedidos", "Tutela de urgência", "CPC, art. 300 c/c CLT, art. 769", ""],
+            ["fecho", "Valor da causa", "CLT, art. 840, § 1º; CPC, art. 292", ""]
+          ]
+        },
+        {
+          "id": "contestacao",
+          "peca": "Contestação",
+          "quando_cabe": "Você representa a empresa e ela foi notificada da reclamação.",
+          "itens": [
+            ["prazo", "Defesa em audiência (20 minutos) ou escrita no PJe até a audiência", "CLT, art. 847 e parágrafo único", ""],
+            ["requisitos", "Aplicação subsidiária do CPC", "CLT, art. 769", ""],
+            ["requisitos", "Preliminares (incompetência, inépcia, ilegitimidade etc.)", "CPC, art. 337", ""],
+            ["requisitos", "Concentração de toda a defesa na contestação", "CPC, art. 336", ""],
+            ["requisitos", "Impugnação específica dos fatos", "CPC, art. 341", ""],
+            ["requisitos", "Compensação só como matéria de defesa", "CLT, art. 767", ""],
+            ["requisitos", "Prescrição", "CF, art. 7º, XXIX; CLT, art. 11; Súmula 153 TST", ""],
+            ["pedidos", "Reconvenção, se o caso pedir", "CPC, art. 343", ""],
+            ["pedidos", "Honorários de sucumbência a favor da empresa", "CLT, art. 791-A", ""]
+          ]
+        },
+        {
+          "id": "ro",
+          "peca": "Recurso Ordinário",
+          "quando_cabe": "Já existe sentença da Vara do Trabalho e você quer reformá-la.",
+          "itens": [
+            ["cabimento", "Recurso ordinário contra decisão definitiva ou terminativa da Vara", "CLT, art. 895, I", ""],
+            ["prazo", "Prazo de 8 dias", "CLT, art. 895, I", ""],
+            ["prazo", "Contagem em dias úteis", "CLT, art. 775", ""],
+            ["endereçamento", "Interposição perante o juízo de 1º grau, razões ao TRT", "CLT, art. 895, I", "Duas partes: petição de interposição ao juiz da Vara e razões ao Tribunal Regional."],
+            ["requisitos", "Depósito recursal", "CLT, art. 899, § 1º; Súmula 128 TST", ""],
+            ["requisitos", "Depósito pela metade (ME, EPP, domésticos, MEI, entidades sem fins lucrativos)", "CLT, art. 899, § 9º", ""],
+            ["requisitos", "Isenção de depósito (gratuidade, filantrópicas, recuperação judicial)", "CLT, art. 899, § 10", ""],
+            ["requisitos", "Custas pagas e comprovadas no prazo do recurso", "CLT, art. 789, § 1º", ""],
+            ["prazo", "Contrarrazões em 8 dias", "CLT, art. 900", ""]
+          ]
+        },
+        {
+          "id": "embargos-execucao",
+          "peca": "Embargos à Execução",
+          "quando_cabe": "Execução trabalhista em andamento e o juízo já está garantido.",
+          "itens": [
+            ["prazo", "Cinco dias após garantida a execução", "CLT, art. 884", ""],
+            ["cabimento", "Matérias: cumprimento da decisão, quitação ou prescrição da dívida", "CLT, art. 884, § 1º", ""],
+            ["cabimento", "Impugnação da sentença de liquidação nos embargos", "CLT, art. 884, § 3º", ""],
+            ["requisitos", "Garantia da execução", "CLT, arts. 882 e 883", ""]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "constitucional",
+      "nome": "Direito Constitucional",
+      "escolha": {
+        "vade": "média",
+        "resumo": "Cada peça tem uma lei própria que diz o que ela precisa ter, então a estrutura sai do Vade. As questões discursivas, porém, dependem muito de entendimento do STF, que não está no Vade seco.",
+        "aprovacao_historica": "33%",
+        "pecas_dominantes": "Mandado de Segurança (7-8x), ADI (7x), Ação Popular (5-6x)"
+      },
+      "leis_base": ["CF/88", "Lei 12.016/09 (Mandado de Segurança)", "Lei 9.868/99 (ADI, ADC e ADO)", "Lei 9.882/99 (ADPF)", "Lei 4.717/65 (Ação Popular)", "Lei 13.300/16 (Mandado de Injunção)", "Súmulas do STF e Súmulas Vinculantes"],
+      "sumulas": [
+        ["Súmula 266 STF", "não cabe MS contra lei em tese"],
+        ["Súmula 269 STF", "MS não substitui ação de cobrança"],
+        ["Súmula 271 STF", "concessão de MS não produz efeitos patrimoniais pretéritos"],
+        ["Súmula 512 STF", "não há honorários no MS"],
+        ["Súmula 625 STF", "controvérsia sobre matéria de direito não impede o MS"],
+        ["Súmula 632 STF", "é constitucional lei que fixa prazo de decadência para o MS"]
+      ],
+      "pecas": [
+        {
+          "id": "ms",
+          "peca": "Mandado de Segurança",
+          "quando_cabe": "Direito líquido e certo, com prova pré-constituída, violado ou ameaçado por ato de autoridade.",
+          "itens": [
+            ["cabimento", "Garantia constitucional do MS", "CF, art. 5º, LXIX", ""],
+            ["cabimento", "Cabimento e direito líquido e certo", "Lei 12.016/09, art. 1º", ""],
+            ["cabimento", "Hipóteses em que não cabe", "Lei 12.016/09, art. 5º", "Recurso administrativo com efeito suspensivo sem caução, decisão judicial recorrível com efeito suspensivo, decisão transitada em julgado."],
+            ["competência", "STF julga MS contra atos do Presidente, Mesas da Câmara e do Senado, TCU, PGR e do próprio STF", "CF, art. 102, I, d", ""],
+            ["competência", "STJ julga MS contra Ministro de Estado e Comandantes das Forças", "CF, art. 105, I, b", ""],
+            ["competência", "Juiz federal julga MS contra autoridade federal", "CF, art. 109, VIII", ""],
+            ["prazo", "Decadência de 120 dias", "Lei 12.016/09, art. 23", ""],
+            ["requisitos", "Petição inicial: indicar a autoridade coatora e a pessoa jurídica a que ela se vincula", "Lei 12.016/09, art. 6º", ""],
+            ["pedidos", "Liminar (fundamento relevante e risco de ineficácia)", "Lei 12.016/09, art. 7º, III", ""],
+            ["pedidos", "Notificação da autoridade e ciência à pessoa jurídica", "Lei 12.016/09, art. 7º, I e II", ""],
+            ["pedidos", "Oitiva do Ministério Público", "Lei 12.016/09, art. 12", ""],
+            ["atenção", "Sem condenação em honorários", "Lei 12.016/09, art. 25; Súmula 512 STF", "Não peça honorários: é erro clássico."],
+            ["cabimento", "Mandado de segurança coletivo (legitimados)", "CF, art. 5º, LXX; Lei 12.016/09, art. 21", ""]
+          ]
+        },
+        {
+          "id": "adi",
+          "peca": "Ação Direta de Inconstitucionalidade (ADI)",
+          "quando_cabe": "Lei ou ato normativo federal ou estadual contrário à Constituição Federal, e seu cliente é um dos legitimados.",
+          "itens": [
+            ["competência", "Competência do STF", "CF, art. 102, I, a", ""],
+            ["partes", "Legitimados", "CF, art. 103; Lei 9.868/99, art. 2º", "A pertinência temática dos legitimados especiais é construção do STF: fora do Vade."],
+            ["requisitos", "Petição inicial: dispositivo impugnado, fundamentos e pedido", "Lei 9.868/99, art. 3º", ""],
+            ["requisitos", "Procuração e cópia do ato impugnado", "Lei 9.868/99, art. 3º, parágrafo único", ""],
+            ["pedidos", "Medida cautelar", "Lei 9.868/99, arts. 10 e 11", ""],
+            ["pedidos", "Rito abreviado", "Lei 9.868/99, art. 12", ""],
+            ["pedidos", "Pedido de informações e manifestação da AGU e da PGR", "Lei 9.868/99, art. 6º e art. 8º; CF, art. 103, §§ 1º e 3º", ""],
+            ["atenção", "Não cabe desistência", "Lei 9.868/99, art. 5º", ""],
+            ["atenção", "Modulação de efeitos", "Lei 9.868/99, art. 27", ""]
+          ]
+        },
+        {
+          "id": "acao-popular",
+          "peca": "Ação Popular",
+          "quando_cabe": "Um cidadão quer anular ato lesivo ao patrimônio público, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural.",
+          "itens": [
+            ["cabimento", "Garantia constitucional e isenção de custas (salvo má-fé)", "CF, art. 5º, LXXIII", ""],
+            ["partes", "Legitimidade do cidadão", "Lei 4.717/65, art. 1º", ""],
+            ["requisitos", "Prova da cidadania (título de eleitor)", "Lei 4.717/65, art. 1º, § 3º", ""],
+            ["cabimento", "Vícios que tornam o ato nulo", "Lei 4.717/65, art. 2º", "Incompetência, vício de forma, ilegalidade do objeto, inexistência dos motivos e desvio de finalidade."],
+            ["competência", "Juízo competente conforme a origem do ato", "Lei 4.717/65, art. 5º", ""],
+            ["partes", "Quem deve estar no polo passivo", "Lei 4.717/65, art. 6º", "Entidade, autoridades que praticaram o ato e beneficiários diretos."],
+            ["pedidos", "Liminar de suspensão do ato", "Lei 4.717/65, art. 5º, § 4º", ""],
+            ["pedidos", "Intimação do Ministério Público", "Lei 4.717/65, art. 6º, § 4º", ""],
+            ["prazo", "Prescrição em 5 anos", "Lei 4.717/65, art. 21", ""]
+          ]
+        },
+        {
+          "id": "roc",
+          "peca": "Recurso Ordinário Constitucional",
+          "quando_cabe": "Mandado de segurança julgado em única instância por tribunal e a decisão foi denegatória.",
+          "itens": [
+            ["cabimento", "ROC ao STF (decisão denegatória dos Tribunais Superiores)", "CF, art. 102, II, a", ""],
+            ["cabimento", "ROC ao STJ (MS denegado em única instância pelos TRFs ou TJs)", "CF, art. 105, II, b", ""],
+            ["requisitos", "Regras do recurso ordinário no CPC", "CPC, arts. 1.027 e 1.028", ""],
+            ["prazo", "Prazo de 15 dias", "CPC, art. 1.003, § 5º", ""]
+          ]
+        },
+        {
+          "id": "re",
+          "peca": "Recurso Extraordinário",
+          "quando_cabe": "Decisão de única ou última instância que contraria a Constituição.",
+          "itens": [
+            ["cabimento", "Hipóteses de RE", "CF, art. 102, III", ""],
+            ["requisitos", "Repercussão geral", "CF, art. 102, § 3º; CPC, art. 1.035", ""],
+            ["requisitos", "Requisitos da petição", "CPC, art. 1.029", ""],
+            ["prazo", "Prazo de 15 dias", "CPC, art. 1.003, § 5º", ""]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "civil",
+      "nome": "Direito Civil",
+      "escolha": {
+        "vade": "média",
+        "resumo": "Estrutura das peças toda no CPC, mas a petição inicial muda muito de caso para caso e as teses de direito material exigem mais leitura do que o Vade oferece.",
+        "aprovacao_historica": "25%",
+        "pecas_dominantes": "Petições iniciais variadas (24x), Apelação (7x), Embargos de terceiro e Alimentos (4x cada)"
+      },
+      "leis_base": ["Código Civil (Lei 10.406/02)", "CPC (Lei 13.105/15)", "CDC (Lei 8.078/90)", "Lei 5.478/68 (Alimentos)", "Lei 8.245/91 (Locação)"],
+      "sumulas": [
+        ["Súmula 54 STJ", "juros moratórios desde o evento danoso na responsabilidade extracontratual"],
+        ["Súmula 297 STJ", "o CDC se aplica às instituições financeiras"],
+        ["Súmula 309 STJ", "prisão civil abrange as três prestações anteriores ao ajuizamento e as que vencerem no processo"],
+        ["Súmula 385 STJ", "anotação irregular com inscrição legítima anterior não gera dano moral"]
+      ],
+      "pecas": [
+        {
+          "id": "inicial",
+          "peca": "Petição Inicial (procedimento comum)",
+          "quando_cabe": "Ainda não há processo e seu cliente quer pedir algo em juízo.",
+          "itens": [
+            ["requisitos", "Requisitos da petição inicial", "CPC, art. 319", "Juízo, partes, fatos e fundamentos, pedido, valor da causa, provas e opção pela audiência de conciliação."],
+            ["requisitos", "Documentos indispensáveis", "CPC, art. 320", ""],
+            ["competência", "Foro do domicílio do réu (regra geral)", "CPC, art. 46", ""],
+            ["competência", "Foro nas ações de reparação de dano e de consumo", "CPC, art. 53, IV e V; CDC, art. 101, I", ""],
+            ["pedidos", "Tutela de urgência", "CPC, art. 300", ""],
+            ["pedidos", "Gratuidade da justiça", "CPC, arts. 98 e 99", ""],
+            ["pedidos", "Inversão do ônus da prova no consumo", "CDC, art. 6º, VIII", ""],
+            ["fecho", "Valor da causa", "CPC, arts. 291 e 292", ""]
+          ]
+        },
+        {
+          "id": "contestacao",
+          "peca": "Contestação",
+          "quando_cabe": "Seu cliente foi citado como réu.",
+          "itens": [
+            ["prazo", "Prazo de 15 dias", "CPC, art. 335", ""],
+            ["prazo", "Contagem em dias úteis", "CPC, art. 219", ""],
+            ["requisitos", "Toda a defesa na contestação", "CPC, art. 336", ""],
+            ["requisitos", "Preliminares", "CPC, art. 337", ""],
+            ["requisitos", "Impugnação específica dos fatos", "CPC, art. 341", ""],
+            ["pedidos", "Reconvenção na própria contestação", "CPC, art. 343", ""]
+          ]
+        },
+        {
+          "id": "apelacao",
+          "peca": "Apelação",
+          "quando_cabe": "Já existe sentença e seu cliente perdeu, total ou parcialmente.",
+          "itens": [
+            ["cabimento", "Cabimento contra sentença", "CPC, art. 1.009", ""],
+            ["prazo", "Prazo de 15 dias", "CPC, art. 1.003, § 5º", ""],
+            ["endereçamento", "Interposição perante o juízo de 1º grau, com razões", "CPC, art. 1.010", ""],
+            ["requisitos", "Preparo", "CPC, art. 1.007", ""],
+            ["pedidos", "Efeito suspensivo", "CPC, art. 1.012", ""],
+            ["pedidos", "Efeito devolutivo e julgamento imediato pelo tribunal", "CPC, art. 1.013", ""]
+          ]
+        },
+        {
+          "id": "agravo",
+          "peca": "Agravo de Instrumento",
+          "quando_cabe": "Decisão interlocutória de uma das hipóteses do art. 1.015 (por exemplo, tutela provisória).",
+          "itens": [
+            ["cabimento", "Hipóteses de cabimento", "CPC, art. 1.015", ""],
+            ["endereçamento", "Dirigido diretamente ao tribunal", "CPC, art. 1.016", ""],
+            ["requisitos", "Peças obrigatórias", "CPC, art. 1.017", ""],
+            ["prazo", "Prazo de 15 dias", "CPC, art. 1.003, § 5º", ""],
+            ["pedidos", "Efeito suspensivo ou antecipação da tutela recursal", "CPC, art. 1.019, I", ""]
+          ]
+        },
+        {
+          "id": "embargos-terceiro",
+          "peca": "Embargos de Terceiro",
+          "quando_cabe": "Bem de quem não é parte foi penhorado ou constrito em processo alheio.",
+          "itens": [
+            ["cabimento", "Cabimento", "CPC, art. 674", ""],
+            ["prazo", "Até quando podem ser opostos", "CPC, art. 675", "No processo de conhecimento, enquanto não transitada a sentença; na execução, até 5 dias depois da adjudicação, alienação ou arrematação, antes da assinatura da carta."],
+            ["competência", "Juízo que ordenou a constrição", "CPC, art. 676", ""],
+            ["requisitos", "Petição inicial: prova da posse ou do domínio e da qualidade de terceiro", "CPC, art. 677", ""],
+            ["pedidos", "Liminar de manutenção ou restituição do bem", "CPC, art. 678", ""]
+          ]
+        },
+        {
+          "id": "alimentos",
+          "peca": "Ação de Alimentos",
+          "quando_cabe": "Há prova do parentesco e a pessoa precisa de pensão.",
+          "itens": [
+            ["cabimento", "Dever de alimentos entre parentes", "CC, art. 1.694", ""],
+            ["cabimento", "Necessidade de quem pede e possibilidade de quem paga", "CC, art. 1.694, § 1º", ""],
+            ["requisitos", "Requisitos do pedido", "Lei 5.478/68, art. 2º", ""],
+            ["pedidos", "Alimentos provisórios", "Lei 5.478/68, art. 4º", ""],
+            ["competência", "Foro do domicílio do alimentando", "CPC, art. 53, II", ""]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "penal",
+      "nome": "Direito Penal",
+      "escolha": {
+        "vade": "média",
+        "resumo": "Prazos e estrutura das peças estão no CPP e na LEP, mas a nota depende das teses (absolvição, dosimetria, nulidades), que pedem raciocínio além da lei.",
+        "aprovacao_historica": "17%",
+        "pecas_dominantes": "Apelação (11x), Memoriais (7x), RESE e Resposta à acusação (5x cada)"
+      },
+      "leis_base": ["Código Penal", "Código de Processo Penal", "Lei 7.210/84 (LEP)", "Lei 9.099/95", "Lei 11.343/06 (Drogas)"],
+      "sumulas": [
+        ["Súmula 700 STF", "prazo de 5 dias para o agravo em execução"],
+        ["Súmula 231 STJ", "atenuante não leva a pena abaixo do mínimo legal"],
+        ["Súmula 444 STJ", "inquéritos e ações em curso não agravam a pena-base"],
+        ["Súmula Vinculante 26", "progressão de regime nos crimes hediondos"]
+      ],
+      "pecas": [
+        {
+          "id": "resposta",
+          "peca": "Resposta à Acusação",
+          "quando_cabe": "Denúncia recebida e o réu foi citado.",
+          "itens": [
+            ["prazo", "Prazo de 10 dias", "CPP, art. 396", ""],
+            ["requisitos", "Conteúdo da resposta", "CPP, art. 396-A", "Preliminares, tudo que interesse à defesa, documentos, provas e rol de testemunhas."],
+            ["pedidos", "Absolvição sumária", "CPP, art. 397", "Excludente de ilicitude, excludente de culpabilidade (salvo inimputabilidade), fato atípico ou punibilidade extinta."],
+            ["requisitos", "Até 8 testemunhas no rito ordinário", "CPP, art. 401", ""],
+            ["requisitos", "Até 5 testemunhas no rito sumário", "CPP, art. 532", ""],
+            ["pedidos", "Extinção da punibilidade", "CP, art. 107", ""]
+          ]
+        },
+        {
+          "id": "memoriais",
+          "peca": "Memoriais (alegações finais por escrito)",
+          "quando_cabe": "Instrução encerrada e o juiz abriu prazo para alegações escritas.",
+          "itens": [
+            ["prazo", "Memoriais em 5 dias, sucessivamente", "CPP, art. 403, § 3º", ""],
+            ["pedidos", "Hipóteses de absolvição", "CPP, art. 386", ""],
+            ["pedidos", "Nulidades", "CPP, art. 564", ""],
+            ["pedidos", "Emendatio e mutatio libelli", "CPP, arts. 383 e 384", ""],
+            ["pedidos", "Pedidos subsidiários de dosimetria (pena-base)", "CP, art. 59", ""],
+            ["pedidos", "Critério trifásico", "CP, art. 68", ""],
+            ["pedidos", "Regime inicial", "CP, art. 33", ""],
+            ["pedidos", "Substituição por restritivas de direitos", "CP, art. 44", ""],
+            ["pedidos", "Suspensão condicional da pena", "CP, art. 77", ""]
+          ]
+        },
+        {
+          "id": "apelacao",
+          "peca": "Apelação",
+          "quando_cabe": "Sentença condenatória ou absolutória do juiz singular, ou decisões do júri.",
+          "itens": [
+            ["cabimento", "Hipóteses de apelação", "CPP, art. 593", ""],
+            ["prazo", "Interposição em 5 dias", "CPP, art. 593", ""],
+            ["prazo", "Razões em 8 dias", "CPP, art. 600", ""],
+            ["requisitos", "Interposição por petição ou termo", "CPP, art. 578", ""],
+            ["prazo", "No Juizado Especial Criminal: 10 dias, com razões", "Lei 9.099/95, art. 82", ""],
+            ["pedidos", "Absolvição", "CPP, art. 386", ""]
+          ]
+        },
+        {
+          "id": "rese",
+          "peca": "Recurso em Sentido Estrito (RESE)",
+          "quando_cabe": "Decisão listada no art. 581 (por exemplo, pronúncia ou rejeição da denúncia).",
+          "itens": [
+            ["cabimento", "Hipóteses de RESE", "CPP, art. 581", ""],
+            ["prazo", "Interposição em 5 dias", "CPP, art. 586", ""],
+            ["prazo", "Razões em 2 dias", "CPP, art. 588", ""],
+            ["pedidos", "Juízo de retratação", "CPP, art. 589", ""]
+          ]
+        },
+        {
+          "id": "agravo-execucao",
+          "peca": "Agravo em Execução",
+          "quando_cabe": "Decisão do juiz da execução penal (progressão, livramento, remição etc.).",
+          "itens": [
+            ["cabimento", "Cabimento, sem efeito suspensivo", "LEP, art. 197", ""],
+            ["prazo", "Prazo de 5 dias", "Súmula 700 STF", "Segue o rito do RESE."],
+            ["pedidos", "Progressão de regime", "LEP, art. 112", ""],
+            ["pedidos", "Livramento condicional", "CP, art. 83", ""],
+            ["pedidos", "Remição", "LEP, art. 126", ""]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tributario",
+      "nome": "Direito Tributário",
+      "escolha": {
+        "vade": "média",
+        "resumo": "CTN e LEF dão o esqueleto das peças, mas muita resposta depende de teses do STF e do STJ que não viraram súmula e não estão no Vade seco.",
+        "aprovacao_historica": "19%",
+        "pecas_dominantes": "Mandado de Segurança (8x), Apelação e Agravo (7x cada), Repetição de indébito (6x)"
+      },
+      "leis_base": ["CTN (Lei 5.172/66)", "CF/88, arts. 145 a 162", "Lei 6.830/80 (LEF)", "Lei 12.016/09", "CPC", "LC 118/05"],
+      "sumulas": [
+        ["Súmula 162 STJ", "correção monetária desde o pagamento indevido na repetição"],
+        ["Súmula 188 STJ", "juros de mora na repetição a partir do trânsito em julgado"],
+        ["Súmula 213 STJ", "MS é via adequada para declarar o direito à compensação"],
+        ["Súmula 393 STJ", "exceção de pré-executividade em matérias conhecíveis de ofício sem dilação probatória"],
+        ["Súmula Vinculante 28", "inconstitucional exigir depósito prévio para ação que discuta crédito tributário"]
+      ],
+      "pecas": [
+        {
+          "id": "ms",
+          "peca": "Mandado de Segurança",
+          "quando_cabe": "Cobrança ilegal com prova documental pronta, dentro de 120 dias do ato.",
+          "itens": [
+            ["cabimento", "Cabimento", "CF, art. 5º, LXIX; Lei 12.016/09, art. 1º", ""],
+            ["prazo", "Decadência de 120 dias", "Lei 12.016/09, art. 23", ""],
+            ["requisitos", "Indicar a autoridade coatora e a pessoa jurídica", "Lei 12.016/09, art. 6º", ""],
+            ["pedidos", "Liminar", "Lei 12.016/09, art. 7º, III", ""],
+            ["pedidos", "Suspensão da exigibilidade pela liminar", "CTN, art. 151, IV", ""],
+            ["competência", "Juiz federal se a autoridade for federal", "CF, art. 109, VIII", ""],
+            ["atenção", "Sem honorários", "Lei 12.016/09, art. 25", ""]
+          ]
+        },
+        {
+          "id": "repeticao",
+          "peca": "Ação de Repetição de Indébito",
+          "quando_cabe": "Tributo já pago indevidamente e o cliente quer o dinheiro de volta.",
+          "itens": [
+            ["cabimento", "Direito à restituição", "CTN, art. 165", ""],
+            ["cabimento", "Tributos indiretos: prova de ter assumido o encargo", "CTN, art. 166", ""],
+            ["prazo", "Prazo de 5 anos", "CTN, art. 168", ""],
+            ["prazo", "Extinção do crédito no lançamento por homologação", "LC 118/05, art. 3º", ""],
+            ["pedidos", "Juros e correção", "CTN, art. 167; Súmulas 162 e 188 STJ", ""],
+            ["fecho", "Pagamento por precatório ou RPV", "CF, art. 100", ""]
+          ]
+        },
+        {
+          "id": "anulatoria",
+          "peca": "Ação Anulatória de Débito Fiscal",
+          "quando_cabe": "Crédito já lançado, sem execução fiscal ajuizada, e o cliente quer anulá-lo.",
+          "itens": [
+            ["cabimento", "Discussão judicial da dívida ativa", "LEF, art. 38", "A exigência de depósito prévio é inconstitucional: Súmula Vinculante 28."],
+            ["pedidos", "Suspensão da exigibilidade (depósito ou tutela)", "CTN, art. 151, II e V", ""],
+            ["pedidos", "Tutela de urgência", "CPC, art. 300", ""],
+            ["requisitos", "Requisitos da inicial", "CPC, art. 319", ""],
+            ["prazo", "Decadência do lançamento", "CTN, arts. 150, § 4º, e 173", ""]
+          ]
+        },
+        {
+          "id": "embargos-ef",
+          "peca": "Embargos à Execução Fiscal",
+          "quando_cabe": "Execução fiscal ajuizada e o juízo já está garantido.",
+          "itens": [
+            ["prazo", "Prazo de 30 dias (contado do depósito, da fiança/seguro ou da intimação da penhora)", "LEF, art. 16", ""],
+            ["requisitos", "Só depois de garantida a execução", "LEF, art. 16, § 1º", ""],
+            ["requisitos", "Toda a matéria de defesa e até 3 testemunhas", "LEF, art. 16, § 2º", ""],
+            ["atenção", "Não cabe reconvenção nem compensação", "LEF, art. 16, § 3º", ""],
+            ["cabimento", "Requisitos da CDA (para apontar nulidade)", "LEF, art. 2º, § 5º; CTN, art. 202", ""],
+            ["pedidos", "Prescrição da cobrança", "CTN, art. 174", ""]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "administrativo",
+      "nome": "Direito Administrativo",
+      "escolha": {
+        "vade": "média",
+        "resumo": "As peças usam CPC e leis esparsas bem localizáveis (9.784, 8.112, 14.133), mas o cardápio de peças é largo e muitas questões trazem teses de tribunais.",
+        "aprovacao_historica": "20%",
+        "pecas_dominantes": "Ação ordinária (9x), Mandado de Segurança (5-6x), Apelação (4-7x)"
+      },
+      "leis_base": ["CF/88, art. 37 a 41", "Lei 9.784/99 (processo administrativo federal)", "Lei 8.112/90 (servidores federais)", "Lei 14.133/21 (licitações)", "Lei 8.429/92 (improbidade)", "Decreto 20.910/32", "Lei 12.016/09", "CPC"],
+      "sumulas": [
+        ["Súmula 473 STF", "a Administração pode anular seus atos ilegais e revogar os inconvenientes"],
+        ["Súmula Vinculante 5", "falta de advogado no PAD não ofende a Constituição"],
+        ["Súmula Vinculante 13", "nepotismo"]
+      ],
+      "pecas": [
+        {
+          "id": "ordinaria",
+          "peca": "Ação Ordinária / Indenizatória contra o Estado",
+          "quando_cabe": "Dano causado por agente público ou ato ilegal que precisa de prova em juízo.",
+          "itens": [
+            ["cabimento", "Responsabilidade objetiva do Estado", "CF, art. 37, § 6º", ""],
+            ["competência", "Justiça Federal quando a União for parte", "CF, art. 109, I", ""],
+            ["prazo", "Prescrição de 5 anos contra a Fazenda", "Decreto 20.910/32, art. 1º", ""],
+            ["requisitos", "Requisitos da inicial", "CPC, art. 319", ""],
+            ["pedidos", "Tutela de urgência", "CPC, art. 300", ""]
+          ]
+        },
+        {
+          "id": "anulatoria",
+          "peca": "Ação Anulatória de Ato Administrativo",
+          "quando_cabe": "Punição ou ato administrativo sem motivação, sem defesa ou fora da lei.",
+          "itens": [
+            ["cabimento", "Contraditório e ampla defesa", "CF, art. 5º, LV", ""],
+            ["cabimento", "Princípios do processo administrativo", "Lei 9.784/99, art. 2º", ""],
+            ["cabimento", "Dever de motivação", "Lei 9.784/99, art. 50", ""],
+            ["prazo", "Prazo de 5 anos para a Administração anular atos favoráveis", "Lei 9.784/99, art. 54", ""],
+            ["cabimento", "Processo administrativo disciplinar", "Lei 8.112/90, arts. 143 e seguintes", ""],
+            ["cabimento", "Hipóteses de demissão do servidor", "Lei 8.112/90, art. 132", ""]
+          ]
+        },
+        {
+          "id": "ms",
+          "peca": "Mandado de Segurança",
+          "quando_cabe": "Ato de autoridade com prova documental pronta, dentro de 120 dias.",
+          "itens": [
+            ["cabimento", "Cabimento", "CF, art. 5º, LXIX; Lei 12.016/09, art. 1º", ""],
+            ["prazo", "Decadência de 120 dias", "Lei 12.016/09, art. 23", ""],
+            ["requisitos", "Autoridade coatora e pessoa jurídica", "Lei 12.016/09, art. 6º", ""],
+            ["pedidos", "Liminar", "Lei 12.016/09, art. 7º, III", ""],
+            ["atenção", "Sem honorários", "Lei 12.016/09, art. 25", ""]
+          ]
+        },
+        {
+          "id": "licitacao",
+          "peca": "Impugnação e recurso em licitação",
+          "quando_cabe": "Edital ilegal ou resultado de licitação contestado.",
+          "itens": [
+            ["cabimento", "Princípios da licitação", "Lei 14.133/21, art. 5º", ""],
+            ["prazo", "Impugnação do edital até 3 dias úteis antes da abertura", "Lei 14.133/21, art. 164", ""],
+            ["prazo", "Recurso em 3 dias úteis", "Lei 14.133/21, art. 165, I", ""]
+          ]
+        },
+        {
+          "id": "improbidade",
+          "peca": "Contestação em Ação de Improbidade",
+          "quando_cabe": "Seu cliente é réu em ação de improbidade.",
+          "itens": [
+            ["cabimento", "Exigência de dolo", "Lei 8.429/92, art. 1º, §§ 1º a 3º", ""],
+            ["cabimento", "Tipos de ato (enriquecimento, dano ao erário, princípios)", "Lei 8.429/92, arts. 9º, 10 e 11", ""],
+            ["prazo", "Contestação em 30 dias", "Lei 8.429/92, art. 17, § 7º", ""],
+            ["prazo", "Prescrição de 8 anos", "Lei 8.429/92, art. 23", ""]
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "empresarial",
+      "nome": "Direito Empresarial",
+      "escolha": {
+        "vade": "baixa",
+        "resumo": "Cada exame pede uma peça diferente, espalhada por várias leis (falências, títulos, locação, sociedades). É a área em que menos dá para prever e montar a prova só pelo Vade.",
+        "aprovacao_historica": "15%",
+        "pecas_dominantes": "Peças pouco repetidas (no máximo 2-4x cada)"
+      },
+      "leis_base": ["Código Civil (Livro do Direito de Empresa)", "Lei 11.101/05 (Recuperação e Falência)", "Lei 7.357/85 (Cheque)", "Lei 5.474/68 (Duplicata)", "Decreto 57.663/66 (LUG)", "Lei 8.245/91 (Locação)", "CPC"],
+      "sumulas": [
+        ["Súmula 299 STJ", "ação monitória com base em cheque prescrito"],
+        ["Súmula 503 STJ", "prazo de 5 anos para a monitória de cheque sem força executiva"]
+      ],
+      "pecas": [
+        {
+          "id": "execucao",
+          "peca": "Execução de Título Extrajudicial",
+          "quando_cabe": "Cliente tem cheque, duplicata ou nota promissória não paga e ainda exigível.",
+          "itens": [
+            ["cabimento", "Títulos executivos extrajudiciais", "CPC, art. 784", ""],
+            ["cabimento", "Obrigação certa, líquida e exigível", "CPC, art. 783", ""],
+            ["requisitos", "Petição inicial da execução", "CPC, art. 798", ""],
+            ["pedidos", "Citação para pagar em 3 dias", "CPC, art. 829", ""],
+            ["prazo", "Prescrição do cheque (6 meses após a apresentação)", "Lei 7.357/85, art. 59", ""],
+            ["cabimento", "Cobrança judicial da duplicata", "Lei 5.474/68, art. 15", ""]
+          ]
+        },
+        {
+          "id": "dissolucao",
+          "peca": "Ação de Dissolução Parcial de Sociedade",
+          "quando_cabe": "Sócio quer sair, ser excluído ou apurar haveres.",
+          "itens": [
+            ["cabimento", "Procedimento especial", "CPC, arts. 599 a 609", ""],
+            ["cabimento", "Direito de retirada", "CC, art. 1.029", ""],
+            ["cabimento", "Exclusão judicial de sócio", "CC, art. 1.030", ""],
+            ["pedidos", "Apuração de haveres", "CC, art. 1.031; CPC, art. 604", ""]
+          ]
+        },
+        {
+          "id": "renovatoria",
+          "peca": "Ação Renovatória",
+          "quando_cabe": "Locação comercial perto do fim e o locatário quer renovar.",
+          "itens": [
+            ["cabimento", "Requisitos do direito à renovação", "Lei 8.245/91, art. 51", "Contrato escrito por prazo determinado, mínimo de 5 anos ininterruptos e 3 anos no mesmo ramo."],
+            ["prazo", "Entre 1 ano e 6 meses antes do fim do contrato", "Lei 8.245/91, art. 51, § 5º", ""],
+            ["requisitos", "Requisitos da petição inicial", "Lei 8.245/91, art. 71", ""]
+          ]
+        },
+        {
+          "id": "falencia",
+          "peca": "Peças na Recuperação e na Falência",
+          "quando_cabe": "Processo de recuperação judicial ou falência em curso, ou credor querendo pedir falência.",
+          "itens": [
+            ["cabimento", "Pedido de falência por impontualidade (acima de 40 salários mínimos)", "Lei 11.101/05, art. 94, I", ""],
+            ["prazo", "Contestação do devedor em 10 dias e depósito elisivo", "Lei 11.101/05, art. 98", ""],
+            ["cabimento", "Recurso da decisão que decreta a falência", "Lei 11.101/05, art. 100", ""],
+            ["cabimento", "Requisitos para pedir recuperação judicial", "Lei 11.101/05, art. 48", ""],
+            ["requisitos", "Petição inicial da recuperação judicial", "Lei 11.101/05, art. 51", ""],
+            ["prazo", "Habilitações em 15 dias", "Lei 11.101/05, art. 7º, § 1º", ""],
+            ["cabimento", "Habilitação retardatária", "Lei 11.101/05, art. 10", ""],
+            ["prazo", "Impugnação à relação de credores em 10 dias", "Lei 11.101/05, art. 8º", ""]
+          ]
+        }
+      ]
+    }
+  ]
+}

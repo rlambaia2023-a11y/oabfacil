@@ -10,6 +10,7 @@ const NAV_BASE = [
   { href: '/primeira-fase', label: '1ª fase — Matérias', icon: 'book' },
   { href: '/simulado', label: 'Simulados', icon: 'clock' },
   { href: '/segunda-fase', label: '2ª fase — Peças', icon: 'file' },
+  { href: '/vade', label: 'Mapa do Vade', icon: 'book' },
   { href: '/mentoria', label: 'Mentoria ao vivo', icon: 'video' },
   { href: '/caderno', label: 'Caderno de erros', icon: 'file' },
   { href: '/historico', label: 'Histórico', icon: 'chart' },

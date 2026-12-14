@@ -181,3 +181,15 @@ CREATE TABLE IF NOT EXISTS oab_caderno (
     anotacao       TEXT,
     PRIMARY KEY (usuario_id, questao_id)
 );
+
+-- ═══════════════════════ Mapa do Vade: treino de busca na lei seca ═══════════════════════
+CREATE TABLE IF NOT EXISTS oab_vade_treinos (
+    id         BIGSERIAL PRIMARY KEY,
+    usuario_id UUID NOT NULL REFERENCES usuarios(id) ON DELETE CASCADE,
+    area       TEXT NOT NULL,
+    item_id    TEXT NOT NULL,
+    segundos   NUMERIC(6,1) NOT NULL CHECK (segundos >= 0 AND segundos <= 3600),
+    acertou    BOOLEAN NOT NULL,
+    criado_em  TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+CREATE INDEX IF NOT EXISTS idx_vade_treinos_usuario ON oab_vade_treinos(usuario_id, area, criado_em DESC);

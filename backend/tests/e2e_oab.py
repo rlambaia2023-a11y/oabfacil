@@ -326,6 +326,30 @@ FUNDAMENTO: art. 22, I, da CF
             r = await c.get("/api/pergunte-ia/historico", headers=aluno)
             check(r.status_code == 200, "tira-dúvidas aberto ao aluno")
 
+            print("Mapa do Vade")
+            r = await c.get("/api/oab/vade/areas", headers=aluno)
+            ar = r.json()["areas"]
+            check(r.status_code == 200 and len(ar) == 7 and ar[0]["slug"] == "trabalho", "7 áreas, Trabalho primeiro")
+            r = await c.get("/api/oab/vade/trabalho", headers=aluno)
+            check(r.status_code == 200 and any(p["id"] == "ro" for p in r.json()["pecas"]), "mapa de Trabalho tem Recurso Ordinário")
+            r = await c.get("/api/oab/vade/inexistente", headers=aluno)
+            check(r.status_code == 404, "área inexistente dá 404")
+            r = await c.get("/api/oab/vade/constitucional/desafio?n=5", headers=aluno)
+            ds = r.json()["itens"]
+            check(r.status_code == 200 and len(ds) == 5 and len({d["id"] for d in ds}) == 5, "desafio sorteia 5 itens sem repetir")
+            r = await c.get("/api/oab/vade/constitucional/desafio?n=40&peca=ms", headers=aluno)
+            check(all(d["id"].startswith("constitucional.ms.") for d in r.json()["itens"]), "desafio filtrado por peça")
+            r = await c.post("/api/oab/vade/constitucional/treino", json={"itens": [
+                {"item_id": ds[0]["id"], "segundos": 42, "acertou": False},
+                {"item_id": ds[1]["id"], "segundos": 12, "acertou": True},
+                {"item_id": "falso.x.1", "segundos": 5, "acertou": True}]}, headers=aluno)
+            check(r.status_code == 200 and r.json()["registrados"] == 2, "treino ignora item inválido")
+            r = await c.get("/api/oab/vade/constitucional/estatisticas", headers=aluno)
+            st = r.json()
+            check(st["buscas"] == 2 and st["acerto"] == 50 and st["travam"][0]["id"] == ds[0]["id"], "estatísticas mostram o item que travou")
+            r = await c.post("/api/oab/vade/constitucional/treino", json={"itens": [{"item_id": ds[0]["id"], "segundos": 9999, "acertou": True}]}, headers=aluno)
+            check(r.status_code == 422, "tempo absurdo é recusado")
+
     print(f"\n{OK} verificações OK, {len(FALHAS)} falhas")
     if FALHAS:
         sys.exit(1)
