@@ -355,10 +355,23 @@ async def importar_prova_oficial(req: ProvaOficialReq, bg: BackgroundTasks, usua
                     alternativa_c = EXCLUDED.alternativa_c, alternativa_d = EXCLUDED.alternativa_d
             """, disc, topico, req.exame, q.enunciado.strip(), q.a, q.b, q.c, q.d,
                  q.gabarito, EXPLICACAO_PENDENTE.format(g=q.gabarito), q.numero, h)
-        # O exame oficial só contém o que está no caderno: o resto vira questão inédita, sem exame
+        # O exame oficial só contém o que está no caderno. Versão anterior de questão oficial
+        # (texto lido de novo, agora corrigido) sai do ar; o resto vira questão inédita, sem exame.
+        await con.execute("""
+            UPDATE oab_questoes SET ativo = false
+            WHERE exame = $1 AND fonte = 'fgv' AND NOT (hash_enunciado = ANY($2::text[]))
+              AND explicacao LIKE 'Gabarito oficial FGV%' AND macete IS NULL
+        """, req.exame, hashes_oficiais)
+        await con.execute("""
+            UPDATE oab_questoes SET ativo = false
+            WHERE exame = $1 AND fonte = 'fgv' AND NOT (hash_enunciado = ANY($2::text[]))
+              AND numero_questao = ANY($3::int[]) AND ativo
+              AND EXISTS (SELECT 1 FROM oab_questoes o WHERE o.exame = $1 AND o.fonte = 'fgv'
+                          AND o.hash_enunciado = ANY($2::text[]) AND o.numero_questao = oab_questoes.numero_questao)
+        """, req.exame, hashes_oficiais, [q.numero for q in req.questoes])
         fora = await con.execute("""
             UPDATE oab_questoes SET fonte = 'inedita', exame = NULL, numero_questao = NULL
-            WHERE exame = $1 AND fonte = 'fgv' AND NOT (hash_enunciado = ANY($2::text[]))
+            WHERE exame = $1 AND fonte = 'fgv' AND ativo AND NOT (hash_enunciado = ANY($2::text[]))
         """, req.exame, hashes_oficiais)
     bg.add_task(_recalcular_frequencia, pool)
     return {"ok": True, "exame": req.exame, "questoes": len(req.questoes), "anuladas": req.anuladas,
