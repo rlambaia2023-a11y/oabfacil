@@ -15,6 +15,8 @@ import logging
 import re
 from typing import Optional
 
+from datetime import date as date_type
+
 from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException
 from pydantic import BaseModel, Field
 
@@ -169,7 +171,7 @@ class ProvaImportReq(BaseModel):
     numero: int = Field(ge=1, le=99)
     ano: int = Field(ge=2010, le=2030)
     semestre: int = Field(ge=1, le=2)
-    aplicada_em: Optional[str] = None
+    aplicada_em: Optional[date_type] = None
     taxa_aprovacao: Optional[float] = None
     questoes: list[QuestaoImport] = Field(min_length=1)
 
@@ -182,7 +184,7 @@ async def importar_prova(req: ProvaImportReq, bg: BackgroundTasks, usuario=Depen
     await pool.execute("""
         INSERT INTO provas_antigas (exame, numero, ano, semestre, aplicada_em,
                                     total_questoes, taxa_aprovacao, importada)
-        VALUES ($1, $2, $3, $4, $5::date, $6, $7, true)
+        VALUES ($1, $2, $3, $4, $5, $6, $7, true)
         ON CONFLICT (exame) DO UPDATE SET
             numero = EXCLUDED.numero, ano = EXCLUDED.ano,
             aplicada_em = EXCLUDED.aplicada_em,
