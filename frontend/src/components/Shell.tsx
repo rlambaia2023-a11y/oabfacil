@@ -47,6 +47,8 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   const [user, setUser] = useState<{ nome: string; role: string } | null>(null);
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [jaInstalado, setJaInstalado] = useState(false);
+  const [offline, setOffline] = useState(false);
+  const [sincMsg, setSincMsg] = useState('');
   const pathname = usePathname();
   const router = useRouter();
 
@@ -63,6 +65,39 @@ export default function Shell({ children }: { children: React.ReactNode }) {
     const handler = (e: Event) => { e.preventDefault(); setInstallPrompt(e as BeforeInstallPromptEvent); };
     window.addEventListener('beforeinstallprompt', handler);
     return () => window.removeEventListener('beforeinstallprompt', handler);
+  }, []);
+
+  // Detecta offline / online e sincroniza ao reconectar
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    setOffline(!navigator.onLine);
+
+    const aoFicarOffline = () => setOffline(true);
+    const aoFicarOnline = () => {
+      setOffline(false);
+      // Pede ao service worker para reenviar fila pendente
+      if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
+        navigator.serviceWorker.controller.postMessage({ type: 'SYNC_NOW' });
+      }
+    };
+
+    // Ouve mensagem do SW avisando que sincronizou
+    const aoReceberMensagem = (e: MessageEvent) => {
+      if (e.data?.type === 'SYNC_DONE') {
+        const n = e.data.count ?? 0;
+        setSincMsg(n > 0 ? `✓ ${n} ação${n > 1 ? 'ões' : ''} sincronizada${n > 1 ? 's' : ''}!` : '✓ Sincronizado!');
+        setTimeout(() => setSincMsg(''), 4000);
+      }
+    };
+
+    window.addEventListener('offline', aoFicarOffline);
+    window.addEventListener('online', aoFicarOnline);
+    navigator.serviceWorker?.addEventListener('message', aoReceberMensagem);
+    return () => {
+      window.removeEventListener('offline', aoFicarOffline);
+      window.removeEventListener('online', aoFicarOnline);
+      navigator.serviceWorker?.removeEventListener('message', aoReceberMensagem);
+    };
   }, []);
 
   async function instalar() {
@@ -133,7 +168,28 @@ export default function Shell({ children }: { children: React.ReactNode }) {
 
   return (
     <div className={menuOpen ? 'menu-open' : ''}>
-      <header className="topbar">
+      {/* Banner offline */}
+      {offline && (
+        <div style={{
+          position: 'fixed', top: 0, left: 0, right: 0, zIndex: 9999,
+          background: '#374151', color: '#fff', textAlign: 'center',
+          padding: '6px 12px', fontSize: '.78rem', fontWeight: 600, letterSpacing: '.3px',
+        }}>
+          📵 Você está sem internet — o conteúdo exibido é o que estava em cache
+        </div>
+      )}
+      {/* Toast de sincronização */}
+      {sincMsg && (
+        <div style={{
+          position: 'fixed', bottom: '1.5rem', left: '50%', transform: 'translateX(-50%)',
+          zIndex: 9999, background: '#065f46', color: '#fff', borderRadius: '8px',
+          padding: '8px 18px', fontSize: '.82rem', fontWeight: 600, boxShadow: '0 4px 16px rgba(0,0,0,.18)',
+          pointerEvents: 'none',
+        }}>
+          {sincMsg}
+        </div>
+      )}
+      <header className="topbar" style={offline ? { marginTop: '30px' } : {}}>
         <button className="iconbtn only-m" onClick={() => setMenuOpen(v => !v)} aria-label="Menu" aria-expanded={menuOpen} aria-controls="menu-lateral">
           <Icon name="menu" />
         </button>
