@@ -354,6 +354,18 @@ async def importar_prova_oficial(req: ProvaOficialReq, bg: BackgroundTasks, usua
     return {"ok": True, "exame": req.exame, "questoes": len(req.questoes), "anuladas": req.anuladas}
 
 
+@router.post("/importar-oficial/acervo/{numero}")
+async def importar_acervo_oficial(numero: int, bg: BackgroundTasks, usuario=Depends(_exigir_admin)):
+    """Importa um exame do acervo versionado em app/seeds/fgv_oficial/NN.json
+    (gerado dos PDFs oficiais da FGV pelo leitor de cadernos)."""
+    from pathlib import Path
+    arq = Path(__file__).resolve().parent.parent / "seeds" / "fgv_oficial" / f"{numero:02d}.json"
+    if not arq.is_file():
+        raise HTTPException(404, f"O acervo não tem o exame nº {numero}.")
+    req = ProvaOficialReq(**json.loads(arq.read_text(encoding="utf-8")))
+    return await importar_prova_oficial(req, bg, usuario)
+
+
 # ─── Macetes / Dicas ────────────────────────────────────────────────────────
 
 @router.post("/gerar-macetes/{questao_id}")
