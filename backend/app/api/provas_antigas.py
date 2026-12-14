@@ -63,6 +63,27 @@ async def listar_provas(usuario=Depends(get_usuario_atual)):
     return {"provas": [dict(r) for r in rows]}
 
 
+@router.get("/auditoria")
+async def auditoria(usuario=Depends(_exigir_admin)):
+    """Contagem do acervo: o que está no ar (ativo) e fora do ar, por fonte, nas duas fases."""
+    pool = await _pool()
+    f1 = await pool.fetch("""
+        SELECT fonte, ativo, COUNT(*) AS n,
+               COUNT(*) FILTER (WHERE explicacao LIKE 'Gabarito oficial FGV%' AND macete IS NULL) AS sem_comentario,
+               COUNT(*) FILTER (WHERE topico IS NULL OR topico = '') AS sem_topico,
+               COUNT(DISTINCT exame) AS exames
+        FROM oab_questoes GROUP BY fonte, ativo ORDER BY fonte, ativo DESC""")
+    f2 = await pool.fetch("""
+        SELECT fonte, ativo, COUNT(*) AS n, COUNT(DISTINCT exame_numero) AS exames,
+               COUNT(*) FILTER (WHERE tipo = 'peca') AS pecas, COUNT(*) FILTER (WHERE tipo = 'discursiva') AS discursivas
+        FROM oab_2f_propostas GROUP BY fonte, ativo ORDER BY fonte, ativo DESC""")
+    sem_questoes = await pool.fetch("""
+        SELECT p.exame FROM provas_antigas p
+        WHERE NOT EXISTS (SELECT 1 FROM oab_questoes q WHERE q.exame = p.exame AND q.ativo AND q.fonte = 'fgv')""")
+    return {"primeira_fase": [dict(r) for r in f1], "segunda_fase": [dict(r) for r in f2],
+            "exames_sem_questoes": [r["exame"] for r in sem_questoes]}
+
+
 @router.get("/estatisticas/topicos")
 async def topicos_frequentes(
     disciplina_id: Optional[int] = None,
@@ -297,8 +318,10 @@ async def _classificar(pool, questoes: list[QuestaoOficial]) -> dict[int, tuple[
                 data = json.loads(await _gemini_generate(prompt, system, max_tokens=3000, json_mode=True))
                 for it in data.get("itens", []):
                     n, d = int(it.get("n", 0)), int(it.get("d", 0))
-                    if d in validos and any(q.numero == n for q in lote):
-                        saida[n] = (d, str(it.get("t") or "").strip()[:80] or None)
+                    t = str(it.get("t") or "").strip()[:80]
+                    # sem tópico a questão some das estatísticas: conta como não classificada e tenta de novo
+                    if d in validos and t and any(q.numero == n for q in lote):
+                        saida[n] = (d, t)
                 if all(q.numero in saida for q in lote):
                     break
             except Exception as exc:
