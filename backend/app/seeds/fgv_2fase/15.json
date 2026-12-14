@@ -1,0 +1,765 @@
+{
+ "exame": "XV Exame",
+ "numero": 15,
+ "areas": {
+  "administrativo": {
+   "fonte": "https://oab.fgv.br/arq/513/11012015190402_GABARITO%20JUSTIFICADO%20-%20DIREITO%20ADMINISTRATIVO.pdf",
+   "definitivo": false,
+   "observacao": "Padrão de respostas preliminar. A FGV não publicou a distribuição dos pontos deste exame: o espelho usa o valor oficial de cada item e o gabarito comentado.",
+   "propostas": [
+    {
+     "tipo": "peca",
+     "numero_questao": 0,
+     "titulo": "XV Exame — Peça profissional",
+     "enunciado": "Fulano de Tal, Presidente da República, concedeu a qualificação de Organização Social ao “Centro Universitário NF”, pessoa jurídica de direito privado que explora comercialmente atividades de ensino e pesquisa em graduação e pós-graduação em diversas áreas. Diante da referida qualificação, celebrou contrato de gestão para descentralização das atividades de ensino, autorizando, gratuitamente, o uso de um prédio para receber as novas instalações da universidade e destinando-lhe recursos orçamentários.\nAlém disso, celebrou contrato com a instituição, com dispensa de licitação, para a prestação de serviços de pesquisa de opinião.\nDiversos veículos de comunicação demonstraram que Sicrano e Beltrano, filhos do Presidente, são sócios do Centro Universitário.\nIndignado, Mévio, cidadão residente no Município X, procura você para, na qualidade de advogado, ajuizar medida adequada a impedir a consumação da transferência de recursos e o uso não remunerado do imóvel público pela instituição da qual os filhos do Presidente são sócios. (Valor: 5,00) A peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão.",
+     "peca_esperada": "A medida adequada, a ser ajuizada pelo examinando, é a Ação Popular, remédio vocacionado, nos termos do Art.",
+     "gabarito_comentado": "A medida adequada, a ser ajuizada pelo examinando, é a Ação Popular, remédio vocacionado, nos termos do Art.\n5º, LXXIII, da Constituição, à anulação de ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente e ao patrimônio histórico e cultural.\nNão é cabível a utilização de Mandado de Segurança, que não pode ser considerado substitutivo da Ação Popular (Súmula 101, do STF), nem a Ação Ordinária.\nA competência para julgamento da Ação Popular é do Juízo da Vara Federal do Município de X – devendo-se afastar a competência do Supremo Tribunal Federal, definida em elenco fechado no Art. 102 da Constituição Federal.\nO autor popular é Mévio, cidadão, e o réu da ação é Fulano de Tal, Presidente da República, União Federal, e o “Centro Universitário Nova Fronteira”, beneficiário direto do ato (art. 6º, da Lei 4717/65).\nDeve ser formulado pedido de antecipação dos efeitos da tutela, demonstrando-se os requisitos autorizadores de sua concessão, quais sejam: a verossimilhança das alegações e o fundado receio de dano irreparável ou de difícil reparação.\nNo mérito, o examinando deve indicar a violação aos princípios da moralidade e da impessoalidade, uma vez que o ato praticado pelo Presidente da República beneficia seus filhos, empresários do ramo da educação, além de configurar benefício injusto. Além disso, o examinando deve indicar que a instituição beneficiada não preenche o requisito básico à qualificação como Organização Social, que é a ausência de finalidade lucrativa (Art. 1º da Lei nº 9.637), bem como a violação ao Art. 24, XXIV, da Lei nº 8.666/1993, uma vez que a dispensa de licitação somente alcança as atividades contempladas no contrato de gestão, o que não é o caso da pesquisa de opinião.\nDevem ser formulados pedidos de citação do réu, de concessão da medida liminar para suspender os atos de repasse de recursos e de utilização de bens públicos, e de anulação dos atos lesivos ao patrimônio e à moralidade administrativa.\nDeve-se, ainda, requerer a produção de provas e a condenação do réu em honorários advocatícios.\nPor fim, deve ser feita a prova da cidadania, com a juntada do título de eleitor.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "Peça conforme o gabarito comentado oficial (a FGV não publicou a distribuição dos pontos deste exame)",
+       "pontos": 5.0,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 1,
+     "titulo": "XV Exame — Questão 1",
+     "enunciado": "A empresa ABC Engenharia de Pontes foi contratada pelo Município X, após licitação, para a construção de uma ponte de transposição de um rio, ligando dois diferentes bairros da cidade. O contrato tinha a duração de doze meses. A empresa, entretanto, atrasou o cronograma de execução da obra em virtude de uma longa greve dos caminhoneiros, que impediu o abastecimento dos insumos necessários à construção.\nA partir do caso apresentado, responda aos itens a seguir.\nA) É possível a prorrogação do prazo de entrega da obra, nesse caso? Justifique. (Valor: 0,65)\nB) Considerando que tenha havido, por conta de um fato superveniente e extraordinário, um aumento excepcional no preço dos insumos mais relevantes, será possível a revisão contratual? Justifique. (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) A resposta é positiva. O Art. 57, § 1º, II, da Lei nº 8.666/1993 autoriza a prorrogação dos prazos de início das etapas de execução, de conclusão e de entrega, mantidas as demais cláusulas do contrato e assegurada a manutenção de seu equilíbrio econômico-financeiro, diante da ocorrência de fato excepcional ou imprevisível, estranho à vontade das partes, que altere fundamentalmente as condições de execução do contrato. É o caso descrito no enunciado (greve que impede o fornecimento dos insumos necessários à realização da obra).\nB) A resposta também é positiva. A questão diz respeito ao tema do equilíbrio econômico-financeiro do contrato administrativo. O tema traduz a relação entre os encargos do contratado e o preço pago pela Administração Pública como contraprestação à execução do contrato.\nA manutenção do equilíbrio econômico-financeiro do contrato é a garantia de que a relação entre encargos e remuneração deve ser necessariamente mantida ao longo de toda a relação contratual. Assim, diante de fatos que ensejem desequilíbrio no ajuste, devem as partes buscar o seu restabelecimento nos moldes originalmente pactuados. Na questão proposta, um fato extraordinário e superveniente desequilibra excessivamente a relação de equivalência entre os encargos do contratado e a remuneração, impondo o restabelecimento da equação econômica inicial, conforme o Art. 65, II, “d”, da Lei nº 8.666/93.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A resposta é positiva. O Art. 57, § 1º, II, da Lei nº 8.666/1993 autoriza a prorrogação dos prazos de início das etapas de execução, de conclusão e de entrega, mantidas as demais cláusulas do contrato e assegurada a manutenção de seu equilíbrio econômico-financeiro, diante da ocorrência de fato excepcional ou imprevisível, estranho à vontade das partes, que altere fundamentalmente as condições de execução do contrato. É o caso descrito no enunciado (greve que impede o fornecimento dos insumos necessários à realização da obra).",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) A resposta também é positiva. A questão diz respeito ao tema do equilíbrio econômico-financeiro do contrato administrativo. O tema traduz a relação entre os encargos do contratado e o preço pago pela Administração Pública como contraprestação à execução do contrato.\nA manutenção do equilíbrio econômico-financeiro do contrato é a garantia de que a relação entre encargos e remuneração deve ser necessariamente mantida ao longo de toda a relação contratual. Assim, diante de fatos que ensejem desequilíbrio no ajuste, devem as partes buscar o seu restabelecimento nos moldes originalmente pactuados. Na questão proposta, um fato extraordinário e superveniente desequilibra excessivamente a relação de equivalência entre os encargos do contratado e a remuneração, impondo o restabelecimento da equação econômica inicial, conforme o Art. 65, II, “d”, da Lei nº 8.666/93.",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 2,
+     "titulo": "XV Exame — Questão 2",
+     "enunciado": "Maria é filha da servidora pública federal Josefina, aposentada por invalidez em janeiro de 2013. Depois de uma briga com sua genitora, formula denúncia ao órgão federal competente, afirmando que sua mãe, na verdade, está apta para o exercício das funções inerentes ao seu cargo, o que se comprova mediante a verificação de que ela exerce semelhantes funções em um escritório privado desde fevereiro de 2013, quando se recuperou plenamente da doença.\nDepois de aberto o processo administrativo para fins de verificação de eventual erro na perícia médica e apuração da possibilidade de reversão ao serviço público ativo, o feito é encaminhado novamente ao mesmo médico, que retifica o laudo anterior, opinando pela possibilidade de a servidora ser mantida no serviço ativo, e remete o feito à autoridade superior para decisão.\nAntes da decisão final, Maria, já reconciliada com Josefina, formula pleito de desistência do processo administrativo, informando que, na verdade, contara inverdades sobre sua mãe e que esta é incapaz para o trabalho, tanto no serviço público quanto na iniciativa privada, juntando laudos médicos diversos, inclusive dos hospitais públicos em que sua mãe foi atendida.\nDiante de decisão fundamentada que determina o prosseguimento do processo, mesmo com a desistência da requerente, Maria interpõe recurso, argumentando que o processo não pode prosseguir diante da contrariedade da requerente e apontando a nulidade do processo pela participação do mesmo médico responsável pela primeira perícia.\nCom base no caso apresentado, responda, justificadamente, aos itens a seguir.\nFoi regular o prosseguimento do processo após a desistência formulada por Maria? (Valor: 0,65) Uma vez que a decisão se baseou no laudo do citado profissional, é procedente o argumento da nulidade do processo pela participação do médico em questão? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A.\nSim, porque a Lei nº 9.784/1999 estabelece que a desistência ou renúncia do interessado, conforme o caso, não prejudica o prosseguimento do processo, se a Administração considerar que o interesse público assim o exige (Art. 51, § 2º).\nB.\nSim, pois a Lei de processo administrativo (Lei nº 9.784/99), ao prever as hipóteses de impedimento do servidor, estabelece ser impedido de atuar em processo administrativo o servidor ou autoridade que tenha participado ou venha a participar como perito (Art. 18, II).",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A.\nSim, porque a Lei nº 9.784/1999 estabelece que a desistência ou renúncia do interessado, conforme o caso, não prejudica o prosseguimento do processo, se a Administração considerar que o interesse público assim o exige (Art. 51, § 2º).",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B.\nSim, pois a Lei de processo administrativo (Lei nº 9.784/99), ao prever as hipóteses de impedimento do servidor, estabelece ser impedido de atuar em processo administrativo o servidor ou autoridade que tenha participado ou venha a participar como perito (Art. 18, II).",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 3,
+     "titulo": "XV Exame — Questão 3",
+     "enunciado": "Todas as Secretarias do Município XYZ têm sede no prédio do Centro de Administração Pública Municipal, na zona norte da cidade. Entretanto, tal edifício, além de muito antigo e em precário estado de conservação, já não comporta toda a estrutura da Administração Direta do Município. Por essa razão, diversas Secretarias já alocaram parte operacional de suas estruturas em outros endereços.\nCom base no exposto, responda, empregando os argumentos jurídicos apropriados e a fundamentação legal pertinente, aos itens a seguir.\nPode o Prefeito do Município XYZ, após licitação e sem nenhuma outra providência, alienar o prédio do Centro de Administração Pública Municipal? (Valor: 0,65) Supondo que o prédio do Centro de Administração Pública Municipal seja guarnecido com obras de arte não relacionadas à atividade administrativa, podem esses bens públicos ser objeto de penhora? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A.\nA resposta é negativa. O prédio do Centro de Administração Pública é um bem público de uso especial, e tais bens, no direito brasileiro, caracterizam-se pela inalienabilidade, conforme previsão constante do Art. 100 do Código Civil. Assim, para a alienação dos bens públicos de uso especial, faz-se necessário, primeiramente, a sua desafetação, uma vez que os bens dominicais podem ser alienados, conforme previsão constante do Art.\n101 do Código Civil.\nB.\nA resposta também é negativa. Os bens titularizados pelo Município são classificados como bens públicos, independentemente de sua utilização. E os bens públicos (de uso comum, de uso especial ou dominicais) são impenhoráveis, mesmo que não afetados a uma utilidade de interesse público.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A.\nA resposta é negativa. O prédio do Centro de Administração Pública é um bem público de uso especial, e tais bens, no direito brasileiro, caracterizam-se pela inalienabilidade, conforme previsão constante do Art. 100 do Código Civil. Assim, para a alienação dos bens públicos de uso especial, faz-se necessário, primeiramente, a sua desafetação, uma vez que os bens dominicais podem ser alienados, conforme previsão constante do Art.\n101 do Código Civil.",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B.\nA resposta também é negativa. Os bens titularizados pelo Município são classificados como bens públicos, independentemente de sua utilização. E os bens públicos (de uso comum, de uso especial ou dominicais) são impenhoráveis, mesmo que não afetados a uma utilidade de interesse público.",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 4,
+     "titulo": "XV Exame — Questão 4",
+     "enunciado": "João, servidor público federal, ocupante do cargo de agente administrativo, foi aprovado em concurso público para emprego de técnico de informática, em sociedade de economia mista do Estado X. Além disso, João recebeu um convite de emprego para prestar serviços de manutenção de computadores na empresa de Alfredo.\nCom base no exposto, responda, fundamentadamente, aos itens a seguir.\nÉ possível a cumulação do cargo técnico na Administração Federal com o emprego em sociedade de economia mista estadual? E com o emprego na iniciativa privada? (Valor: 0,75) Caso João se aposente do cargo que ocupa na Administração Pública federal, poderá cumular a remuneração do emprego na empresa de Alfredo com os proventos de aposentadoria decorrentes do cargo de agente administrativo? (Valor: 0,50)",
+     "peca_esperada": null,
+     "gabarito_comentado": "O examinando deve identificar que não é possível a cumulação do cargo público com o emprego na sociedade de economia mista estadual, na forma do Art. 37, XVII, da Constituição da República, bem como do Art. 118, § 1º, da Lei nº 8.112/1990. De outro lado, não há qualquer vedação, constitucional ou legal, ao exercício de atividade remunerada (não comercial) junto à iniciativa privada (no caso, como prestador de serviços de manutenção de computadores), desde que não haja incompatibilidade de horários prejudicial ao serviço público.\nO examinando deve identificar que é possível a cumulação, pois, conforme o Art. 37, § 10, da Constituição, só é vedada a percepção simultânea de proventos de aposentadoria decorrentes do Art. 40 ou dos artigos 42 e 142 com a remuneração de cargo, emprego ou função pública.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) É possível a cumulação do cargo técnico na Administração Federal com o emprego em sociedade de economia mista estadual? E com o emprego na iniciativa privada? — conforme o gabarito comentado oficial",
+       "pontos": 0.75,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Caso João se aposente do cargo que ocupa na Administração Pública federal, poderá cumular a remuneração do emprego na empresa de Alfredo com os proventos de aposentadoria decorrentes do cargo de agente administrativo? — conforme o gabarito comentado oficial",
+       "pontos": 0.5,
+       "palavras_chave": []
+      }
+     ]
+    }
+   ]
+  },
+  "civil": {
+   "fonte": "https://oab.fgv.br/arq/513/11012015190420_GABARITO%20JUSTIFICADO%20-%20DIREITO%20CIVIL.pdf",
+   "definitivo": false,
+   "observacao": "Padrão de respostas preliminar. A FGV não publicou a distribuição dos pontos deste exame: o espelho usa o valor oficial de cada item e o gabarito comentado.",
+   "propostas": [
+    {
+     "tipo": "peca",
+     "numero_questao": 0,
+     "titulo": "XV Exame — Peça profissional",
+     "enunciado": "João utiliza todos os dias, para retornar do trabalho para sua casa, no Rio de Janeiro, o ônibus da linha “A”, operado por Ômega Transportes Rodoviários Ltda. Certo dia, o ônibus em que João era passageiro colidiu frontalmente com uma árvore. A perícia concluiu que o acidente foi provocado pelo motorista da sociedade empresária, que dirigia embriagado. Diante disso, João propôs ação de indenização por danos materiais e morais em face de Ômega Transportes Rodoviários Ltda. O Juiz julgou procedentes os pedidos para condenar a ré a pagar a João a quantia de R$ 5.000,00 (cinco mil reais), a título de danos materiais, e mais R$ 2.500,00 (dois mil e quinhentos reais) para compensar os danos morais sofridos. Na fase de cumprimento de sentença, constatada a insolvência da pessoa jurídica para o pagamento de suas obrigações, o Juiz deferiu o pedido de desconsideração da personalidade jurídica, procedendo à penhora, que recaiu sobre o patrimônio dos sócios Y e Z. Diante disso, os sócios de Ômega Transportes Rodoviários Ltda. interpuseram agravo de instrumento, ao qual o Tribunal de Justiça, por unanimidade, deu provimento para reformar a decisão interlocutória e indeferir o requerimento, com fundamento nos artigos 2º e 28 do CDC (Lei nº 8.078/90), por não haver prova da existência de desvio de finalidade ou de confusão patrimonial. O acórdão foi disponibilizado no DJe em 05/05/2014 (segunda-feira), considerando-se publicado no dia 06/05/2014. Inconformado com o teor do acórdão no agravo de instrumento proferido pelo TJ/RJ, João pede a você, na qualidade de advogado, a adoção das providências cabíveis.\nSendo assim, redija o recurso cabível (excluída a hipótese de embargos de declaração), no último dia do prazo, tendo por premissa que todas as datas acima indicadas são dias úteis, assim como o último dia para interposição do recurso. (Valor: 5,00)",
+     "peca_esperada": "A peça processual cabível é o recurso especial para o STJ, nos termos do Art.",
+     "gabarito_comentado": "A peça processual cabível é o recurso especial para o STJ, nos termos do Art. 105, III, a, da CF/88, bem como do Art. 541 e seguintes do CPC. Deverá ser interposto por João perante o Presidente ou o 3º Vice-Presidente do TJ/RJ, para o juízo prévio de admissibilidade, indicando os sócios Y e Z, da pessoa jurídica, como recorridos.\nOs fundamentos do recurso são a violação dos artigos 2º e 28 do CDC, eis que, tratando-se de relação de consumo (Art. 2º do CDC), a desconsideração da personalidade jurídica é regida pela teoria menor (Art. 28 do CDC), que dispensa a prova da existência de desvio de finalidade ou de confusão patrimonial, bastando a constatação da insolvência da pessoa jurídica para o pagamento de suas obrigações. Deve ser enfatizado que tais artigos da legislação federal foram devidamente prequestionados pelo TJ/RJ.\nO pedido formulado deverá ser no sentido de que o STJ conheça do recurso e a ele dê provimento para sanar violação aos dispositivos de Lei Federal e, consequentemente, reformar o acórdão do TJ/RJ, a fim de manter, na íntegra, a decisão proferida pelo juízo de primeiro grau, autorizando, assim, a desconsideração da personalidade jurídica.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "Peça conforme o gabarito comentado oficial (a FGV não publicou a distribuição dos pontos deste exame)",
+       "pontos": 5.0,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 1,
+     "titulo": "XV Exame — Questão 1",
+     "enunciado": "Heitor, residente em Porto Alegre/RS, firmou, em 10/05/2010, com a Sociedade W S/A, sediada na cidade de São Paulo/SP, contrato de seguro de seu veículo automotor. A apólice prevê cobertura para sinistros ocorridos em todo o país. Em 18/12/2010, Heitor, passeando pela cidade de Salvador/BA, teve seu veículo furtado no estacionamento gratuito do Shopping B.\nCom base em tal situação, responda aos itens a seguir, utilizando os argumentos jurídicos apropriados e a fundamentação legal pertinente ao caso.\nCaso Heitor acione a Sociedade W S/A, visando a receber o valor do bem segurado, e a seguradora se negue a cobrir os danos sofridos, alegando não haver cobertura securitária para o infortúnio, poderá Heitor demandar a seguradora na Comarca de Porto Alegre/RS? (Valor: 0,60) O Shopping B possui o dever de ressarcir Heitor pelo furto de seu veículo? Fundamente. (Valor: 0,65)",
+     "peca_esperada": null,
+     "gabarito_comentado": "Heitor poderá ajuizar ação de cobrança em face da Seguradora na Comarca de Porto Alegre/RS, em razão da regra de foro especial para o autor da demanda, nos termos do Art. 101, inciso I, do CDC ou Art. 100, parágrafo único, do CPC, excetuando a regra consagrada no Art. 94, do CPC.\nSegundo atual entendimento do Superior Tribunal de Justiça, o shopping que oferecer estacionamento privativo aos consumidores, mesmo que de forma gratuita, é responsável pela segurança tanto do veículo como do cliente. Nos termos do Art. 14, do Código de Defesa do Consumidor e da Súmula nº 130, do STJ, o shopping responderá objetivamente pela reparação dos danos acarretados a Heitor. Nestes casos, há falha no fornecimento da segurança, havendo responsabilidade do shopping pelo fato ou defeito do serviço, não se podendo aplicar a regra de exclusão de responsabilidade baseada na força maior. Tal argumento também está escorado no Princípio da Boa-Fé, na forma do Art. 422, do Código Civil.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Caso Heitor acione a Sociedade W S/A, visando a receber o valor do bem segurado, e a seguradora se negue a cobrir os danos sofridos, alegando não haver cobertura securitária para o infortúnio, poderá Heitor demandar a seguradora na Comarca de Porto Alegre/RS? — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) O Shopping B possui o dever de ressarcir Heitor pelo furto de seu veículo? Fundamente. — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 2,
+     "titulo": "XV Exame — Questão 2",
+     "enunciado": "João e José celebraram contrato de locação, por dois anos, de um veículo de propriedade de José, que seria utilizado por João para fazer passeios turísticos com seus clientes. No contrato de locação, foi estipulada cláusula penal de 10% do valor total do contrato para o caso de resolução por quaisquer das partes, em especial, a decorrente do não pagamento de dois alugueis.\nDiante de tal previsão, caso João tivesse incorrido em mora, dando causa à resolução, responda aos itens a seguir.\nPara a execução da cláusula penal, José tem que comprovar a existência de prejuízo equivalente ao seu montante? (Valor: 0,65) Caso José consiga comprovar que o prejuízo excede ao valor da cláusula penal, poderia cobrar a cláusula penal e a indenização suplementar? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "No primeiro tópico, deve o candidato destacar que a incidência da cláusula penal independe da ocorrência de prejuízo, conforme dispõe o Art. 416, caput, do Código Civil.\nNo segundo tópico deve o candidato destacar que, para José cobrar indenização suplementar, tem que haver previsão expressa dessa possibilidade no contrato diante do preceituado no parágrafo único, do Art. 416, do CC/02, hipótese em que, existindo tal cláusula, a cláusula penal serve de princípio indenizatório (indenização mínima).",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Para a execução da cláusula penal, José tem que comprovar a existência de prejuízo equivalente ao seu montante? — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Caso José consiga comprovar que o prejuízo excede ao valor da cláusula penal, poderia cobrar a cláusula penal e a indenização suplementar? — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 3,
+     "titulo": "XV Exame — Questão 3",
+     "enunciado": "João, pai de Eduardo e Mônica, após se divorciar de sua esposa, obrigou-se a pagar, por meio de uma ação de alimentos, o percentual de 15% (quinze por cento) da sua remuneração para cada um de seus filhos, até que atingissem a maioridade ou terminassem curso superior, ou, ao menos, estivessem estudando.\nApós atingirem a maioridade, Mônica continuou estudando, regularmente matriculada em um curso de medicina.\nEduardo, no entanto, abandonou os estudos e resolveu trabalhar, abrindo um comércio lucrativo em seu bairro, que já possibilitava o seu sustento a ponto de estar noivo de Maria Lúcia. Diante de tais fatos, João resolve deixar de pagar os alimentos para seus dois filhos.\nA partir da hipótese formulada, responda aos itens a seguir.\nJoão, ao deixar de pagar os alimentos a Eduardo, procedeu de forma correta? (Valor: 0,65) Como advogado de Mônica, qual atitude você tomaria para compelir João a pagar os alimentos em atraso há dois meses? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "No primeiro tópico, deve o examinando apontar que João não agiu corretamente. Deve destacar, ainda, a necessidade de João realizar, em juízo, um pedido de exoneração de alimentos (Art. 1699, CC/02 c/c Art. 15, da Lei nº 5478/68) com relação a seu filho Eduardo, comprovando a maioridade e alegando a sua desnecessidade, já que este não necessita mais de alimentos por estar trabalhando, alterando o binômio necessidade/possibilidade do Art. 1694, § 1º, do CC/02, bem como aduzindo que ele não estava mais matriculado em curso regular de ensino.\nNo segundo tópico, deve o examinando destacar a necessidade de ajuizamento de ação de execução de alimentos, cabendo, inclusive, a prisão civil de João, diante do preceituado no Art. 733, do CPC.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) João, ao deixar de pagar os alimentos a Eduardo, procedeu de forma correta? — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Como advogado de Mônica, qual atitude você tomaria para compelir João a pagar os alimentos em atraso há dois meses? — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 4,
+     "titulo": "XV Exame — Questão 4",
+     "enunciado": "Bruno ajuizou ação revisional em face do Banco ZB S/A, asseverando que o contrato de financiamento com garantia em alienação fiduciária celebrado está eivado de cláusulas abusivas, sendo necessária sua revisão. O banco não apresentou contestação. Em sentença, os pedidos formulados por Bruno foram julgados totalmente procedentes. Em sede de recurso de apelação, o banco compareceu em juízo, alegando nulidade processual por ausência de citação válida, vez que não foram observadas as prescrições legais.\nConsiderando o caso apresentado e as regras previstas no Código de Processo Civil sobre teoria das nulidades, responda aos itens a seguir.\nA alegação do Banco ZB S/A, de ausência de citação válida, constitui hipótese de nulidade processual relativa ou absoluta? Fundamente. (Valor: 0,60) A nulidade da citação está sujeita aos efeitos da preclusão? Fundamente. (Valor: 0,65)",
+     "peca_esperada": null,
+     "gabarito_comentado": "Na teoria das nulidades, a inexistência de citação válida gera nulidade absoluta e não relativa. Como sabido, a citação é o ato de comunicação responsável pela transformação da estrutura do processo, até então linear\n- integrado por apenas dois sujeitos, autor e Juiz -, em triangular, constituindo pressuposto de eficácia de formação do processo em relação ao réu, bem como requisito de validade dos atos processuais que lhe seguirem, nos termos do Art. 214 e do Art. 263, ambos do CPC. Assim, ausência de citação ou a citação inválida configuram nulidade absoluta insanável por ausência de pressuposto de existência da relação processual, inteligência do Art. 247 do CPC.\nA nulidade da citação não está sujeita à preclusão, podendo ser reconhecida a qualquer tempo e grau de jurisdição, ultrapassando, inclusive, a barreira da coisa julgada, visto que, sem citação regular e/ou comparecimento espontâneo da parte não se pode sequer cogitar em processo, conforme prescrevem o Art.\n267, § 3º e o Art. 245, parágrafo único, do CPC.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A alegação do Banco ZB S/A, de ausência de citação válida, constitui hipótese de nulidade processual relativa ou absoluta? Fundamente. — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) A nulidade da citação está sujeita aos efeitos da preclusão? Fundamente. — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      }
+     ]
+    }
+   ]
+  },
+  "constitucional": {
+   "fonte": "https://oab.fgv.br/arq/513/11012015190438_GABARITO%20JUSTIFICADO%20-%20DIREITO%20CONSTITUCIONAL.pdf",
+   "definitivo": false,
+   "observacao": "Padrão de respostas preliminar. A FGV não publicou a distribuição dos pontos deste exame: o espelho usa o valor oficial de cada item e o gabarito comentado.",
+   "propostas": [
+    {
+     "tipo": "peca",
+     "numero_questao": 0,
+     "titulo": "XV Exame — Peça profissional",
+     "enunciado": "João, sócio-diretor da empresa MM Ltda., foi surpreendido com uma notificação do Município X para pagar multa de R$ 10.000,00 (dez mil reais) e encerrar as atividades empresariais na cidade em um período de até 90 (noventa) dias.\nAtônito, João, ao ler a notificação, descobre que foi aberto um processo administrativo para apurar denúncia de violação ao Decreto Municipal nº 5.678, de 2014, sem lastro em prévia lei municipal, que veda a instalação de lojas de produtos eletrônicos em bairros de perfil residencial, determina a aplicação de multa e estabelece um prazo de até 90 (noventa) dias para o encerramento das atividades empresariais no Município. Após a abertura do processo e instrução com registro fotográfico, foi proferida decisão, pelo Secretário de Posturas do Município, sem prévia oitiva da empresa, determinando a aplicação da multa, no valor indicado, bem como fixando o prazo de 90 (noventa) dias para o encerramento das atividades empresariais, sob pena de interdição e lacre do estabelecimento, na forma do Decreto Municipal. A notificação vem acompanhada de cópia integral daquele processo administrativo.\nVocê foi contratado como advogado para ajuizar a medida necessária à defesa dos interesses do cliente – afastar a exigência da multa e garantir a permanência das atividades empresariais.\nElabore a peça adequada, considerando-se aquela que tem, em tese, o rito mais célere e considerando que, desde o recebimento da notificação, já se passaram 60 (sessenta) dias, tendo transcorrido in albis o prazo para eventual recurso administrativo. (Valor: 5,00) A peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão.",
+     "peca_esperada": "A peça a ser elaborada consiste em uma petição inicial de mandado de segurança.",
+     "gabarito_comentado": "A peça a ser elaborada consiste em uma petição inicial de mandado de segurança. O examinando deve endereçar a petição a algum Juízo de Fazenda Pública da Comarca X (admitindo-se, ainda, o endereçamento a “Juízo Cível” ou “Juízo”, uma vez que os dados constantes do enunciado não permitem identificar a organização judiciária local).\nO examinando deve indicar, na qualificação das partes, o impetrante (MM Ltda.) e a autoridade coatora (o Secretário de Posturas).\nDevem ser indicados ainda os fundamentos para a concessão da medida liminar, quais sejam: o fundamento relevante e o risco de ineficácia da medida final, caso não seja deferida a liminar.\nNo mérito, devem ser apontados os fundamentos pelos quais se pretende impugnar a autuação sofrida. Em primeiro lugar, o examinando deve indicar a flagrante violação ao contraditório e à ampla defesa e devido processo legal, garantias inscritas no Art. 5º da Constituição, uma vez que tramitou um processo administrativo com aplicação de penalidade sem que fosse dada oportunidade à oitiva da empresa, a fim de apresentar defesa.\nO Decreto viola ainda o princípio da razoabilidade/proporcionalidade, tendo em vista que a própria exigência e, sobretudo, as cominações previstas nele são manifestamente excessivas, configurando intervenções desmedidas sobre o patrimônio e sobre a atividade econômica exercida pelo particular.\nPor fim, o Decreto viola o princípio da legalidade, uma vez que, consoante a fórmula consagrada no Art. 5º, II, da Constituição, “ninguém será obrigado a fazer ou deixar de fazer alguma coisa senão em virtude de lei”. Dessa forma, eventual restrição à livre concorrência e à livre iniciativa somente podem ser veiculadas por lei em sentido formal, não pelo Decreto.\nDevem ser formulados pedidos de notificação da autoridade coatora, para prestar informações de ciência do feito ao órgão de representação judicial da pessoa jurídica interessada, de concessão da medida liminar, de anulação da multa e de anulação do ato que determinou o encerramento das atividades empresariais.\nPor fim, devem ser juntados os documentos comprobatórios do direito do autor, consubstanciados na cópia integral do processo administrativo.\nDeve ser requerida a notificação do Ministério Público e atribuído valor à causa.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "Peça conforme o gabarito comentado oficial (a FGV não publicou a distribuição dos pontos deste exame)",
+       "pontos": 5.0,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 1,
+     "titulo": "XV Exame — Questão 1",
+     "enunciado": "O Governador do Estado X ajuizou Representação de Inconstitucionalidade perante o Tribunal de Justiça local, apontando a violação, pela Lei Estadual nº 1.111, de dispositivos da Constituição do Estado, que se apresentam como normas de reprodução obrigatória.\nConsiderando o exposto, responda aos itens a seguir.\nO que são normas de reprodução obrigatória? (Valor: 0,65) Proposta Ação Direta de Inconstitucionalidade perante o Supremo Tribunal Federal arguindo violação dos mesmos dispositivos da Constituição Federal, cuja reprodução pela mesma lei estadual (Lei nº 1.111) era obrigatória na Constituição Estadual, sem que tenha ocorrido o julgamento da Representação de Inconstitucionalidade pelo Tribunal de Justiça local, poderão as duas ações tramitar simultaneamente? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "As normas de reprodução obrigatória são aquelas que se inserem compulsoriamente no texto constitucional estadual, como consequência da subordinação à Constituição da República, que é a matriz do ordenamento jurídico parcial dos Estados-membros. A tarefa do constituinte em relação a tais normas, portanto, limita-se a inseri-las no ordenamento constitucional do Estado, por um processo de transplantação. Assim, as normas de reprodução decorrem do caráter compulsório da norma constitucional superior (Art. 25, caput, da CFRB).\nSe a lei estadual for impugnada perante o Tribunal de Justiça local e perante o Supremo Tribunal Federal, com fundamento em norma constitucional de reprodução obrigatória, com base no princípio da simetria, suspende-se a ação direta proposta na Justiça estadual até a decisão final do Supremo Tribunal Federal, que poderá ter efeitos erga omnes e eficácia vinculante para o Tribunal de Justiça, se julgada procedente. Aliás, essa é a solução adotada, de longa data, pelo Supremo Tribunal Federal, que indica, como fundamentos a esse entendimento, a primazia da Constituição da República (e, consequentemente, a primazia de sua guarda) e a prejudicialidade do julgamento daquela Corte com relação aos Tribunais de Justiça locais.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) O que são normas de reprodução obrigatória? — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Proposta Ação Direta de Inconstitucionalidade perante o Supremo Tribunal Federal arguindo violação dos mesmos dispositivos da Constituição Federal, cuja reprodução pela mesma lei estadual (Lei nº 1.111) era obrigatória na Constituição Estadual, sem que tenha ocorrido o julgamento da Representação de Inconstitucionalidade pelo Tribunal de Justiça local, poderão as duas ações tramitar simultaneamente? — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 2,
+     "titulo": "XV Exame — Questão 2",
+     "enunciado": "O Estado X, integrante da República Federativa do Brasil, foi agraciado com o anúncio da descoberta de enormes jazidas de ouro, ferro, estanho e petróleo em seu território. As jazidas de minério estão todas localizadas no Município de Alegria e as de petróleo, no Município de Felicidade, ambos localizados no Estado X.\nTendo em vista o disposto no ordenamento jurídico nacional, responda aos itens a seguir.\nA qual ente federativo pertencem os recursos naturais recentemente descobertos? Os demais entes, em cujos territórios se deu a descoberta, recebem alguma participação no resultado da exploração desses recursos? (Valor: 0,85) Um dos entes federativos (Estado ou Município), insatisfeito com a destinação dos recursos naturais descobertos em seu território, pode, à luz do nosso ordenamento, propor a secessão, a fim de se constituir em ente soberano, único titular daqueles recursos? Caso positiva a resposta, qual o procedimento a ser seguido? (Valor: 0,40)",
+     "peca_esperada": null,
+     "gabarito_comentado": "O examinando deve identificar que, conforme previsão constante do Art. 20, IX, da Constituição, são bens da União os recursos minerais, inclusive os do subsolo. E o Art. 176, da Constituição, em idêntico sentido, dispõe que as jazidas, em lavra ou não, e demais recursos minerais constituem propriedade distinta da do solo, para efeito de exploração ou aproveitamento, e pertencem à União. Portanto, as jazidas de ouro, ferro, estanho e petróleo recentemente descobertas pertencem à União. Nada obstante, a própria Constituição, em seu Art.\n20, § 1º, assegura aos Estados e aos Municípios participação no resultado da exploração de petróleo ou gás natural e de outros recursos minerais no respectivo território, plataforma continental, mar territorial ou zona econômica exclusiva, ou compensação financeira por essa exploração. Dessa forma, o Estado “X” e os Municípios de Alegria e Felicidade têm participação assegurada no resultado ou compensação financeira pela exploração de recursos em seus territórios.\nA resposta é negativa. Nos termos do Art. 1º da Constituição, a República Federativa do Brasil é formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal. O vínculo que os une, à égide de nossa Constituição, não pode ser rompido (vedação à secessão).",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A qual ente federativo pertencem os recursos naturais recentemente descobertos? Os demais entes, em cujos territórios se deu a descoberta, recebem alguma participação no resultado da exploração desses recursos? — conforme o gabarito comentado oficial",
+       "pontos": 0.85,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Um dos entes federativos (Estado ou Município), insatisfeito com a destinação dos recursos naturais descobertos em seu território, pode, à luz do nosso ordenamento, propor a secessão, a fim de se constituir em ente soberano, único titular daqueles recursos? Caso positiva a resposta, qual o procedimento a ser seguido? — conforme o gabarito comentado oficial",
+       "pontos": 0.4,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 3,
+     "titulo": "XV Exame — Questão 3",
+     "enunciado": "Os jornais noticiaram violenta chacina ocorrida no Estado Y, onde foram torturadas e assassinadas dezenas de crianças e mulheres de uma comunidade rural de baixa renda, com suspeita de trabalho escravo.\nÉ aberto inquérito policial para a investigação dos fatos e, passado um mês do ocorrido, a polícia e as autoridades locais mantêm-se absolutamente inertes, configurando, de forma patente, omissão na apuração dos crimes. A imprensa nacional e a internacional dão destaque à omissão, afirmando que o Estado Y não é capaz de assegurar a proteção aos diversos direitos humanos contidos em tratados internacionais dos quais o Brasil é signatário.\nCom base no caso apresentado, responda aos itens a seguir.\nO que se entende por federalização dos crimes contra os direitos humanos? (Valor: 0,65) O Presidente da República pode requerer a aplicação do instituto? Perante qual juízo ou tribunal brasileiro deve ser suscitado o instituto da federalização dos crimes contra os direitos humanos? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "O examinando deve indicar que a federalização dos crimes contra os direitos humanos é um instituto trazido pela Emenda Constitucional nº 45/2004, consistente na possibilidade de deslocamento de competência da Justiça comum para a Justiça Federal, nas hipóteses em que ficar configurada grave violação de direitos humanos. Tem previsão no Art. 109, § 5º, da Constituição Federal.\nA finalidade do instituto é a de assegurar proteção efetiva aos direitos humanos e o cumprimento das obrigações assumidas pelo Brasil em tratados internacionais.\nO examinando deve indicar que o Presidente da República não tem competência para suscitar a aplicação do instituto. Conforme previsão constante do Art. 109, § 5º, da Constituição Federal, apenas o Procurador Geral da República pode suscitar a aplicação do instituto, e, nos termos do mesmo dispositivo, o tribunal perante o qual deve ser suscitado o instituto é o Superior Tribunal de Justiça (STJ).",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) O que se entende por federalização dos crimes contra os direitos humanos? — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) O Presidente da República pode requerer a aplicação do instituto? Perante qual juízo ou tribunal brasileiro deve ser suscitado o instituto da federalização dos crimes contra os direitos humanos? — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 4,
+     "titulo": "XV Exame — Questão 4",
+     "enunciado": "Denúncias de corrupção em determinada empresa pública federal foram publicadas na imprensa, o que motivou a instalação, na Câmara dos Deputados, de uma Comissão Parlamentar de Inquérito (CPI).\nEm busca de esclarecimento dos fatos, a CPI decidiu convocar vários dirigentes da empresa pública para prestar depoimento. Em razão do interesse público envolvido, o jornalista que primeiro noticiou o caso na grande imprensa também foi convocado a prestar informações, sob pena de condução coercitiva, de modo a revelar a origem de suas fontes, permitindo, assim, a ampliação do rol dos investigados. Outra decisão da CPI foi a de quebrar o sigilo bancário dos dirigentes envolvidos nas denúncias de corrupção, objeto de apuração da comissão.\nCom base nessas informações, responda aos itens a seguir.\nA CPI tem poder para intimar alguém a prestar depoimento, sob pena de condução coercitiva caso não compareça espontaneamente? (Valor: 0,40) O jornalista convocado pode ser obrigado a responder indagações sobre a origem de suas fontes jornalísticas, em razão do interesse público envolvido? (Valor: 0,40) C) A CPI tem poder para determinar a quebra do sigilo bancário dos investigados? (Valor: 0,45)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A CPI tem poderes de investigação próprios das autoridades judiciais (Art. 58, § 3º, da CRFB), podendo determinar a condução coercitiva de testemunha.\nO jornalista não pode ser obrigado a responder indagações sobre a origem de suas fontes, pois o Art. 5º, XIV, resguarda esse sigilo para os jornalistas, garantindo, assim, a liberdade de imprensa.\nC) Sim, O STF reconhece o poder da CPI para determinar a quebra do sigilo bancário dos investigados, observada a devida fundamentação para tanto, pois a competência decorre da atribuição de poderes de investigação próprios das autoridades judiciais, e a matéria não se insere na cláusula de reserva de jurisdição.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A CPI tem poder para intimar alguém a prestar depoimento, sob pena de condução coercitiva caso não compareça espontaneamente? — conforme o gabarito comentado oficial",
+       "pontos": 0.4,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) O jornalista convocado pode ser obrigado a responder indagações sobre a origem de suas fontes jornalísticas, em razão do interesse público envolvido? — conforme o gabarito comentado oficial",
+       "pontos": 0.4,
+       "palavras_chave": []
+      },
+      {
+       "item": "C) A CPI tem poder para determinar a quebra do sigilo bancário dos investigados? — conforme o gabarito comentado oficial",
+       "pontos": 0.45,
+       "palavras_chave": []
+      }
+     ]
+    }
+   ]
+  },
+  "trabalho": {
+   "fonte": "https://oab.fgv.br/arq/513/11012015190453_GABARITO%20JUSTIFICADO%20-%20DIREITO%20DO%20TRABALHO.pdf",
+   "definitivo": false,
+   "observacao": "Padrão de respostas preliminar. A FGV não publicou a distribuição dos pontos deste exame: o espelho usa o valor oficial de cada item e o gabarito comentado.",
+   "propostas": [
+    {
+     "tipo": "peca",
+     "numero_questao": 0,
+     "titulo": "XV Exame — Peça profissional",
+     "enunciado": "Tramita perante a 89ª Vara do Trabalho de Curitiba a RT nº 000153-80.2012.5.09.0089, ajuizada em 06/05/2012 por Sérgio Camargo de Oliveira, assistido por advogado particular, contra o Supermercado Onofre Ltda. Nela foi proferida sentença que, em síntese, assim julgou os pedidos formulados a seguir.\n(i) Foi reconhecida a ilicitude da confessada supressão das comissões, que eram pagas desde a admissão, ocorrida em 13/10/2005, mas abruptamente ceifadas pelo empregador em 25/12/2006. Entendeu o magistrado que a prescrição, na hipótese, era parcial, alcançando os últimos 5 anos, e não total como advogado na peça de bloqueio, já que se tratava de rubrica assegurada por preceito de lei, além de se tratar de alteração prejudicial ao empregado, vedada pelo Art. 468, caput, da CLT.\n(ii) Foi deferido o pagamento de duas cotas mensais de salário-família para os filhos capazes do reclamante, que, na admissão do obreiro, contavam com 15 e 17 anos, respectivamente. Enfatizou o magistrado que não foi solicitada a documentação pertinente quando do ingresso do demandante, gerando prejuízo financeiro para o trabalhador.\n(iii) Foi concedida indenização por dano moral pela humilhação sofrida pelo reclamante na saída. É que, por determinação do empregador, ele foi comunicado de sua dispensa por intermédio de um colega de trabalho que exercia a mesma função, que o chamou em particular numa sala, para lhe dar a fatídica notícia.\nEncampou o magistrado o entendimento do reclamante, no sentido de que somente um superior hierárquico poderia informar acerca da ruptura contratual, e que a forma eleita pela ré seria indigna e vexatória.\nUma vez que o autor foi contratado em substituição ao Sr. Paulo, dispensado em 05/10/2005, foi deferida a diferença salarial, porque o antecessor auferia salário 20% superior ao do reclamante, o que, segundo a decisão, violaria os princípios constitucionais da isonomia e da dignidade da pessoa humana.\nFoi deferida a reintegração ao emprego, porque na dispensa, ocorrida em 06/04/2012, o autor não foi submetido a exame demissional, conforme previsto no Art. 168, II, da CLT, gerando então, na ótica do reclamante e do magistrado, garantia no emprego. Contudo, a tutela antecipada foi indeferida, pois foi constatado por perícia judicial que o autor encontrava-se em perfeito estado de saúde.\nFoi concedida verba honorária na razão de 15% sobre a condenação.\nA sentença foi proferida de forma líquida, com valor de R$ 60.000,00 e custas de R$ 1.200,00.\nConsiderando que todos os fatos apontados são verdadeiros, e não cabendo Embargos de Declaração, visto que a decisão foi clara em todos os aspectos, apresente a peça pertinente aos interesses da empresa, sem criar dados ou fatos não informados. (Valor: 5,00) A peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão.",
+     "peca_esperada": "Estrutura – Elaboração de um recurso ordinário interposto pela empresa, com direcionamento do recurso ao juiz de 1º grau e destinação das razões recursais ao TRT.",
+     "gabarito_comentado": "Estrutura – Elaboração de um recurso ordinário interposto pela empresa, com direcionamento do recurso ao juiz de 1º grau e destinação das razões recursais ao TRT. Indicação, na peça de apresentação do recurso, de que está sendo realizado o recolhimento das custas e do depósito recursal.\nEm relação à comissão, o candidato deve sustentar que a prescrição na hipótese é total, na forma da OJ 175 do TST: “Comissões. Alteração ou Supressão. Prescrição Total. A supressão das comissões, OU a alteração quanto à forma ou ao percentual, em prejuízo do empregado, é suscetível de operar a prescrição total da ação, nos termos da Súmula n. 294 do TST, em virtude de cuidar-se de parcela não assegurada por preceito de lei”. Desse modo, deve ser extinto o processo com resolução do mérito.\nEm relação ao salário família, o candidato deve postular a reforma do julgado para excluir a condenação, pois a lei prevê que a idade máxima dos filhos capazes, para fins de recebimento desse benefício previdenciário, é de 14 anos.\nEm relação ao dano moral pela dispensa, não se cogita qualquer violação a aspecto da personalidade do autor porque não existe lei que obrigue a informação da ruptura por um superior. O comunicado feito por colega de trabalho de mesmo nível hierárquico é adequado, mormente porque feito em lugar reservado.\nNo tocante à diferença salarial, deverá sustentar que o substituto, quando se tratar de cargo vago, não tem direito assegurado ao mesmo salário do antecessor, na forma da Súmula nº 159, II, do TST: “Substituição de caráter não eventual e vacância do cargo... II – Vago o cargo em definitivo, o empregado que passa a ocupá-lo não tem direito a salário igual ao do antecessor”.\nDeverá sustentar que a ausência de exame demissional não é causa de garantia no emprego ou estabilidade, especialmente porque o laudo comprovou que o empregado estava apto, de modo que não há base legal para a reintegração deferida. Trata-se apenas de irregularidade administrativa que não pode ter o condão de gerar a reintegração.\nNão estão presentes os requisitos para deferimento dos honorários advocatícios, já que o autor está assistido por advogado particular, não implementando os requisitos da Súmula 219 do TST, Lei nº 5.584/70, Art. 14 e OJ 305 TST.\nEncerramento renovando a preliminar de prescrição total em relação às comissões e, no mérito, pugnar pela improcedência dos pedidos.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "Peça conforme o gabarito comentado oficial (a FGV não publicou a distribuição dos pontos deste exame)",
+       "pontos": 5.0,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 1,
+     "titulo": "XV Exame — Questão 1",
+     "enunciado": "O sindicato dos empregados nas usinas de açúcar de Linhares (ES) entabulou convenção coletiva contemplando diversos direitos para os trabalhadores, dentre os quais a entrega de uma cesta básica mensal. Porém, logo após, iniciou-se divergência sobre a quantidade e a qualidade dos produtos que deveriam integrar a referida cesta básica, tendo o sindicato dos empregados decidido ajuizar ação na Justiça do Trabalho.\nDiante desse quadro, responda aos itens a seguir.\nDe acordo com a lei, é necessário, ou não, comum acordo para que seja instaurado dissídio coletivo de natureza jurídica? (Valor: 0,85) De acordo com a lei, qual é o prazo máximo de vigência de uma sentença normativa? Apresente fundamento legal que justifique sua resposta. (Valor: 0,40)",
+     "peca_esperada": null,
+     "gabarito_comentado": "É desnecessário o comum acordo, pois a CF/88 o exige apenas nos dissídios coletivos de natureza econômica, conforme Art. 114, § 2º.\nO prazo máximo é de 4 anos, conforme Art. 868, § único, da CLT.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) De acordo com a lei, é necessário, ou não, comum acordo para que seja instaurado dissídio coletivo de natureza jurídica? — conforme o gabarito comentado oficial",
+       "pontos": 0.85,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) De acordo com a lei, qual é o prazo máximo de vigência de uma sentença normativa? Apresente fundamento legal que justifique sua resposta. — conforme o gabarito comentado oficial",
+       "pontos": 0.4,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 2,
+     "titulo": "XV Exame — Questão 2",
+     "enunciado": "Pedro e Paulo ajuizaram uma reclamação trabalhista cada. Ambas idênticas, sob o mesmo patrocínio e com pedido de antecipação de tutela para reintegração. Pedro obteve êxito na concessão da antecipação de tutela liminarmente, antes da audiência de instrução. Paulo só teve o pedido de antecipação de tutela deferido na sentença.\nNa qualidade de advogado da empresa, qual a medida judicial a ser utilizada para reverter os efeitos da tutela deferida a Pedro? (Valor: 0,60) Na qualidade de advogado da empresa, que medidas judiciais deverão ser adotadas para suspender e reverter os efeitos da tutela deferida a Paulo? (Valor: 0,65)",
+     "peca_esperada": null,
+     "gabarito_comentado": "No caso de Pedro, tratando-se de decisão interlocutória, por não haver recurso específico cabível, será procedente a impetração de Mandado de Segurança (0,40), na forma da Súmula 414, II, do TST (0,20).\nNo caso de Paulo, como se trata de decisão definitiva, caberá Recurso Ordinário, devendo-se ajuizar ação cautelar incidental para dar efeito suspensivo ao recurso ordinário (0,45) conforme Súmula 414, I, do TST (0,20).",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Na qualidade de advogado da empresa, qual a medida judicial a ser utilizada para reverter os efeitos da tutela deferida a Pedro? — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Na qualidade de advogado da empresa, que medidas judiciais deverão ser adotadas para suspender e reverter os efeitos da tutela deferida a Paulo? — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 3,
+     "titulo": "XV Exame — Questão 3",
+     "enunciado": "Raquel Infante nasceu em 5 de maio de 1995 e foi admitida na empresa Asa Branca Refinaria S/A em 13 de maio de 2011, lá permanecendo por 4 meses, sendo dispensada em 13 de setembro de 2011. Em razão de direitos a que entende fazer jus e que não foram pagos, Raquel ajuizou reclamação trabalhista em 20 de dezembro de\n2013. Em contestação, a empresa suscitou prescrição total (extintiva), pois a ação teria sido ajuizada mais de 2 anos após o rompimento do contrato.\nA respeito do caso apresentado, responda, fundamentadamente, aos itens a seguir.\nAnalise se ocorreu prescrição total (extintiva) na hipótese, justificando. (Valor: 0,65) Analise se Raquel poderia ser designada para trabalhar em jornada noturna, justificando. (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "Não ocorreu prescrição total (extintiva), porque isso só teve início quando a empregada completou 18 anos (CLT, Art. 440, da CLT), ou seja, a partir de 5 de maio de 2013. Assim, a ação poderia ser apresentada com garantia de análise até 5 de maio de 2015.\nNão poderia, pois a lei veda o trabalho noturno para menores de 18 anos, segundo o Art. 7º, XXXIII, da CF/88, ou Art. 404 da CLT, ou, ainda, Art. 67, I, do ECA.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Analise se ocorreu prescrição total (extintiva) na hipótese, justificando. — conforme o gabarito comentado oficial",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Analise se Raquel poderia ser designada para trabalhar em jornada noturna, justificando. — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 4,
+     "titulo": "XV Exame — Questão 4",
+     "enunciado": "Determinado empregado ajuizou ação trabalhista em face de seu empregador (empresa de serviço fornecedora de mão de obra na área de limpeza), logo após haver sido dispensado. Na ação aduziu que era detentor de estabilidade decorrente de doença acidentária, supostamente causada pelo trabalho. Para tanto, juntou aos autos carta de concessão de benefício previdenciário por doença comum, não produzindo qualquer outra prova.\nA empregadora ré apenas negou que a doença era decorrente do trabalho desempenhado.\nSobre o caso apresentado, utilizando os argumentos jurídicos apropriados e a fundamentação legal pertinente ao caso, responda aos itens a seguir.\nA) Indique, sob o aspecto da distribuição do ônus da prova, a quem caberia comprovar se a doença do empregado decorre ou não do trabalho. (Valor: 0,65)\nB) Qual o outro meio de prova passível de utilização no caso em tela? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) O examinando deve indicar que o ônus da prova cabe à parte autora, pois se trata de fato constitutivo de seu direito, nos termos do Art. 333 do CPC e do Art. 818 da CLT.\nB) O nexo de causalidade precisa ser demonstrado por meio de prova pericial médica, nos termos do Art.21-A da Lei nº 8.213/91 OU da Súmula 378, II, do TST.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) O examinando deve indicar que o ônus da prova cabe à parte autora, pois se trata de fato constitutivo de seu direito, nos termos do Art. 333 do CPC e do Art. 818 da CLT.",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) O nexo de causalidade precisa ser demonstrado por meio de prova pericial médica, nos termos do Art.21-A da Lei nº 8.213/91 OU da Súmula 378, II, do TST.",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    }
+   ]
+  },
+  "empresarial": {
+   "fonte": "https://oab.fgv.br/arq/513/11012015190508_GABARITO%20JUSTIFICADO%20-%20DIREITO%20EMPRESARIAL.pdf",
+   "definitivo": false,
+   "observacao": "Padrão de respostas preliminar. A FGV não publicou a distribuição dos pontos deste exame: o espelho usa o valor oficial de cada item e o gabarito comentado.",
+   "propostas": [
+    {
+     "tipo": "peca",
+     "numero_questao": 0,
+     "titulo": "XV Exame — Peça profissional",
+     "enunciado": "As sociedades Porto Franco Reflorestamento Ltda., Fortuna Livraria e Editora Ltda. e Cia. Cedral de Papel e Celulose constituíram sociedade em conta de participação, sendo as duas primeiras sócias participantes e a última, sócia ostensiva. O contrato vigorou por quatro anos, até maio de 2014, quando foi extinto por instrumento particular de distrato, sem que houvesse, posteriormente, o ajuste de contas por parte da companhia com as sócias participantes, referente ao ano de 2013 e aos meses de janeiro a maio de 2014.\nO objeto da conta de participação era a realização de investimentos na atividade da sócia ostensiva para fomentar a produção de papel para o objeto de Fortuna Livraria e Editora Ltda. e a aquisição de matéria- prima de Porto Franco Reflorestamento Ltda.\nO contrato estabeleceu como foro de eleição a cidade de Tuntum, Estado do Maranhão, Comarca de Vara Única.\nAs sócias participantes o procuram para, na condição de advogado, propor a medida judicial que resguarde seus interesses.\nElabore a peça adequada com base nas informações prestadas pelas clientes e nas disposições legais concernentes ao tipo societário. (Valor: 5,00) A peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão.",
+     "peca_esperada": "A questão envolve conhecimento pelo examinando das disposições legais referentes à sociedade em conta de participação no Código Civil (artigos 991 a 996) e da ação de prestação de contas (procedimento especial de jurisdição contenciosa, regulado nos artigos 914 a 919 do CPC).",
+     "gabarito_comentado": "A questão envolve conhecimento pelo examinando das disposições legais referentes à sociedade em conta de participação no Código Civil (artigos 991 a 996) e da ação de prestação de contas (procedimento especial de jurisdição contenciosa, regulado nos artigos 914 a 919 do CPC).\nPela leitura do enunciado, percebe-se que o distrato (consenso unânime dos sócios) operou a dissolução de pleno direito da sociedade, com fundamento no Art. 1.033, II, do Código Civil, aplicável à sociedade em conta de participação, por força do Art. 996, caput, do Código Civil. Como efeito da dissolução, deverá ser promovida a liquidação da conta entre o sócio ostensivo e os participantes pelas normas relativas à prestação de contas, na forma da lei processual (Art. 996, caput, do Código Civil).\nDiante da inexistência de ajuste de contas pela sócia ostensiva, caberá às sócias participantes exigir judicialmente a prestação de contas pelo procedimento especial previsto nos artigos 914 a 919 do CPC. Destarte, a peça adequada é a AÇÃO DE PRESTAÇÃO DE CONTAS, com fundamento no Art. 914, I, do CPC e no Art. 996, caput, c/c os artigos 1.020 e 1.033, II, do Código Civil.\nEndereçamento: Juiz de Direito da Vara Única da Comarca de Tuntum, Estado do Maranhão (local do foro de eleição) Qualificação das partes - Autoras: Porto Franco Reflorestamento Ltda., representada por seu administrador, etc.;\nFortuna Livraria e Editora Ltda., representada por seu administrador, etc.\nRé: Cia. Cedral de Papel e Celulose, representada por seu administrador, etc.\nFundamentos jurídicos do pedido:\nO examinando deverá descrever os fatos narrados no enunciado, associando-os ao direito material e processual, destacando os seguintes pontos:\na) a existência de uma sociedade em conta de participação na qual a ré era a sócia ostensiva; portanto, apenas ela realizava a atividade social e administrava a sociedade, nos termos do Art. 991, do Código Civil;\nb) como administradora, a ré estava obrigada a prestar contas de sua administração aos sócios participantes, com fundamento no Art. 996, caput, c/c o Art. 1.020, do Código Civil;\nc) o distrato operou a dissolução de pleno direito da sociedade e a consequente liquidação da conta de participação, nos termos do Art. 996, caput c/c o Art. 1.033, II, do Código Civil;\nd) a liquidação da sociedade se rege pelas normas relativas à prestação de contas, na forma da lei processual, por determinação do Art. 996, caput, do Código Civil;\ne) diante da falta de prestação de contas referentes ao ano de 2013 e aos meses de janeiro a maio de 2014, as sócias têm o direito de exigi-las da sócia ostensiva, com fundamento no Art. 914, I, do CPC.\nNos pedidos, devem ser mencionados:\na) a citação da ré para, no prazo de 5 (cinco) dias, apresentar a prestação de contas ou contestar a ação, com fundamento no Art. 915 do CPC;\nb) procedência do pedido para condenar a ré à prestação de contas às sócias participantes, referentes ao ano de 2013 e dos meses de janeiro a junho de 2014, no prazo de 48 (quarenta e oito) horas, em conformidade com o Art. 915, § 2º, do CPC;\nc) a apresentação da prestação de contas em forma mercantil, especificando-se as receitas e a aplicação das despesas, bem como o respectivo saldo, instruída com os documentos justificativos, de acordo com exigência do Art. 917, do CPC;\nd) a condenação da ré ao pagamento das custas e honorários advocatícios.\nDas Provas: deverá o examinando fazer referência expressa que instrui a petição com as seguintes provas:\na) contrato de sociedade em conta de participação; e b) instrumento do distrato.\nValor da causa: R$......\nO valor atribuído à causa na ação de prestação de contas é um valor estimado, pois somente será determinada, com exatidão, a existência ou não de um saldo credor ou devedor em favor das autoras após a prestação das contas e a verificação ou não de seu acerto. Assim, nesse primeiro momento, as autoras pretendem a efetivação da obrigação legal da sócia ostensiva em cumprir o que determina o Art. 1.020, do Código Civil. Num segundo momento, conforme o saldo final, caso seja ele credor, poderá ser cobrado em ação de execução por quantia certa, conforme autoriza o Art. 918, do CPC.\nNo fechamento da peça, o examinando deverá proceder conforme o item 3.5.8 do Edital:\nLocal ou Município..., Data..., Advogado... e OAB...",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "Peça conforme o gabarito comentado oficial (a FGV não publicou a distribuição dos pontos deste exame)",
+       "pontos": 5.0,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 1,
+     "titulo": "XV Exame — Questão 1",
+     "enunciado": "José Dias, sócio da sociedade Maynard & Cia. Ltda., ajuizou ação de prestação de contas em face da sociedade e de seu administrador e sócio, Tobias Maynard, com fundamento nos artigos 1.053, caput, e 1.020, ambos do Código Civil, e no Art. 914, I, do Código de Processo Civil. A sociedade possui apenas dois sócios, sendo José Dias titular de 20% do capital.\nPara extrair informações indispensáveis à solução da lide, o juiz determinou de ofício que a sociedade empresária apresentasse o livro Diário para ser examinado integralmente na presença de um representante indicado por ela, para dele extrair informações pertinentes ao processo.\nCom base nos dados do enunciado, responda aos itens a seguir.\nPoderia o juiz, de ofício, ordenar a exibição integral do livro Diário? Justifique e dê o amparo legal. (Valor:\n0,25) Que efeitos podem decorrer da recusa à exibição por parte da sociedade empresária? Responda com amparo legal. (Valor: 0,60) C) Caso o livro Diário não esteja autenticado na Junta Comercial, ainda assim poderia a sociedade empresária refutar algum lançamento que lhe pareça falso ou inexato? Responda com amparo legal. (Valor: 0,40)",
+     "peca_esperada": null,
+     "gabarito_comentado": "O candidato deve ser capaz de conhecer as disposições legais sobre (i) as formalidades extrínsecas para os instrumentos de escrituração do empresário, (ii) as hipóteses de exibição judicial e (iii) os efeitos da recusa pelo empresário.\nO juiz poderá ordenar de ofício a exibição integral do livro, por se tratar de questão referente à sociedade e sua administração (ausência de prestação de contas ao sócio minoritário em descumprimento ao Art. 1.020, do Código Civil), com fundamento no Art. 1.191, caput, do Código Civil.\nCaso a sociedade empresária se recuse a exibir o livro Diário, este será apreendido judicialmente e será considerado verdadeiro o fato alegado pela parte autora que pretende provar por meio da exibição e do exame do livro Diário, com base no Art. 1.192, do Código Civil.\nC) A resposta afirmativa se impõe, porque, ainda que o livro Diário não esteja revestido de uma formalidade legal extrínseca (autenticação pela Junta Comercial), a presunção de veracidade dos lançamentos em favor do autor da ação pode ser ilidida se o réu demonstrar, por qualquer meio permitido em direito, que os lançamentos são falsos ou inexatos, com fundamento no Art. 226, parágrafo único, do Código Civil e/ou no Art. 378, do Código de Processo Civil.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Poderia o juiz, de ofício, ordenar a exibição integral do livro Diário? Justifique e dê o amparo legal. — conforme o gabarito comentado oficial",
+       "pontos": 0.25,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Que efeitos podem decorrer da recusa à exibição por parte da sociedade empresária? Responda com amparo legal. — conforme o gabarito comentado oficial",
+       "pontos": 0.6,
+       "palavras_chave": []
+      },
+      {
+       "item": "C) Caso o livro Diário não esteja autenticado na Junta Comercial, ainda assim poderia a sociedade empresária refutar algum lançamento que lhe pareça falso ou inexato? Responda com amparo legal. — conforme o gabarito comentado oficial",
+       "pontos": 0.4,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 2,
+     "titulo": "XV Exame — Questão 2",
+     "enunciado": "Batalha Comércio de Alimentos Ltda. EPP em recuperação judicial teve seu plano de recuperação judicial submetido à assembleia de credores. Na assembleia estiveram representadas duas classes de credores – (i) com garantia real e (ii) quirografários. O valor total dos créditos presentes à assembleia é de R$ 4.000.000,00 (quatro milhões de reais).\nO plano de recuperação, independentemente de classes, obteve o voto favorável de credores titulares de créditos no valor de R$ 2.500.000,00 (dois milhões e quinhentos mil reais). Na classe dos credores quirografários o plano obteve aprovação de nove dos dez credores presentes, correspondendo a 90% dos créditos dessa classe. Na classe dos credores com garantia real, o plano foi aprovado por dois dos três credores presentes, correspondendo a 40% dos créditos dessa classe.\nFronteira Distribuidora de Títulos e Valores Mobiliários S/A, titular de 60% dos créditos com garantia real, foi contrária à aprovação do plano por discordar do prazo para pagamento – 60 meses – oferecido a todos os credores dessa classe.\nCom base nas disposições da Lei nº 11.101/2005, responda aos itens a seguir.\nÉ obrigatória a aprovação do plano de recuperação judicial por todas as classes de credores presentes à assembleia? (Valor: 0,40) Nas condições descritas no enunciado, é possível a concessão da recuperação judicial? (Valor: 0,85)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A questão tem por finalidade verificar o conhecimento do examinando sobre as condições legais para a concessão da recuperação judicial ao devedor empresário cujo plano não obteve aprovação de todas as classes de credores presentes à assembleia.\nNo enunciado, é informado que estavam representadas na assembleia duas classes de credores, sendo que apenas uma delas (credores quirografários, classe III do Art. 41) aprovou o plano nos termos do Art. 45, da Lei nº 11.101/2005, ou seja, por maioria dos créditos e dos credores presentes.\nAs perguntas formuladas objetivam saber se o examinando identifica, na legislação própria, a possibilidade de concessão da recuperação judicial nas condições descritas no enunciado, inclusive a presença de todos os requisitos previstos nas alíneas do Art. 58, § 1º, da Lei nº 11.101/2005.\nNão. Havendo somente duas classes com credores votantes (situação descrita no enunciado), a aprovação de pelo menos uma delas, nos termos do Art. 58, § 1º, inciso II, da Lei nº 11.101/2005, é suficiente.\nSim. O juiz poderá conceder a recuperação judicial com base no Art. 58, § 1º, da Lei nº 11.101/2005, porque:\n(i) o plano obteve o voto favorável de credores que representam mais da metade do valor de todos os créditos presentes à assembleia, independentemente de classes (R$ 2.500.000,00 de um total de R$ 4.000.000,00; (ii) houve somente duas classes com credores votantes, e a aprovação de uma delas (classe III);\n(iii) na classe dos credores com garantia real (classe II do art. 41), que o rejeitou, obteve o voto favorável de 2 dos 3 credores presentes, correspondendo a 40% dos créditos dessa classe, portanto mais de 1/3 (um terço) dos créditos presentes computados na forma do Art. 45, § 2º, da Lei nº 11.101/2005. Ademais, o plano não implicou tratamento diferenciado entre os credores da classe que o rejeitou, cumprindo a exigência do Art.\n58, § 2º, da Lei nº 11.101/2005.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) É obrigatória a aprovação do plano de recuperação judicial por todas as classes de credores presentes à assembleia? — conforme o gabarito comentado oficial",
+       "pontos": 0.4,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Nas condições descritas no enunciado, é possível a concessão da recuperação judicial? — conforme o gabarito comentado oficial",
+       "pontos": 0.85,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 3,
+     "titulo": "XV Exame — Questão 3",
+     "enunciado": "Luzilândia Exportação S/A celebrou, em 11 de setembro de 1995, contrato contendo cláusula compromissória com a sociedade Miguel Leão Comércio e Indústria de Tecidos Ltda. A vigência inicial foi de três anos, mas, após esse período, houve prorrogação tácita por tempo indeterminado. Na cláusula compromissória, as partes reportaram-se às regras do Tribunal Arbitral X para a instituição e o processamento da arbitragem.\nEm março de 2010, surgiu uma desavença entre as partes, não solucionada pelos meios de mediação previstos no contrato. Miguel Leão Comércio e Indústria de Tecidos Ltda. notificou a outra sociedade para a instituição da arbitragem, mas esta se opôs, sob a alegação de que não está obrigada a respeitar a cláusula compromissória pelos seguintes motivos:\na) o contrato foi celebrado antes de 1996, ano da atual Lei de Arbitragem;\nb) a Lei de Arbitragem não pode ter efeito retroativo em observância ao Art. 6º da Lei de Introdução às Normas do Direito Brasileiro e ao Art. 43 da própria Lei de Arbitragem;\nc) embora o contrato tenha sido prorrogado por tempo indeterminado em 1998, não houve a expressa manifestação de Luzilândia Exportação S/A sobre a manutenção da cláusula compromissória, portanto ela deixou de ter eficácia quando houve a prorrogação tácita.\nMiguel Leão Comércio e Indústria de Tecidos Ltda. requereu a citação da outra parte para comparecer em juízo, a fim de lavrar-se o compromisso. Na petição, foi indicado, com precisão, o objeto da arbitragem e anexado o contrato contendo a cláusula compromissória.\nO juiz designou audiência específica para tentar, previamente, a conciliação acerca do litígio. As partes compareceram à audiência, mas não se obteve sucesso na celebração, de comum acordo, do compromisso arbitral.\nCom base nas informações do enunciado, na legislação apropriada e na jurisprudência pacificada dos Tribunais Superiores, responda às perguntas a seguir.\nA) Deve ser julgado procedente o pedido de instituição da arbitragem formulado por Miguel Leão Comércio e Indústria de Tecidos Ltda.? (Valor: 0,95)\nB) Pode ser aplicada a Lei de Arbitragem aos contratos celebrados antes de sua vigência? (Valor: 0,30)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A questão tem por objetivo aferir o conhecimento do candidato sobre o instituto da arbitragem, em especial a convenção de arbitragem mediante cláusula compromissória e a possibilidade de ser instituída por via judicial em caso de recusa injustificada de uma das partes, nos termos do Art. 7º, da Lei nº 9.307/96. A sociedade Luzilândia Exportação S/A argumenta que a cláusula compromissória do contrato firmado, celebrado em 11 de setembro de 1995, não pode ser atingida pela Lei nº 9.307/1996, que jamais poderia retroagir para prejudicar os efeitos do ato jurídico perfeito (Art. 6º, da Lei de Introdução às Normas do Direito Brasileiro). Assim, não poderia a estipulação ser considerada obrigatória para a sociedade, até mesmo porque não houve uma manifestação expressa com a prorrogação tácita do contrato, esta já na vigência da Lei de Arbitragem. Tais considerações não merecem guarida.\nA) Pelas informações do enunciado percebe-se a total compatibilidade da convenção arbitral com o Art. 4º, caput e parágrafo 1º, da Lei nº 9.307/96, eis que a cláusula compromissória foi estabelecida por escrito no próprio contrato. Além disso, como houve resistência quanto à instituição da arbitragem, a parte interessada requereu a citação da outra para comparecer em juízo, a fim de lavrar-se o compromisso, nos termos do Art. 7º, caput, da Lei nº 9.307/96, sendo infrutífero o acordo. Portanto, deve ser julgado procedente o pedido de instituição da arbitragem formulado por Miguel Leão Comércio e Indústria de Tecidos Ltda., valendo a sentença como compromisso arbitral (Art. 7º, § 7º, da Lei nº 9.307/96).\nB) Até o advento da Lei nº 9.307/1996, o entendimento na jurisprudência dos Tribunais Superiores era de que a cláusula compromissória tinha a natureza de mero contrato preliminar (pactum de compromitendo) ao compromisso arbitral, incapaz, por si só, de originar o procedimento de arbitragem. Em caso de recusa, resolviase em perdas e danos para a parte prejudicada (nesse sentido: STF, RE 58696. Relator Min. Luiz Gallotti, julgado em 02/06/1967, DJ 30-08-1967). Contudo, após a entrada em vigor da Lei de Arbitragem, tornou-se pacífico o entendimento no sentido de que as disposições da Lei n. 9.307/96 têm incidência imediata sobre os contratos celebrados, mesmo que anteriores à sua vigência, desde que neles esteja inserida a cláusula arbitral (Cf. STJ, Corte Especial, SEC 349/Japão, Relatora Ministra Eliana Calmon, julgado em 21/03/2007 - DJ 21/05/2007).\nA Corte Especial do STJ consolidou tal orientação sobre o tema em 2012, ao aprovar a Súmula 485: “A Lei de Arbitragem aplica-se aos contratos que contenham cláusula arbitral, ainda que celebrados antes da sua edição”.\n(STJ, Segunda Seção, 28/6/2012, DJe de 01/08/2012.)",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Pelas informações do enunciado percebe-se a total compatibilidade da convenção arbitral com o Art. 4º, caput e parágrafo 1º, da Lei nº 9.307/96, eis que a cláusula compromissória foi estabelecida por escrito no próprio contrato. Além disso, como houve resistência quanto à instituição da arbitragem, a parte interessada requereu a citação da outra para comparecer em juízo, a fim de lavrar-se o compromisso, nos termos do Art. 7º, caput, da Lei nº 9.307/96, sendo infrutífero o acordo. Portanto, deve ser julgado procedente o pedido de instituição da arbitragem formulado por Miguel Leão Comércio e Indústria de Tecidos Ltda., valendo a sentença como compromisso arbitral (Art. 7º, § 7º, da Lei nº 9.307/96).",
+       "pontos": 0.95,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Até o advento da Lei nº 9.307/1996, o entendimento na jurisprudência dos Tribunais Superiores era de que a cláusula compromissória tinha a natureza de mero contrato preliminar (pactum de compromitendo) ao compromisso arbitral, incapaz, por si só, de originar o procedimento de arbitragem. Em caso de recusa, resolviase em perdas e danos para a parte prejudicada (nesse sentido: STF, RE 58696. Relator Min. Luiz Gallotti, julgado em 02/06/1967, DJ 30-08-1967). Contudo, após a entrada em vigor da Lei de Arbitragem, tornou-se pacífico o entendimento no sentido de que as disposições da Lei n. 9.307/96 têm incidência imediata sobre os contratos celebrados, mesmo que anteriores à sua vigência, desde que neles esteja inserida a cláusula arbitral (Cf. STJ, Corte Especial, SEC 349/Japão, Relatora Ministra Eliana Calmon, julgado em 21/03/2007 - DJ 21/05/2007).\nA Corte Especial do STJ consolidou tal orientação sobre o tema em 2012, ao aprovar a Súmula 485: “A Lei de Arbitragem aplica-se aos contratos que contenham cláusula arbitral, ainda que celebrados antes da sua edição”.\n(STJ, Segunda Seção, 28/6/2012, DJe de 01/08/2012.)",
+       "pontos": 0.3,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 4,
+     "titulo": "XV Exame — Questão 4",
+     "enunciado": "Leia com atenção o texto a seguir.\nNa área rural do município X, a atividade preponderante exercida pelos habitantes é o cultivo da mandioca. Numa micropropriedade, o casal Paulo Afonso e Glória planta mandioca com a ajuda dos filhos e dos pais. Não há maquinário para a lavoura e a cultura é de subsistência, sendo o excedente, quando existente, vendido para uma indústria de beneficiamento. Os poucos animais que o casal possui servem para o fornecimento de leite e carne e ao arado da terra.\nHá, também, na área rural, uma indústria de beneficiamento da mandioca, com mais de cem empregados, máquinas, amplas construções e contínuo treinamento dos colaboradores. A forma jurídica para a exploração da atividade é de sociedade limitada, sendo titular de 3/4 do capital social e da maioria das quotas o Sr. Wenceslau Guimarães.\nA partir do texto, responda aos itens a seguir.\nA atividade realizada pelo casal Paulo Afonso e Glória é considerada uma empresa? (Valor: 0,50) O Sr. Wenceslau Guimarães é considerado empresário? (Valor: 0,75)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A questão tem por pertinência o conceito de empresa e o de empresário no direito brasileiro, à luz do Art. 966, do Código Civil. Espera-se também que o examinando saiba distinguir a sociedade do sócio, que não se confunde com o empresário, titular da empresa e sujeito de direito, bem como identificar a necessidade do profissionalismo e da organização presentes no conceito legal de empresário.\nPelas informações contidas no enunciado (plantação de mandioca com a ajuda dos filhos e dos pais, sem emprego de maquinário na lavoura e cultivo de subsistência) percebe-se que não há organização voltada para a produção de bens para terceiros na atividade exercida pelo casal Paulo Afonso e Glória, nem profissionalismo. Portanto, não se verifica a presença de empresa, com base no seu conceito, derivado do de empresário (Art. 966, caput, do Código Civil).\nSobre a sociedade beneficiadora de mandioca, sem dúvida, trata-se de sociedade empresária, com base no Art. 982, caput, do Código Civil, pois o objeto social e, sobretudo, como ele é explorado pela pessoa jurídica, é uma empresa. Porém, Wenceslau Guimarães não é empresário, porque empresário é aquele que exerce a empresa em nome próprio e mediante responsabilidade ilimitada. O Sr. Wenceslau Guimarães é sócio da sociedade, sendo esta quem exerce a empresa.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A atividade realizada pelo casal Paulo Afonso e Glória é considerada uma empresa? — conforme o gabarito comentado oficial",
+       "pontos": 0.5,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Wenceslau Guimarães é considerado empresário? — conforme o gabarito comentado oficial",
+       "pontos": 0.75,
+       "palavras_chave": []
+      }
+     ]
+    }
+   ]
+  },
+  "penal": {
+   "fonte": "https://oab.fgv.br/arq/513/11012015190523_GABARITO%20JUSTIFICADO%20-%20DIREITO%20PENAL.pdf",
+   "definitivo": false,
+   "observacao": "Padrão de respostas preliminar. A FGV não publicou a distribuição dos pontos deste exame: o espelho usa o valor oficial de cada item e o gabarito comentado.",
+   "propostas": [
+    {
+     "tipo": "peca",
+     "numero_questao": 0,
+     "titulo": "XV Exame — Peça profissional",
+     "enunciado": "Enrico, engenheiro de uma renomada empresa da construção civil, possui um perfil em uma das redes sociais existentes na Internet e o utiliza diariamente para entrar em contato com seus amigos, parentes e colegas de trabalho. Enrico utiliza constantemente as ferramentas da Internet para contatos profissionais e lazer, como o fazem milhares de pessoas no mundo contemporâneo.\nNo dia 19/04/2014, sábado, Enrico comemora aniversário e planeja, para a ocasião, uma reunião à noite com parentes e amigos para festejar a data em uma famosa churrascaria da cidade de Niterói, no estado do Rio de Janeiro. Na manhã de seu aniversário, resolveu, então, enviar o convite por meio da rede social, publicando postagem alusiva à comemoração em seu perfil pessoal, para todos os seus contatos.\nHelena, vizinha e ex-namorada de Enrico, que também possui perfil na referida rede social e está adicionada nos contatos de seu ex, soube, assim, da festa e do motivo da comemoração. Então, de seu computador pessoal, instalado em sua residência, um prédio na praia de Icaraí, em Niterói, publicou na rede social uma mensagem no perfil pessoal de Enrico.\nNaquele momento, Helena, com o intuito de ofender o ex-namorado, publicou o seguinte comentário: “não sei o motivo da comemoração, já que Enrico não passa de um idiota, bêbado, irresponsável e sem vergonha!”, e, com o propósito de prejudicar Enrico perante seus colegas de trabalho e denegrir sua reputação acrescentou, ainda, “ele trabalha todo dia embriagado! No dia 10 do mês passado, ele cambaleava bêbado pelas ruas do Rio, inclusive, estava tão bêbado no horário do expediente que a empresa em que trabalha teve que chamar uma ambulância para socorrê-lo!”.\nImediatamente, Enrico, que estava em seu apartamento e conectado à rede social por meio de seu tablet, recebeu a mensagem e visualizou a publicação com os comentários ofensivos de Helena em seu perfil pessoal.\nEnrico, mortificado, não sabia o que dizer aos amigos, em especial a Carlos, Miguel e Ramirez, que estavam ao seu lado naquele instante. Muito envergonhado, Enrico tentou disfarçar o constrangimento sofrido, mas perdeu todo o seu entusiasmo, e a festa comemorativa deixou de ser realizada. No dia seguinte, Enrico procurou a Delegacia de Polícia Especializada em Repressão aos Crimes de Informática e narrou os fatos à autoridade policial, entregando o conteúdo impresso da mensagem ofensiva e a página da rede social na Internet onde ela poderia ser visualizada. Passados cinco meses da data dos fatos, Enrico procurou seu escritório de advocacia e narrou os fatos acima. Você, na qualidade de advogado de Enrico, deve assisti-lo. Informa-se que a cidade de Niterói, no Estado do Rio de Janeiro, possui Varas Criminais e Juizados Especiais Criminais.\nCom base somente nas informações de que dispõe e nas que podem ser inferidas pelo caso concreto acima, redija a peça cabível, excluindo a possibilidade de impetração de habeas corpus, sustentando, para tanto, as teses jurídicas pertinentes. (Valor: 5,00 pontos) A peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão.",
+     "peca_esperada": "O examinando deve redigir uma queixa-crime (ação penal de iniciativa privada, exclusiva ou propriamente dita), com fundamento no Art.",
+     "gabarito_comentado": "O examinando deve redigir uma queixa-crime (ação penal de iniciativa privada, exclusiva ou propriamente dita), com fundamento no Art. 41 do CPP ou no Art. 100, § 2º, do CP, c/c o Art. 30 do CPP, dirigida ao Juizado Especial Criminal de Niterói.\nOs crimes contra a honra narrados no enunciado são de menor potencial ofensivo (Art. 61 da Lei n.º 9.099/95).\nNão obstante a incidência de causa especial de aumento de pena e do concurso formal, a resposta penal não ultrapassa o patamar de 2 anos.\nAinda em relação à competência, segue o entendimento da 3ª Seção do Superior Tribunal de Justiça, no sentido de que, no caso de crime contra a honra praticado por meio da Internet, em redes sociais, ausentes as hipóteses do Art. 109, IV e V, da CRFB/88, sendo as ofensas de caráter exclusivamente pessoal, e a conduta, dirigida a pessoa determinada e não a uma coletividade, afastam-se as hipóteses do dispositivo constitucional e, via de consequência, a competência da Justiça Federal.\nNo campo do processo penal, como é cediço, o direito de punir pertence ao Estado, que o exerce ordinariamente por meio do Ministério Público. Extraordinariamente, porém, a lei autoriza que o ofendido proponha a ação penal (ação penal privada); nesse caso, o direito de punir não deixa de ser do Estado, que apenas transfere ao particular o exercício do direito de ação, como no caso dos crimes contra a honra (Art. 145, do CP). Nesse sentido, entendese que a queixa-crime deve apresentar as condições para o regular exercício do direito de ação.\nComo petição inicial de uma ação penal, assim como o é a denúncia, deve conter os mesmos requisitos que esta (Art. 41, do CPP). Como principal diferença, destaca-se que, enquanto a denúncia é subscrita por membro do Ministério Público, a queixa-crime será proposta pelo ofendido ou seu representante legal (querelante), patrocinado por advogado, sendo exigida para esse ato processual capacidade postulatória, de tal sorte que, da procuração, devem constar poderes especiais (Art. 44 do CPP).\nO examinando, deveria, assim, redigir a queixa-crime de acordo com o Art. 41 do Código de Processo Penal, observando, necessariamente, os requisitos ali estabelecidos, a saber: “a exposição do fato criminoso, com todas as suas circunstâncias, a qualificação do acusado ou esclarecimentos pelos quais se possa identificá-lo, a classificação do crime e, quando necessário, o rol das testemunhas”.\nQuanto à qualificação, deveria o examinando propor a queixa-crime em face da querelada, Helena.\nEm relação à estrutura, deveria o examinando, ainda, apresentar breve relato dos fatos descritos no enunciado, com exposição dos fatos criminosos (injúria e difamação) e todas as suas circunstâncias (causa de aumento de pena), bem como a tipificação dos delitos, praticados em concurso formal (artigos 139 e 140, c/c o Art. 141, III, n/f Art. 70, todos do CP).\nAo final o examinando deveria formular os seguintes pedidos:\na) a procedência do pedido, com a consequente condenação da querelada nas penas dos artigos 139 e 140 c/c o Art. 141, III, n/f com o Art. 70, todos do CP;\nb) a citação da querelada;\nc) a oitiva das testemunhas arroladas;\nd) a condenação da querelada ao pagamento das custas e demais despesas processuais; e e) a fixação de valor mínimo de indenização, nos termos do artigo 387, IV, do CP.\nO examinando deveria apresentar o rol de testemunhas (indicando as testemunhas Carlos, Miguel e Ramirez) e datar a peça, observado o prazo decadencial de 6 meses para propositura da queixa-crime (Art. 103 do CP, c/c o Art. 38 do CPP), independentemente da conclusão do inquérito policial, se conhecida a autoria e havendo prova da materialidade, como no caso em comento.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "Peça conforme o gabarito comentado oficial (a FGV não publicou a distribuição dos pontos deste exame)",
+       "pontos": 5.0,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 1,
+     "titulo": "XV Exame — Questão 1",
+     "enunciado": "Miguel foi condenado pela prática do crime previsto no Art. 157, § 2º, inciso V, do Código Penal, à pena privativa de liberdade de 05 anos e 04 meses de reclusão e 13 dias-multa. Após cumprir 04 anos da reprimenda penal aplicada, foi publicado, no dia 24/12/2013, um Decreto prevendo que caberia indulto para o condenado à pena privativa de liberdade não superior a 08 anos que tivesse cumprido 1/3 da pena, se primário, ou 1/2, se reincidente, além da inexistência de aplicação de sanção pela prática de falta grave nos 12 meses anteriores ao Decreto. Cinco dias após a publicação do Decreto, mas antes de apreciado seu pedido de indulto, Miguel praticou falta grave, razão pela qual teve seu requerimento indeferido pelo Juiz em atuação junto à Vara de Execução Penal.\nConsiderando apenas as informações contidas na presente hipótese, responda aos itens a seguir.\nQual medida processual, diferente do habeas corpus, deve ser adotada pelo advogado de Miguel e qual seria o seu prazo? (Valor: 0,75) Miguel faz jus ao benefício do indulto? (Valor: 0,50)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A questão tem como objetivo extrair do examinando conhecimento acerca do tema Execução Penal. Conforme o enunciado informa, o Decreto de Indulto previa que apenas impediria o benefício a punição pela prática de falta grave nos 12 meses anteriores à sua publicação. Diante disso, a jurisprudência vem entendendo que a prática de falta grave após a publicação do Decreto, ainda que antes da análise do requerimento do benefício pelo órgão competente, não impede sua concessão, respeitando-se, assim, o princípio da legalidade. Miguel faz jus ao benefício, motivo pelo qual deve o seu advogado interpor Agravo de Execução da decisão do juiz da VEP, sendo o seu prazo de 05 dias, conforme artigos 197 da Lei nº 7.210 c/c 586, CPP e Súmula 700 do STF.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Qual medida processual, diferente do habeas corpus, deve ser adotada pelo advogado de Miguel e qual seria o seu prazo? — conforme o gabarito comentado oficial",
+       "pontos": 0.75,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Miguel faz jus ao benefício do indulto? — conforme o gabarito comentado oficial",
+       "pontos": 0.5,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 2,
+     "titulo": "XV Exame — Questão 2",
+     "enunciado": "Durante inquérito policial que investigava a prática do crime de extorsão mediante sequestro, esgotado o prazo sem o fim das investigações, a autoridade policial encaminhou os autos para o Judiciário, requerendo apenas a renovação do prazo. O magistrado, antes de encaminhar o feito ao Ministério Público, verificando a gravidade em abstrato do crime praticado, decretou a prisão preventiva do investigado.\nConsiderando a narrativa apresentada, responda aos itens a seguir.\nPoderia o magistrado adotar tal medida? Justifique. (Valor: 0,65) A fundamentação apresentada para a decretação da preventiva foi suficiente? Justifique. (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) A questão exigia do candidato conhecimento acerca do tema prisão. Durante muito tempo se controverteu sobre a possibilidade de o magistrado decretar a prisão preventiva de ofício, em especial durante as investigações policiais. A lei 12.403 conferiu novo tratamento ao tema. Na hipótese narrada, o juiz, ainda durante a fase de investigação, sem ação penal em curso, decretou a prisão preventiva do indiciado de ofício, o que não é admitido pelo artigo 311 do Código de Processo Penal, tendo em vista que violaria o princípio da imparcialidade, o princípio da inércia e até mesmo o sistema acusatório.\nB) Ainda que a decretação da prisão preventiva de ofício neste momento fosse admitida, a fundamentação apresentada seria insuficiente, pois a gravidade em abstrato do crime não pode justificar a aplicação de medidas cautelares pessoais. O juiz não fundamentou a prisão preventiva, medida excepcional considerando o princípio da presunção de inocência e o direito à liberdade, com circunstâncias em concreto do caso.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A questão exigia do candidato conhecimento acerca do tema prisão. Durante muito tempo se controverteu sobre a possibilidade de o magistrado decretar a prisão preventiva de ofício, em especial durante as investigações policiais. A lei 12.403 conferiu novo tratamento ao tema. Na hipótese narrada, o juiz, ainda durante a fase de investigação, sem ação penal em curso, decretou a prisão preventiva do indiciado de ofício, o que não é admitido pelo artigo 311 do Código de Processo Penal, tendo em vista que violaria o princípio da imparcialidade, o princípio da inércia e até mesmo o sistema acusatório.",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Ainda que a decretação da prisão preventiva de ofício neste momento fosse admitida, a fundamentação apresentada seria insuficiente, pois a gravidade em abstrato do crime não pode justificar a aplicação de medidas cautelares pessoais. O juiz não fundamentou a prisão preventiva, medida excepcional considerando o princípio da presunção de inocência e o direito à liberdade, com circunstâncias em concreto do caso.",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 3,
+     "titulo": "XV Exame — Questão 3",
+     "enunciado": "A Receita Federal identificou que Raquel possivelmente sonegou Imposto sobre a Renda, causando prejuízo ao erário no valor de R$27.000,00 (vinte e sete mil reais). Foi instaurado, então, procedimento administrativo, não havendo, até o presente momento, lançamento definitivo do crédito tributário. Ao mesmo tempo, a Receita Federal expediu ofício informando tais fatos ao Ministério Público Federal, que, considerando a autonomia das instâncias, ofereceu denúncia em face de Raquel pela prática do crime previsto no Art. 1º, inciso I, da Lei nº 8.137/90.\nAssustada com a ratificação do recebimento da denúncia após a apresentação de resposta à acusação pela Defensoria Pública, Raquel o procura para, na condição de advogado, tomar as medidas cabíveis.\nDiante disso, responda aos itens a seguir.\nQual a medida jurídica a ser adotada de imediato para impedir o prosseguimento da ação penal? (Valor:\n0,60) Qual a principal tese jurídica a ser apresentada? (Valor: 0,65)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) Deve o advogado de Raquel impetrar de imediato habeas corpus visando ao “trancamento” da ação penal, pois o fato ainda não é típico.\nB) A situação narrada representa constrangimento ilegal a Raquel, pois, de acordo com a Súmula Vinculante 24, não se tipifica crime material contra a ordem tributária antes do lançamento definitivo do tributo. Dessa forma, vêm entendendo os Tribunais Superiores que, antes do esgotamento da instância administrativa com lançamento do tributo, não pode ser oferecida denúncia pela prática do crime (Art. 1º, incisos I ao IV, da Lei nº 8.137).",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Deve o advogado de Raquel impetrar de imediato habeas corpus visando ao “trancamento” da ação penal, pois o fato ainda não é típico.",
+       "pontos": 0.6,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) A situação narrada representa constrangimento ilegal a Raquel, pois, de acordo com a Súmula Vinculante 24, não se tipifica crime material contra a ordem tributária antes do lançamento definitivo do tributo. Dessa forma, vêm entendendo os Tribunais Superiores que, antes do esgotamento da instância administrativa com lançamento do tributo, não pode ser oferecida denúncia pela prática do crime (Art. 1º, incisos I ao IV, da Lei nº 8.137).",
+       "pontos": 0.65,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 4,
+     "titulo": "XV Exame — Questão 4",
+     "enunciado": "No dia 06/07/2010, Júlia, nascida em 06/04/1991, aproveitando-se de um momento de distração de Ricardo, subtraiu-lhe a carteira. Após recebimento da denúncia, em 11/08/2011, e regular processamento do feito, Júlia foi condenada a uma pena privativa de liberdade de 01 ano de reclusão, em sentença publicada em 08/10/2014.\nNem o Ministério Público nem a defesa de Júlia interpuseram recurso, tendo o feito transitado em julgado em 22/10/2014.\nSobre esses fatos, responda aos itens a seguir.\nDiante do trânsito em julgado, qual a tese defensiva a ser alegada em favor de Júlia para impedir o cumprimento da pena? (Valor: 0,75) Quais as consequências do acolhimento da tese defensiva? (Valor: 0,50)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) A questão exige do candidato conhecimento acerca do tema prescrição. O enunciado deixa claro a data de nascimento de Julia, demonstrando que esta era menor de 21 anos na data dos fatos. Entre o recebimento da denúncia e a data da publicação da sentença condenatória foram ultrapassados mais de 03 anos. A pena privativa de liberdade definitiva aplicada para Julia foi de 01 ano, que, na forma do artigo 109, V, do Código Penal, prescreve em 04 anos. Ocorre que, como Julia era menor de 21 anos na data dos fatos, o prazo prescricional deverá ser contado pela metade, conforme prevê o artigo 115 do Código Penal.\nB) Ultrapassado o prazo prescricional de 02 anos entre os marcos interruptivos da prescrição, deverá ser reconhecida a extinção da punibilidade de Julia pela prescrição da pretensão punitiva retroativa, na forma do artigo 107, IV, do Código Penal. Cabe destacar que como a prescrição a ser reconhecida foi da pretensão punitiva, a ação penal e até mesmo a condenação com trânsito em julgado não produzirá qualquer efeito para Julia, não servindo para configurar reincidência, maus antecedentes ou funcionar como título executivo no juízo cível.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A questão exige do candidato conhecimento acerca do tema prescrição. O enunciado deixa claro a data de nascimento de Julia, demonstrando que esta era menor de 21 anos na data dos fatos. Entre o recebimento da denúncia e a data da publicação da sentença condenatória foram ultrapassados mais de 03 anos. A pena privativa de liberdade definitiva aplicada para Julia foi de 01 ano, que, na forma do artigo 109, V, do Código Penal, prescreve em 04 anos. Ocorre que, como Julia era menor de 21 anos na data dos fatos, o prazo prescricional deverá ser contado pela metade, conforme prevê o artigo 115 do Código Penal.",
+       "pontos": 0.75,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Ultrapassado o prazo prescricional de 02 anos entre os marcos interruptivos da prescrição, deverá ser reconhecida a extinção da punibilidade de Julia pela prescrição da pretensão punitiva retroativa, na forma do artigo 107, IV, do Código Penal. Cabe destacar que como a prescrição a ser reconhecida foi da pretensão punitiva, a ação penal e até mesmo a condenação com trânsito em julgado não produzirá qualquer efeito para Julia, não servindo para configurar reincidência, maus antecedentes ou funcionar como título executivo no juízo cível.",
+       "pontos": 0.5,
+       "palavras_chave": []
+      }
+     ]
+    }
+   ]
+  },
+  "tributario": {
+   "fonte": "https://oab.fgv.br/arq/513/11012015190539_GABARITO%20JUSTIFICADO%20-%20DIREITO%20TRIBUT%c3%81RIO.pdf",
+   "definitivo": false,
+   "observacao": "Padrão de respostas preliminar. A FGV não publicou a distribuição dos pontos deste exame: o espelho usa o valor oficial de cada item e o gabarito comentado.",
+   "propostas": [
+    {
+     "tipo": "peca",
+     "numero_questao": 0,
+     "titulo": "XV Exame — Peça profissional",
+     "enunciado": "Em 2003, João ingressou como sócio da sociedade D Ltda. Como já trabalhava em outro local, João preferiu não participar da administração da sociedade. Em janeiro de 2012, o Município X, ao verificar que a D Ltda. deixou de pagar o IPTU lançado no ano de 2004, referente ao imóvel próprio em que tem sede, inscreveu a sociedade em dívida ativa e ajuizou execução fiscal em face desta, visando à cobrança do IPTU e dos acréscimos legais cabíveis.\nApós a citação da pessoa jurídica, que não apresentou defesa e não garantiu a execução, a Fazenda Municipal solicitou a inclusão de João no polo passivo da execução fiscal, em razão de sua participação societária na executada, o que foi deferido pelo Juiz.\nJoão, citado em fevereiro de 2012, procura um advogado e explica que passa por grave situação financeira e que não poderá garantir a execução, além de não possuir qualquer bem passível de penhora. Ao analisar a documentação trazida por João, o advogado verifica que há prova documental inequívoca de seu direito.\nAssim, como advogado de João, elabore a peça adequada à defesa de seu cliente nos próprios autos da execução fiscal. (Valor: 5.00) A peça deve abranger todos os fundamentos de Direito que possam ser utilizados para dar respaldo à pretensão.",
+     "peca_esperada": "João deverá oferecer exceção de pré-executividade, peça que não exige a garantia do juízo e que é cabível nos casos em que: (i) não é preciso dilação probatória, ou seja, todos os seus argumentos podem ser demonstrados de plano;",
+     "gabarito_comentado": "João deverá oferecer exceção de pré-executividade, peça que não exige a garantia do juízo e que é cabível nos casos em que:\n(i) não é preciso dilação probatória, ou seja, todos os seus argumentos podem ser demonstrados de plano; e (ii) alega-se matéria relativa às condições da ação e aos pressupostos processuais, conhecíveis de ofício, como na hipótese (prescrição e ilegitimidade passiva).\nA peça envolverá conhecimentos sobre responsabilidade tributária, especificamente no que se refere ao disposto no Art. 135, do CTN, e de prescrição tributária.\nO Art. 135 do CTN dispõe que “são pessoalmente responsáveis pelos créditos correspondentes a obrigações tributárias resultantes de atos praticados com excesso de poderes ou infração a lei, contratos e estatutos”. Do caput do dispositivo, é possível concluir que o mero inadimplemento tributário não gera responsabilidade tributária. Nesse sentido é a Súmula 430 do STJ. Além disso, os incisos do artigo não elencam o sócio como responsável tributário. Sendo assim, para que o sócio seja responsabilizado, é necessário que ele pratique atos de direção ou gerência (inciso III do dispositivo), o que não é o caso, pois se trata de mero sócio cotista, sem poderes de administração/gestão da sociedade, o que afastaria a incidência do Art. 135, do CTN.\nNo que tange à responsabilidade tributária, deve o candidato ressaltar ainda que, como o nome de João não consta da Certidão de Dívida Ativa (CDA), cabe à Fazenda demonstrar que o responsável agiu com excesso de poderes ou cometeu infração à lei, contratos e estatutos, o que não aconteceu na hipótese narrada.\nAdemais, deve o candidato destacar que o crédito tributário está prescrito, tendo em vista que o ajuizamento da execução fiscal e o despacho que determinou a citação ocorreram em 2012, ou seja, mais de cinco anos contados da constituição definitiva do crédito tributário que, por sua vez, ocorreu em 2004. Sendo assim, conforme previsto no Art. 174 do CTN, ocorreu a prescrição.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "Peça conforme o gabarito comentado oficial (a FGV não publicou a distribuição dos pontos deste exame)",
+       "pontos": 5.0,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 1,
+     "titulo": "XV Exame — Questão 1",
+     "enunciado": "Determinado Estado da Federação brasileira publicou, em 19/12/2013, a Lei Estadual nº 5.678, a qual introduziu algumas alterações na Lei Estadual nº 1.234, que dispõe sobre a cobrança do imposto sobre transmissão causa mortis e doação – ITCMD no âmbito daquele Estado. A nova Lei Estadual nº 5.678 passou a vigorar na data da sua publicação, conforme expressamente previsto em um dos seus artigos. Dentre as alterações introduzidas pelo novo diploma legal, houve (i) o aumento da alíquota do imposto; e (ii) a redução da penalidade incidente para o caso de atraso no pagamento.\nJoão, dono de vários veículos, doou um veículo a Pedro em 02/12/2013, mas, na qualidade de contribuinte, deixou de efetuar o pagamento do imposto no prazo legal, que venceu em 17/12/2013, antes do advento da Lei Estadual nº 5.678. Posteriormente, em 03/01/2014, João doou outro veículo a Tiago.\nTendo em vista o exposto, responda aos itens a seguir.\nJoão faz jus à penalidade reduzida, introduzida pela Lei Estadual nº 5.678, para o pagamento do crédito tributário inadimplido incidente sobre a doação efetuada a Pedro? (Valor: 0,60) Na doação efetuada a Tiago, incide a alíquota do imposto majorada pela Lei Estadual nº 5.678? (Valor: 0,65)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) João faz jus à penalidade reduzida introduzida pela Lei Estadual nº 5678, mesmo considerando que o prazo de pagamento do imposto devido pela doação a Pedro venceu antes da publicação da referida Lei. Isso porque, de acordo com o Art. 106, inciso II, do Código Tributário Nacional, que trata da retroatividade benigna, a lei tributária aplica-se a ato ou fato pretérito quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.\nB) Na doação efetuada a Tiago, não incide a alíquota do imposto majorada pela Lei Estadual nº 5678. De acordo com o Art. 150, inciso III, da Constituição da República, é vedada a cobrança do tributo com a alíquota majorada:\n(i) no mesmo exercício financeiro em que haja sido publicada a lei que o aumentou (alínea b); (ii) antes de decorridos 90 (noventa) dias da data em que haja sido publicada a lei que o aumentou.\nNo caso, embora a Lei nº 5678 tenha sido publicada no exercício anterior àquele em que ocorreu o fato gerador (“doação”), em observância à anterioridade prevista no Art. 150, inciso III, alínea b, da Constituição da República, entre a data da publicação e a realização do fato gerador não transcorreram os 90 (noventa) dias previstos no Art.\n150, inciso III, alínea c, da Constituição da República. Dessa forma, em razão da necessidade de observância do referido dispositivo, a alíquota do imposto, majorada pela Lei Estadual nº 5.678, somente incidirá sobre fatos geradores ocorridos 90 (noventa) dias após a data da sua publicação.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) João faz jus à penalidade reduzida introduzida pela Lei Estadual nº 5678, mesmo considerando que o prazo de pagamento do imposto devido pela doação a Pedro venceu antes da publicação da referida Lei. Isso porque, de acordo com o Art. 106, inciso II, do Código Tributário Nacional, que trata da retroatividade benigna, a lei tributária aplica-se a ato ou fato pretérito quando lhe comine penalidade menos severa que a prevista na lei vigente ao tempo da sua prática.",
+       "pontos": 0.6,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Na doação efetuada a Tiago, não incide a alíquota do imposto majorada pela Lei Estadual nº 5678. De acordo com o Art. 150, inciso III, da Constituição da República, é vedada a cobrança do tributo com a alíquota majorada:\n(i) no mesmo exercício financeiro em que haja sido publicada a lei que o aumentou (alínea b); (ii) antes de decorridos 90 (noventa) dias da data em que haja sido publicada a lei que o aumentou.\nNo caso, embora a Lei nº 5678 tenha sido publicada no exercício anterior àquele em que ocorreu o fato gerador (“doação”), em observância à anterioridade prevista no Art. 150, inciso III, alínea b, da Constituição da República, entre a data da publicação e a realização do fato gerador não transcorreram os 90 (noventa) dias previstos no Art.\n150, inciso III, alínea c, da Constituição da República. Dessa forma, em razão da necessidade de observância do referido dispositivo, a alíquota do imposto, majorada pela Lei Estadual nº 5.678, somente incidirá sobre fatos geradores ocorridos 90 (noventa) dias após a data da sua publicação.",
+       "pontos": 0.65,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 2,
+     "titulo": "XV Exame — Questão 2",
+     "enunciado": "Em 2001, Caio Silva comprou um imóvel de Tício Santos. Em 2002, a Fazenda Nacional inscreveu em dívida ativa créditos decorrentes do Imposto sobre a Renda da Pessoa Física – IRPF, que em 2000 haviam sido objeto de constituição definitiva contra Tício. Em 2007, a Fazenda Nacional ajuizou execução fiscal visando à cobrança dos créditos de IRPF.\nApós Tício ser citado sem garantir o Juízo, a Fazenda Nacional requereu a penhora do imóvel vendido a Caio, visto que a alienação foi realizada quando o fato gerador do IRPF já tinha ocorrido, o que a tornaria, segundo a Fazenda Nacional, fraudulenta.\nEstá correto o entendimento da Fazenda Nacional de que a alienação foi fraudulenta? (Valor: 0,65) Qual o argumento que Tício, contribuinte do IRPF, poderia alegar em sua defesa, em eventual oposição de embargos à execução? (Valor: 0,60)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A questão aborda dois temas importantes do direito tributário: as garantias e os privilégios do crédito tributário e a prescrição deste.\nA) Na hipótese analisada, a alienação do imóvel ocorreu antes da inscrição em dívida ativa. Sendo assim, tendo em vista o disposto no Art. 185, do CTN (“Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu começo, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa”), não há de se falar em presunção de fraude. Portanto, o entendimento da Fazenda Nacional não está correto: a alienação não foi fraudulenta.\nB) Tício poderá alegar que os créditos cobrados na execução fiscal foram alcançados pela prescrição. Isso porque, conforme destacado no enunciado, os créditos foram constituídos em 2000. Sendo assim, a Fazenda teria até o ano de 2005, conforme previsto no Art. 174, do CTN, para cobrar os créditos tributários. No entanto, a execução fiscal somente foi ajuizada em 2007, quando os créditos já estavam prescritos.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) Na hipótese analisada, a alienação do imóvel ocorreu antes da inscrição em dívida ativa. Sendo assim, tendo em vista o disposto no Art. 185, do CTN (“Presume-se fraudulenta a alienação ou oneração de bens ou rendas, ou seu começo, por sujeito passivo em débito para com a Fazenda Pública, por crédito tributário regularmente inscrito como dívida ativa”), não há de se falar em presunção de fraude. Portanto, o entendimento da Fazenda Nacional não está correto: a alienação não foi fraudulenta.",
+       "pontos": 0.65,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Tício poderá alegar que os créditos cobrados na execução fiscal foram alcançados pela prescrição. Isso porque, conforme destacado no enunciado, os créditos foram constituídos em 2000. Sendo assim, a Fazenda teria até o ano de 2005, conforme previsto no Art. 174, do CTN, para cobrar os créditos tributários. No entanto, a execução fiscal somente foi ajuizada em 2007, quando os créditos já estavam prescritos.",
+       "pontos": 0.6,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 3,
+     "titulo": "XV Exame — Questão 3",
+     "enunciado": "O Município Z ajuizou execução fiscal em face da pessoa jurídica X para cobrança de valores de Imposto sobre Prestação de Serviços (ISS), referentes ao ano-calendário 2013, recolhidos a menor. Verificando a improcedência de referida cobrança, o contribuinte apresenta embargos à execução, nos quais se insurge contra a pretensão da Fazenda e requer que lhe seja garantida a obtenção de certidão negativa de débitos. Em garantia da execução, o contribuinte realiza o depósito do montante integral do tributo cobrado. Os embargos à execução são julgados procedentes em primeira instância e, em face da sentença, a Fazenda interpõe apelação, que aguarda julgamento pelo Tribunal.\nDiante do caso apresentado, responda, fundamentadamente, aos itens a seguir.\nO contribuinte tem direito à certidão negativa de débitos (ou à certidão positiva com efeitos de negativa) antes da sentença de primeira instância que lhe foi favorável? (Valor: 0,80) O contribuinte, durante o curso da apelação interposta pela Fazenda, tem direito à mesma certidão? (Valor: 0,45)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) A certidão positiva com efeitos de negativa é cabível por força do depósito integral do montante exigido pela Fazenda na Execução Fiscal. Já a certidão negativa não é cabível, uma vez que o crédito tributário já está constituído. Isso é fruto da conjugação dos artigos 205 e 206, do Código Tributário Nacional (CTN), combinados com o Art. 151, inciso II, do mesmo Código.\nB) Como o fundamento do direito do contribuinte à certidão positiva com efeitos de negativa é o depósito do montante integral do débito discutido (que não é alterado pela superveniente interposição da apelação por parte da Fazenda), o contribuinte continua tendo direito à certidão em questão.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A certidão positiva com efeitos de negativa é cabível por força do depósito integral do montante exigido pela Fazenda na Execução Fiscal. Já a certidão negativa não é cabível, uma vez que o crédito tributário já está constituído. Isso é fruto da conjugação dos artigos 205 e 206, do Código Tributário Nacional (CTN), combinados com o Art. 151, inciso II, do mesmo Código.",
+       "pontos": 0.8,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Como o fundamento do direito do contribuinte à certidão positiva com efeitos de negativa é o depósito do montante integral do débito discutido (que não é alterado pela superveniente interposição da apelação por parte da Fazenda), o contribuinte continua tendo direito à certidão em questão.",
+       "pontos": 0.45,
+       "palavras_chave": []
+      }
+     ]
+    },
+    {
+     "tipo": "discursiva",
+     "numero_questao": 4,
+     "titulo": "XV Exame — Questão 4",
+     "enunciado": "Joana é proprietária de um apartamento localizado no Município X. Em 05 de janeiro de 2014, o Município X enviou a Joana o carnê do IPTU referente ao ano de 2014. A data limite para pagamento ocorreu em 31 de janeiro. Como Joana não realizou o pagamento e não apresentou impugnação, em 10 de março de 2014 o Município X inscreveu o crédito em dívida ativa. Em 30 de abril de 2014, o Município X ajuizou execução fiscal cobrando o IPTU. Joana ofereceu, para garantir o juízo, o próprio imóvel, sendo a garantia aceita pelo Município X.\nSobre a hipótese descrita, responda aos itens a seguir.\nQuando ocorreu a constituição do crédito tributário, considerando-se a jurisprudência do STJ? Justifique.\n(Valor: 0,75) Joana pode substituir a penhora feita por depósito em dinheiro? Justifique. (Valor: 0,50)",
+     "peca_esperada": null,
+     "gabarito_comentado": "A) A constituição do crédito ocorreu com a remessa do carnê do IPTU, em 05 de janeiro de 2014. Nesse sentido, é o entendimento do Superior Tribunal de Justiça, conforme Súmula nº 397.\nB) Sim. Em qualquer fase do processo, será deferida pelo juiz a substituição, pelo executado, da penhora por depósito em dinheiro, conforme previsão do Art. 15, inciso I, da Lei nº 6.830, de 1980.",
+     "distribuicao_pontos": "A FGV não publicou a distribuição dos pontos neste exame.",
+     "espelho": [
+      {
+       "item": "A) A constituição do crédito ocorreu com a remessa do carnê do IPTU, em 05 de janeiro de 2014. Nesse sentido, é o entendimento do Superior Tribunal de Justiça, conforme Súmula nº 397.",
+       "pontos": 0.75,
+       "palavras_chave": []
+      },
+      {
+       "item": "B) Sim. Em qualquer fase do processo, será deferida pelo juiz a substituição, pelo executado, da penhora por depósito em dinheiro, conforme previsão do Art. 15, inciso I, da Lei nº 6.830, de 1980.",
+       "pontos": 0.5,
+       "palavras_chave": []
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
