@@ -6,6 +6,8 @@ GET  /{exame}                   questões completas de um exame (com macetes)
 GET  /estatisticas/topicos      tópicos que mais caem, por disciplina
 GET  /estatisticas/dificeis     questões com maior taxa de erro
 POST /importar                  importa texto de prova + gabarito (admin/professor)
+POST /importar-oficial          importa um exame lido do caderno Tipo 1 + gabarito oficiais da FGV (admin)
+POST /reclassificar-seed        tira do catálogo de provas as questões do seed (escritas no estilo FGV)
 POST /gerar-macetes/{questao_id} gera/regenera macete e dicas de eliminação via IA (admin)
 POST /gerar-macetes-lote        gera macetes para questões sem macete (admin, background)
 """
@@ -51,10 +53,10 @@ async def listar_provas(usuario=Depends(get_usuario_atual)):
     pool = await _pool()
     rows = await pool.fetch("""
         SELECT p.exame, p.numero, p.ano, p.semestre, p.aplicada_em,
-               p.total_questoes, p.taxa_aprovacao, p.importada,
+               p.total_questoes, p.taxa_aprovacao, p.importada, p.observacoes,
                COUNT(q.id) AS questoes_importadas
         FROM provas_antigas p
-        LEFT JOIN oab_questoes q ON q.exame = p.exame AND q.ativo
+        LEFT JOIN oab_questoes q ON q.exame = p.exame AND q.ativo AND q.fonte = 'fgv'
         GROUP BY p.id
         ORDER BY p.numero DESC
     """)
@@ -121,8 +123,8 @@ async def questoes_mais_dificeis(limite: int = 20, usuario=Depends(get_usuario_a
 async def questoes_prova(exame_slug: str, usuario=Depends(get_usuario_atual)):
     """Retorna todas as questões de um exame específico com macetes."""
     pool = await _pool()
-    # Normaliza slug → nome (ex.: "xlii-exame" → busca ILIKE)
-    exame_nome = exame_slug.upper().replace("-", " ")
+    # Normaliza slug → nome (ex.: "xlii-exame" → "XLII EXAME"); igualdade exata, senão "XX" casaria com "XXX"
+    exame_nome = exame_slug.upper().replace("-", " ").strip()
     rows = await pool.fetch("""
         SELECT q.id, q.numero_questao, q.disciplina_id, d.nome AS disciplina,
                q.topico, q.enunciado,
@@ -135,13 +137,13 @@ async def questoes_prova(exame_slug: str, usuario=Depends(get_usuario_atual)):
                     ELSE NULL END AS taxa_acerto
         FROM oab_questoes q
         JOIN oab_disciplinas d ON d.id = q.disciplina_id
-        WHERE q.exame ILIKE $1 AND q.ativo
+        WHERE UPPER(q.exame) = $1 AND q.ativo AND q.fonte = 'fgv'
         ORDER BY q.numero_questao NULLS LAST, q.created_at
-    """, f"%{exame_nome}%")
+    """, exame_nome)
     if not rows:
         raise HTTPException(404, f"Nenhuma questão encontrada para o exame '{exame_slug}'")
     prova_info = await pool.fetchrow(
-        "SELECT * FROM provas_antigas WHERE exame ILIKE $1", f"%{exame_nome}%"
+        "SELECT * FROM provas_antigas WHERE UPPER(exame) = $1", exame_nome
     )
     return {
         "prova": dict(prova_info) if prova_info else {"exame": exame_nome},
@@ -215,32 +217,141 @@ async def importar_prova(req: ProvaImportReq, bg: BackgroundTasks, usuario=Depen
             erros += 1
 
     # Atualiza frequência de tópicos em background
-    bg.add_task(_atualizar_frequencia, pool, req.exame)
+    bg.add_task(_recalcular_frequencia, pool)
     # Gera macetes em background para questões sem macete
     bg.add_task(_gerar_macetes_lote_bg, pool, req.exame)
 
     return {"ok": True, "importadas": importadas, "erros": erros, "exame": req.exame}
 
 
-async def _atualizar_frequencia(pool, exame: str):
-    """Recalcula tabela oab_topicos_frequencia após importação."""
+async def _recalcular_frequencia(pool):
+    """Refaz oab_topicos_frequencia só com questões oficiais (fonte fgv)."""
     try:
-        rows = await pool.fetch("""
-            SELECT disciplina_id, topico, COUNT(*) AS cnt, MAX(exame) AS ultimo
-            FROM oab_questoes
-            WHERE topico IS NOT NULL AND fonte = 'fgv' AND ativo
-            GROUP BY disciplina_id, topico
-        """)
-        for r in rows:
-            await pool.execute("""
+        async with pool.acquire() as con, con.transaction():
+            await con.execute("DELETE FROM oab_topicos_frequencia")
+            await con.execute("""
                 INSERT INTO oab_topicos_frequencia (disciplina_id, topico, total_aparicoes, ultimo_exame)
-                VALUES ($1, $2, $3, $4)
-                ON CONFLICT (disciplina_id, topico) DO UPDATE SET
-                    total_aparicoes = EXCLUDED.total_aparicoes,
-                    ultimo_exame = EXCLUDED.ultimo_exame
-            """, r["disciplina_id"], r["topico"], r["cnt"], r["ultimo"])
+                SELECT q.disciplina_id, q.topico, COUNT(*),
+                       (ARRAY_AGG(q.exame ORDER BY p.numero DESC NULLS LAST))[1]
+                FROM oab_questoes q
+                LEFT JOIN provas_antigas p ON p.exame = q.exame
+                WHERE q.topico IS NOT NULL AND q.fonte = 'fgv' AND q.ativo
+                GROUP BY q.disciplina_id, q.topico
+            """)
     except Exception as exc:
-        logger.error("Erro ao atualizar frequência: %s", exc)
+        logger.error("Erro ao recalcular frequência de tópicos: %s", exc)
+
+
+# ─── Importação dos cadernos oficiais da FGV ───────────────────────────────
+
+EXPLICACAO_PENDENTE = "Gabarito oficial FGV: letra {g}. Comentário em preparação."
+
+
+class QuestaoOficial(BaseModel):
+    numero: int = Field(ge=1, le=80)
+    gabarito: str = Field(pattern="^[A-D]$")
+    enunciado: str = Field(min_length=40, max_length=12000)
+    a: str = Field(min_length=1, max_length=3000)
+    b: str = Field(min_length=1, max_length=3000)
+    c: str = Field(min_length=1, max_length=3000)
+    d: str = Field(min_length=1, max_length=3000)
+
+
+class ProvaOficialReq(BaseModel):
+    exame: str = Field(pattern=r"^[IVXL]+ Exame$")
+    numero: int = Field(ge=1, le=99)
+    aplicada_em: date_type
+    gabarito_definitivo: bool
+    fonte_caderno: str = Field(pattern=r"^https?://oab\.fgv\.br/")
+    fonte_gabarito: str = Field(pattern=r"^https?://oab\.fgv\.br/")
+    anuladas: list[int] = []
+    questoes: list[QuestaoOficial] = Field(min_length=1, max_length=80)
+
+
+async def _classificar(pool, questoes: list[QuestaoOficial]) -> dict[int, tuple[int, str]]:
+    """Gemini aponta a disciplina (id da tabela) e o tópico de cada questão. Lotes de 20."""
+    discs = await pool.fetch("SELECT id, nome FROM oab_disciplinas ORDER BY id")
+    validos = {r["id"] for r in discs}
+    lista = "\n".join(f"{r['id']}: {r['nome']}" for r in discs)
+    system = (
+        "Você classifica questões da 1ª fase do Exame de Ordem (OAB/FGV) por disciplina e tópico. "
+        "Responda SOMENTE com JSON válido."
+    )
+    saida: dict[int, tuple[int, str]] = {}
+    for i in range(0, len(questoes), 20):
+        lote = questoes[i:i + 20]
+        corpo = "\n\n".join(
+            f"[{q.numero}] {q.enunciado[:700]}\n(A) {q.a[:160]}\n(B) {q.b[:160]}\n(C) {q.c[:160]}\n(D) {q.d[:160]}"
+            for q in lote
+        )
+        prompt = (
+            f"Disciplinas (id: nome):\n{lista}\n\nQuestões:\n{corpo}\n\n"
+            'Devolva {"itens": [{"n": <número da questão>, "d": <id da disciplina>, '
+            '"t": "<tópico curto, 2 a 5 palavras>"}]} com um item por questão. '
+            "Use o id da disciplina mais próxima da lista."
+        )
+        for tentativa in range(3):
+            try:
+                data = json.loads(await _gemini_generate(prompt, system, max_tokens=3000, json_mode=True))
+                for it in data.get("itens", []):
+                    n, d = int(it.get("n", 0)), int(it.get("d", 0))
+                    if d in validos and any(q.numero == n for q in lote):
+                        saida[n] = (d, str(it.get("t") or "").strip()[:80] or None)
+                if all(q.numero in saida for q in lote):
+                    break
+            except Exception as exc:
+                logger.warning("Classificação falhou (tentativa %s): %s", tentativa + 1, exc)
+            await asyncio.sleep(2)
+    return saida
+
+
+@router.post("/importar-oficial")
+async def importar_prova_oficial(req: ProvaOficialReq, bg: BackgroundTasks, usuario=Depends(_exigir_admin)):
+    """Importa um exame lido do caderno Tipo 1 + gabarito publicados pela FGV.
+    A IA só classifica disciplina/tópico; enunciado, alternativas e gabarito são os oficiais."""
+    import hashlib
+    pool = await _pool()
+    classes = await _classificar(pool, req.questoes)
+    faltam = [q.numero for q in req.questoes if q.numero not in classes]
+    if faltam:
+        raise HTTPException(503, f"A IA não classificou as questões {faltam}. Tente de novo.")
+
+    obs = (
+        f"Fonte oficial FGV — caderno Tipo 1: {req.fonte_caderno} | gabarito: {req.fonte_gabarito}. "
+        + ("Gabarito definitivo." if req.gabarito_definitivo else
+           "A FGV publicou só o gabarito preliminar neste exame; anulações posteriores podem não constar.")
+        + (f" Questões anuladas (fora do banco): {', '.join(map(str, req.anuladas))}." if req.anuladas else "")
+    )
+    async with pool.acquire() as con, con.transaction():
+        await con.execute("""
+            INSERT INTO provas_antigas (exame, numero, ano, semestre, aplicada_em,
+                                        total_questoes, taxa_aprovacao, observacoes, importada)
+            VALUES ($1, $2, $3, $4, $5, $6, NULL, $7, true)
+            ON CONFLICT (exame) DO UPDATE SET
+                numero = EXCLUDED.numero, ano = EXCLUDED.ano, semestre = EXCLUDED.semestre,
+                aplicada_em = EXCLUDED.aplicada_em, total_questoes = EXCLUDED.total_questoes,
+                taxa_aprovacao = NULL, observacoes = EXCLUDED.observacoes, importada = true
+        """, req.exame, req.numero, req.aplicada_em.year, 1 if req.aplicada_em.month <= 6 else 2,
+             req.aplicada_em, len(req.questoes), obs)
+        for q in req.questoes:
+            disc, topico = classes[q.numero]
+            h = hashlib.md5(q.enunciado.strip()[:200].encode()).hexdigest()
+            await con.execute("""
+                INSERT INTO oab_questoes
+                    (disciplina_id, topico, fonte, exame, dificuldade,
+                     enunciado, alternativa_a, alternativa_b, alternativa_c, alternativa_d,
+                     gabarito, explicacao, numero_questao, hash_enunciado)
+                VALUES ($1,$2,'fgv',$3,'medio',$4,$5,$6,$7,$8,$9,$10,$11,$12)
+                ON CONFLICT (hash_enunciado) DO UPDATE SET
+                    disciplina_id = EXCLUDED.disciplina_id, topico = EXCLUDED.topico,
+                    fonte = 'fgv', exame = EXCLUDED.exame, numero_questao = EXCLUDED.numero_questao,
+                    gabarito = EXCLUDED.gabarito, enunciado = EXCLUDED.enunciado,
+                    alternativa_a = EXCLUDED.alternativa_a, alternativa_b = EXCLUDED.alternativa_b,
+                    alternativa_c = EXCLUDED.alternativa_c, alternativa_d = EXCLUDED.alternativa_d
+            """, disc, topico, req.exame, q.enunciado.strip(), q.a, q.b, q.c, q.d,
+                 q.gabarito, EXPLICACAO_PENDENTE.format(g=q.gabarito), q.numero, h)
+    bg.add_task(_recalcular_frequencia, pool)
+    return {"ok": True, "exame": req.exame, "questoes": len(req.questoes), "anuladas": req.anuladas}
 
 
 # ─── Macetes / Dicas ────────────────────────────────────────────────────────
@@ -257,111 +368,93 @@ async def gerar_macete(questao_id: str, usuario=Depends(_exigir_admin)):
     )
     if not q:
         raise HTTPException(404, "Questão não encontrada")
-    macete, dicas = await _gerar_macete_ia(q)
+    macete, dicas, explicacao = await _gerar_macete_ia(q)
+    if not macete:
+        raise HTTPException(503, "A IA não conseguiu gerar agora. Tente de novo em instantes.")
     await pool.execute(
-        "UPDATE oab_questoes SET macete = $1, dicas_eliminacao = $2::jsonb WHERE id = $3",
-        macete, json.dumps(dicas), q["id"],
+        """UPDATE oab_questoes SET macete = $1, dicas_eliminacao = $2::jsonb,
+                  explicacao = COALESCE($3, explicacao) WHERE id = $4""",
+        macete, json.dumps(dicas), explicacao, q["id"],
     )
     return {"ok": True, "macete": macete, "dicas_eliminacao": dicas}
 
 
 @router.post("/gerar-macetes-lote")
-async def gerar_macetes_lote(bg: BackgroundTasks, usuario=Depends(_exigir_admin)):
-    """Dispara geração de macetes para todas as questões sem macete (background)."""
+async def gerar_macetes_lote(bg: BackgroundTasks, limite: int = 50, usuario=Depends(_exigir_admin)):
+    """Dispara geração de macetes para questões sem macete (background, até `limite` por chamada)."""
     pool = await _pool()
     total = await pool.fetchval(
         "SELECT COUNT(*) FROM oab_questoes WHERE macete IS NULL AND ativo"
     )
-    bg.add_task(_gerar_macetes_lote_bg, pool, None)
+    bg.add_task(_gerar_macetes_lote_bg, pool, None, max(1, min(limite, 500)))
     return {"ok": True, "questoes_pendentes": total, "status": "processando_em_background"}
 
 
-async def _gerar_macetes_lote_bg(pool, exame: Optional[str] = None):
-    """Background: gera macetes para questões sem macete (máx 50 por execução)."""
-    cond = "AND exame = $1" if exame else ""
+async def _gerar_macetes_lote_bg(pool, exame: Optional[str] = None, limite: int = 50):
+    """Background: gera macetes (e o comentário, se ainda pendente) para questões sem macete."""
+    cond = "AND exame = $2" if exame else ""
     args = [exame] if exame else []
     rows = await pool.fetch(f"""
         SELECT id, enunciado, alternativa_a, alternativa_b, alternativa_c, alternativa_d,
                gabarito, explicacao, topico, disciplina_id
         FROM oab_questoes
         WHERE macete IS NULL AND ativo {cond}
-        LIMIT 50
-    """, *args)
+        ORDER BY (fonte = 'fgv') DESC, created_at
+        LIMIT $1
+    """, limite, *args)
     for q in rows:
         try:
-            macete, dicas = await _gerar_macete_ia(q)
+            macete, dicas, explicacao = await _gerar_macete_ia(q)
+            if not macete:
+                continue
             await pool.execute(
-                "UPDATE oab_questoes SET macete = $1, dicas_eliminacao = $2::jsonb WHERE id = $3",
-                macete, json.dumps(dicas), q["id"],
+                """UPDATE oab_questoes SET macete = $1, dicas_eliminacao = $2::jsonb,
+                          explicacao = COALESCE($3, explicacao) WHERE id = $4""",
+                macete, json.dumps(dicas), explicacao, q["id"],
             )
             await asyncio.sleep(0.5)  # evita rate-limit do Gemini
         except Exception as exc:
             logger.warning("Macete falhou para %s: %s", q["id"], exc)
 
 
-@router.post("/seed-fgv")
-async def seed_provas_fgv(usuario=Depends(_exigir_admin)):
-    """Importa/atualiza questões das provas FGV do arquivo de seed interno (admin)."""
+@router.post("/reclassificar-seed")
+async def reclassificar_seed(usuario=Depends(_exigir_admin)):
+    """As questões do seed interno foram escritas no estilo FGV, não copiadas dos cadernos:
+    deixam de constar como prova oficial e passam a 'inedita', sem exame vinculado."""
     import hashlib
-    from datetime import date as _date
     from app.seeds.provas_fgv import PROVAS
     pool = await _pool()
-    total_provas = 0
-    total_questoes = 0
-    for prova in PROVAS:
-        aplicada_raw = prova.get("aplicada_em")
-        if isinstance(aplicada_raw, str):
-            from datetime import datetime as _dt
-            aplicada = _dt.strptime(aplicada_raw, "%Y-%m-%d").date()
-        else:
-            aplicada = aplicada_raw
-        await pool.execute("""
-            INSERT INTO provas_antigas (exame, numero, ano, semestre, aplicada_em,
-                                        total_questoes, taxa_aprovacao, importada)
-            VALUES ($1, $2, $3, $4, $5, $6, $7, true)
-            ON CONFLICT (exame) DO UPDATE SET
-                importada = true, taxa_aprovacao = EXCLUDED.taxa_aprovacao,
-                total_questoes = EXCLUDED.total_questoes
-        """, prova["exame"], prova["numero"], prova["ano"], prova["semestre"],
-             aplicada, len(prova["questoes"]), prova.get("taxa_aprovacao"))
-        for q in prova["questoes"]:
-            h = hashlib.md5(q["enunciado"].strip()[:200].encode()).hexdigest()
-            await pool.execute("""
-                INSERT INTO oab_questoes
-                    (disciplina_id, topico, fonte, exame, dificuldade,
-                     enunciado, alternativa_a, alternativa_b, alternativa_c, alternativa_d,
-                     gabarito, explicacao, fundamento, numero_questao, hash_enunciado)
-                VALUES ($1,$2,'fgv',$3,'medio',$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)
-                ON CONFLICT (hash_enunciado) DO NOTHING
-            """, q["disciplina_id"], q.get("topico"), prova["exame"],
-                 q["enunciado"], q["a"], q["b"], q["c"], q["d"],
-                 q["gabarito"], q.get("explicacao", ""), q.get("fundamento"),
-                 q["numero"], h)
-            total_questoes += 1
-        rows = await pool.fetch("""
-            SELECT disciplina_id, topico, COUNT(*) AS cnt, MAX(exame) AS ultimo
-            FROM oab_questoes WHERE topico IS NOT NULL AND fonte = 'fgv' AND ativo
-            GROUP BY disciplina_id, topico
-        """)
-        for r in rows:
-            await pool.execute("""
-                INSERT INTO oab_topicos_frequencia (disciplina_id, topico, total_aparicoes, ultimo_exame)
-                VALUES ($1, $2, $3, $4)
-                ON CONFLICT (disciplina_id, topico) DO UPDATE SET
-                    total_aparicoes = EXCLUDED.total_aparicoes, ultimo_exame = EXCLUDED.ultimo_exame
-            """, r["disciplina_id"], r["topico"], r["cnt"], r["ultimo"])
-        total_provas += 1
-    return {"ok": True, "provas": total_provas, "questoes_inseridas": total_questoes}
+    hashes = [hashlib.md5(q["enunciado"].strip()[:200].encode()).hexdigest()
+              for p in PROVAS for q in p["questoes"]]
+    exames = [p["exame"] for p in PROVAS]
+    async with pool.acquire() as con, con.transaction():
+        r = await con.execute("""
+            UPDATE oab_questoes SET fonte = 'inedita', exame = NULL, numero_questao = NULL
+            WHERE hash_enunciado = ANY($1::text[]) AND fonte = 'fgv'
+        """, hashes)
+        apagadas = await con.execute("""
+            DELETE FROM provas_antigas p
+            WHERE p.exame = ANY($1::text[])
+              AND NOT EXISTS (SELECT 1 FROM oab_questoes q WHERE q.exame = p.exame AND q.fonte = 'fgv')
+        """, exames)
+    await _recalcular_frequencia(pool)
+    return {"ok": True, "questoes_reclassificadas": int(r.split()[-1]),
+            "exames_removidos_do_catalogo": int(apagadas.split()[-1])}
 
 
-async def _gerar_macete_ia(q) -> tuple[str, dict]:
-    """Chama Gemini para gerar macete e dicas de eliminação de uma questão."""
+async def _gerar_macete_ia(q) -> tuple[str, dict, Optional[str]]:
+    """Chama Gemini para gerar macete, dicas de eliminação e, se pendente, o comentário."""
     alts = {
         "A": q["alternativa_a"], "B": q["alternativa_b"],
         "C": q["alternativa_c"], "D": q["alternativa_d"],
     }
     gabarito = q["gabarito"]
     erradas = {k: v for k, v in alts.items() if k != gabarito}
+    pede_explicacao = (q["explicacao"] or "").startswith("Gabarito oficial FGV")
+    campo_explicacao = (
+        '\n  "explicacao": "Comentário de 3 a 6 linhas explicando por que a alternativa correta está certa, '
+        'citando o artigo de lei, súmula ou tese aplicável.",' if pede_explicacao else ""
+    )
 
     prompt = f"""Questão OAB (1ª Fase):
 {q["enunciado"]}
@@ -371,12 +464,12 @@ B) {alts["B"]}
 C) {alts["C"]}
 D) {alts["D"]}
 
-Gabarito: {gabarito}) {alts[gabarito]}
+Gabarito oficial: {gabarito}) {alts[gabarito]}
 
-Explicação: {q["explicacao"] or ""}
+Explicação: {"" if pede_explicacao else (q["explicacao"] or "")}
 
 Retorne JSON com exatamente este formato:
-{{
+{{{campo_explicacao}
   "macete": "Dica mnemônica de 1-2 linhas para lembrar a resposta certa e nunca mais errar esta questão. Use palavras-chave, associações ou regras práticas.",
   "dicas_eliminacao": {{
     {"".join(f'"{k}": "Explique em 1 linha por que a alternativa {k}) é errada e como eliminá-la rapidamente",' for k in erradas.keys())[:-1]}
@@ -390,11 +483,12 @@ Retorne JSON com exatamente este formato:
     )
 
     try:
-        raw = await _gemini_generate(prompt, system, max_tokens=600, json_mode=True)
+        raw = await _gemini_generate(prompt, system, max_tokens=1200 if pede_explicacao else 600, json_mode=True)
         data = json.loads(raw)
         macete = data.get("macete", "")
         dicas = data.get("dicas_eliminacao", {})
-        return macete, dicas
+        explicacao = (data.get("explicacao") or "").strip() if pede_explicacao else ""
+        return macete, dicas, (explicacao or None)
     except Exception as exc:
         logger.warning("Gemini falhou ao gerar macete: %s", exc)
-        return "", {}
+        return "", {}, None

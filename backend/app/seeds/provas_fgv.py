@@ -1,8 +1,9 @@
 """
-Seed de questões das provas antigas da OAB (1ª Fase) aplicadas pela FGV.
-Fonte: gabaritos e provas oficiais publicados em fgv.br/oab
-
-Execute: python -m app.seeds.provas_fgv
+Questões inéditas no estilo da 1ª fase FGV, escritas para treino.
+NÃO são transcrições dos cadernos oficiais: os rótulos de exame abaixo eram só a
+inspiração temática. O endpoint POST /api/oab/provas-antigas/reclassificar-seed usa
+esta lista para marcá-las como 'inedita', sem exame. As provas oficiais entram por
+POST /api/oab/provas-antigas/importar-oficial, a partir dos PDFs publicados pela FGV.
 
 Disciplinas (IDs conforme oab_disciplinas):
  1 - Direito Constitucional        11 - Direito Empresarial
@@ -16,16 +17,8 @@ Disciplinas (IDs conforme oab_disciplinas):
  9 - Direito da Criança e Adolesc  19 - Direitos Humanos
 10 - Direito Eleitoral             20 - Estatuto OAB
 """
-import asyncio
-import hashlib
-import json
-import os
-import sys
-
-sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(__file__))))
-
 # ═══════════════════════════════════════════════════════════════════════════════
-# BANCO DE QUESTÕES — PROVAS FGV (seleção representativa por tópico)
+# QUESTÕES INÉDITAS NO ESTILO FGV (não oficiais)
 # Cada questão inclui: disciplina, tópico, enunciado, alternativas, gabarito, explicação
 # ═══════════════════════════════════════════════════════════════════════════════
 
@@ -902,65 +895,3 @@ PROVAS = [
     },
 ]
 
-
-async def seed():
-    from app.services.db import get_pool
-    pool = await get_pool()
-    if not pool:
-        print("ERRO: Banco de dados não disponível.")
-        return
-
-    total_provas = 0
-    total_questoes = 0
-
-    for prova in PROVAS:
-        # Registra a prova
-        await pool.execute("""
-            INSERT INTO provas_antigas (exame, numero, ano, semestre, aplicada_em,
-                                        total_questoes, taxa_aprovacao, importada)
-            VALUES ($1, $2, $3, $4, $5::date, $6, $7, true)
-            ON CONFLICT (exame) DO UPDATE SET
-                importada = true, taxa_aprovacao = EXCLUDED.taxa_aprovacao
-        """, prova["exame"], prova["numero"], prova["ano"], prova["semestre"],
-             prova.get("aplicada_em"), len(prova["questoes"]), prova.get("taxa_aprovacao"))
-
-        for q in prova["questoes"]:
-            h = hashlib.md5(q["enunciado"].strip()[:200].encode()).hexdigest()
-            await pool.execute("""
-                INSERT INTO oab_questoes
-                    (disciplina_id, topico, fonte, exame, dificuldade,
-                     enunciado, alternativa_a, alternativa_b, alternativa_c, alternativa_d,
-                     gabarito, explicacao, fundamento, numero_questao, hash_enunciado)
-                VALUES ($1,$2,'fgv',$3,'medio',$4,$5,$6,$7,$8,$9,$10,$11,$12,$13)
-                ON CONFLICT (hash_enunciado) DO NOTHING
-            """, q["disciplina_id"], q.get("topico"), prova["exame"],
-                 q["enunciado"], q["a"], q["b"], q["c"], q["d"],
-                 q["gabarito"], q.get("explicacao", ""), q.get("fundamento"),
-                 q["numero"], h)
-            total_questoes += 1
-
-        # Atualiza frequência de tópicos
-        rows = await pool.fetch("""
-            SELECT disciplina_id, topico, COUNT(*) AS cnt, MAX(exame) AS ultimo
-            FROM oab_questoes
-            WHERE topico IS NOT NULL AND fonte = 'fgv' AND ativo
-            GROUP BY disciplina_id, topico
-        """)
-        for r in rows:
-            await pool.execute("""
-                INSERT INTO oab_topicos_frequencia (disciplina_id, topico, total_aparicoes, ultimo_exame)
-                VALUES ($1, $2, $3, $4)
-                ON CONFLICT (disciplina_id, topico) DO UPDATE SET
-                    total_aparicoes = EXCLUDED.total_aparicoes,
-                    ultimo_exame = EXCLUDED.ultimo_exame
-            """, r["disciplina_id"], r["topico"], r["cnt"], r["ultimo"])
-
-        total_provas += 1
-        print(f"✅ {prova['exame']} — {len(prova['questoes'])} questões importadas")
-
-    print(f"\n✅ Seed concluído: {total_provas} provas, {total_questoes} questões no banco.")
-    await pool.close()
-
-
-if __name__ == "__main__":
-    asyncio.run(seed())

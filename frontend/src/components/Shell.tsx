@@ -10,6 +10,7 @@ const NAV_BASE = [
   { href: '/dicas', label: 'Dicas para passar', icon: 'target' },
   { href: '/primeira-fase', label: '1ª fase — Matérias', icon: 'book' },
   { href: '/simulado', label: 'Simulados', icon: 'clock' },
+  { href: '/provas-antigas', label: 'Provas anteriores', icon: 'file' },
   { href: '/segunda-fase', label: '2ª fase — Peças', icon: 'file' },
   { href: '/raio-x', label: 'Raio-X de desempenho', icon: 'chart' },
   { href: '/flashcards', label: 'Flashcards', icon: 'card' },
