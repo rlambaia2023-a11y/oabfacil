@@ -333,9 +333,11 @@ async def importar_prova_oficial(req: ProvaOficialReq, bg: BackgroundTasks, usua
                 taxa_aprovacao = NULL, observacoes = EXCLUDED.observacoes, importada = true
         """, req.exame, req.numero, req.aplicada_em.year, 1 if req.aplicada_em.month <= 6 else 2,
              req.aplicada_em, len(req.questoes), obs)
+        hashes_oficiais = []
         for q in req.questoes:
             disc, topico = classes[q.numero]
             h = hashlib.md5(q.enunciado.strip()[:200].encode()).hexdigest()
+            hashes_oficiais.append(h)
             await con.execute("""
                 INSERT INTO oab_questoes
                     (disciplina_id, topico, fonte, exame, dificuldade,
@@ -350,8 +352,14 @@ async def importar_prova_oficial(req: ProvaOficialReq, bg: BackgroundTasks, usua
                     alternativa_c = EXCLUDED.alternativa_c, alternativa_d = EXCLUDED.alternativa_d
             """, disc, topico, req.exame, q.enunciado.strip(), q.a, q.b, q.c, q.d,
                  q.gabarito, EXPLICACAO_PENDENTE.format(g=q.gabarito), q.numero, h)
+        # O exame oficial só contém o que está no caderno: o resto vira questão inédita, sem exame
+        fora = await con.execute("""
+            UPDATE oab_questoes SET fonte = 'inedita', exame = NULL, numero_questao = NULL
+            WHERE exame = $1 AND fonte = 'fgv' AND NOT (hash_enunciado = ANY($2::text[]))
+        """, req.exame, hashes_oficiais)
     bg.add_task(_recalcular_frequencia, pool)
-    return {"ok": True, "exame": req.exame, "questoes": len(req.questoes), "anuladas": req.anuladas}
+    return {"ok": True, "exame": req.exame, "questoes": len(req.questoes), "anuladas": req.anuladas,
+            "nao_oficiais_retiradas": int(fora.split()[-1])}
 
 
 @router.post("/importar-oficial/acervo/{numero}")
