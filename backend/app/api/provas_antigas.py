@@ -301,33 +301,44 @@ async def _classificar(pool, questoes: list[QuestaoOficial]) -> dict[int, tuple[
         "Responda SOMENTE com JSON válido."
     )
     saida: dict[int, tuple[int, str]] = {}
-    for i in range(0, len(questoes), 20):
-        lote = questoes[i:i + 20]
-        corpo = "\n\n".join(
-            f"[{q.numero}] {q.enunciado[:700]}\n(A) {q.a[:160]}\n(B) {q.b[:160]}\n(C) {q.c[:160]}\n(D) {q.d[:160]}"
-            for q in lote
-        )
-        prompt = (
-            f"Disciplinas (id: nome):\n{lista}\n\nQuestões:\n{corpo}\n\n"
-            'Devolva {"itens": [{"n": <número da questão>, "d": <id da disciplina>, '
-            '"t": "<tópico curto, 2 a 5 palavras>"}]} com um item por questão. '
-            "Use o id da disciplina mais próxima da lista."
-        )
-        for tentativa in range(3):
-            try:
-                data = json.loads(await _gemini_generate(prompt, system, max_tokens=3000, json_mode=True))
-                for it in data.get("itens", []):
-                    n, d = int(it.get("n", 0)), int(it.get("d", 0))
-                    t = str(it.get("t") or "").strip()[:80]
-                    # sem tópico a questão some das estatísticas: conta como não classificada e tenta de novo
-                    if d in validos and t and any(q.numero == n for q in lote):
-                        saida[n] = (d, t)
-                if all(q.numero in saida for q in lote):
-                    break
-            except Exception as exc:
-                logger.warning("Classificação falhou (tentativa %s): %s", tentativa + 1, exc)
-            await asyncio.sleep(2)
+    # lotes de 20; o que a IA deixar sem classificar volta em lotes de 5
+    lotes = [questoes[i:i + 20] for i in range(0, len(questoes), 20)]
+    for _rodada in range(2):
+        for lote in lotes:
+            await _classificar_lote(lote, lista, system, validos, saida)
+        faltam = [q for q in questoes if q.numero not in saida]
+        lotes = [faltam[i:i + 5] for i in range(0, len(faltam), 5)]
+        if not faltam:
+            break
     return saida
+
+
+async def _classificar_lote(lote, lista, system, validos, saida) -> None:
+    """Classifica um lote (até 3 tentativas) e grava em saida o que veio válido."""
+    corpo = "\n\n".join(
+        f"[{q.numero}] {q.enunciado[:700]}\n(A) {q.a[:160]}\n(B) {q.b[:160]}\n(C) {q.c[:160]}\n(D) {q.d[:160]}"
+        for q in lote
+    )
+    prompt = (
+        f"Disciplinas (id: nome):\n{lista}\n\nQuestões:\n{corpo}\n\n"
+        'Devolva {"itens": [{"n": <número da questão>, "d": <id da disciplina>, '
+        '"t": "<tópico curto, 2 a 5 palavras>"}]} com um item por questão. '
+        "Use o id da disciplina mais próxima da lista."
+    )
+    for tentativa in range(3):
+        try:
+            data = json.loads(await _gemini_generate(prompt, system, max_tokens=3000, json_mode=True))
+            for it in data.get("itens", []):
+                n, d = int(it.get("n", 0)), int(it.get("d", 0))
+                t = str(it.get("t") or "").strip()[:80]
+                # sem tópico a questão some das estatísticas: conta como não classificada e tenta de novo
+                if d in validos and t and any(q.numero == n for q in lote):
+                    saida[n] = (d, t)
+            if all(q.numero in saida for q in lote):
+                break
+        except Exception as exc:
+            logger.warning("Classificação falhou (tentativa %s): %s", tentativa + 1, exc)
+        await asyncio.sleep(2)
 
 
 @router.post("/importar-oficial")
