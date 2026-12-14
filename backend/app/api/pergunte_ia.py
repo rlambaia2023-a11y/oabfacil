@@ -120,6 +120,27 @@ def _host_eh(host: str, dominio: str) -> bool:
     return host == dominio or host.endswith("." + dominio)
 
 
+_RE_DOMINIO = re.compile(r"^(?:[a-z0-9-]+\.)+[a-z]{2,}$")
+
+
+def _host_fonte(fonte: dict) -> str:
+    """Domínio real da fonte.
+
+    No grounding do Gemini, a URL de cada fonte é um redirecionamento do
+    Google (vertexaisearch.cloud.google.com/grounding-api-redirect/...) e o
+    domínio de verdade vem no título (ex.: "planalto.gov.br"). Classificar
+    pela URL marcaria todas as fontes como do Google; por isso, nesse caso,
+    o host sai do título quando ele tem cara de domínio.
+    """
+    host_url = _host(fonte.get("url", ""))
+    if host_url and host_url != "vertexaisearch.cloud.google.com":
+        return host_url
+    host_titulo = _host(fonte.get("titulo", ""))
+    if _RE_DOMINIO.match(host_titulo):
+        return host_titulo
+    return host_url
+
+
 def _faixa_fonte(host: str) -> int | None:
     """0 = oficial, 1 = reputada jurídica, 2 = demais, None = fraca (descartar)."""
     if any(_host_eh(host, dominio) for dominio in _DOMINIOS_FRACOS):
@@ -141,7 +162,7 @@ def _priorizar_fontes(fontes: list[dict]) -> list[dict]:
     """Ordena oficiais, reputadas e demais; descarta fontes fracas e marca as oficiais."""
     classificadas = []
     for ordem, fonte in enumerate(fontes):
-        faixa = _faixa_fonte(_host(fonte.get("url", "")))
+        faixa = _faixa_fonte(_host_fonte(fonte))
         if faixa is None:
             continue
         classificadas.append((faixa, ordem, {**fonte, "oficial": faixa == 0}))

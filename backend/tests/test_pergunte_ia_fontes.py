@@ -161,6 +161,32 @@ class TestPriorizacaoDeFontes(unittest.TestCase):
             [True, True, True, False, False, False],
         )
 
+    def test_fontes_do_grounding_usam_o_dominio_do_titulo(self):
+        # Formato real do grounding do Gemini: URL de redirecionamento do
+        # Google e domínio verdadeiro no título. Reproduz o teste ao vivo de
+        # 14/12/2026, em que o Brainly apareceu e o Planalto ficou em 4º.
+        def grounding(titulo, token):
+            return {
+                "titulo": titulo,
+                "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/" + token,
+            }
+
+        fontes = [
+            grounding("juridico.ai", "aaa"),
+            grounding("brainly.com.br", "bbb"),
+            grounding("mmcz.adv.br", "ccc"),
+            grounding("planalto.gov.br", "ddd"),
+            grounding("legalcloud.com.br", "eee"),
+        ]
+
+        resultado = mod._priorizar_fontes(fontes)
+
+        self.assertEqual(
+            [f["titulo"] for f in resultado],
+            ["planalto.gov.br", "juridico.ai", "mmcz.adv.br", "legalcloud.com.br"],
+        )
+        self.assertEqual([f["oficial"] for f in resultado], [True, False, False, False])
+
     def test_so_fontes_fracas_resulta_lista_vazia(self):
         fontes = [
             self._fonte("https://brainly.com/question/123"),
