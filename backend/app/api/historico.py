@@ -237,7 +237,6 @@ class SessaoEstudoReq(BaseModel):
 async def registrar_sessao(req: SessaoEstudoReq, usuario=Depends(get_usuario_atual)):
     """Registra minutos de estudo livre para o tracking de horas."""
     pool = await _pool_ou_503()
-    from app.services.atividade import registrar_atividade
     await registrar_atividade(
         pool, usuario["id"], "sessao_estudo",
         titulo=req.descricao or f"Sessão de {req.minutos} min",
