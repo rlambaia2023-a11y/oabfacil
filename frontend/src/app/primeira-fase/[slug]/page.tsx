@@ -73,7 +73,7 @@ export default function Materia() {
   if (!d) return <div className="loading">{erro || "Carregando matéria…"}</div>;
 
   const tab = (id: Aba, rotulo: string) => (
-    <button type="button" onClick={() => setAba(id)} className={aba === id ? "on" : ""}
+    <button type="button" onClick={() => { setAba(id); setErro(""); }} className={aba === id ? "on" : ""}
       style={{ background: "none", border: 0, borderBottom: `2px solid ${aba === id ? "var(--brand)" : "transparent"}`,
                padding: "8px 4px", marginRight: 16, fontWeight: 700, cursor: "pointer", color: aba === id ? "var(--brand)" : "var(--ink-2)", font: "inherit" }}>
       {rotulo}
@@ -99,7 +99,12 @@ export default function Materia() {
         {tab("simulado", "🏁 Simulado da matéria")}
       </div>
 
-      {erro && <div className="card" style={{ color: "var(--bad)", marginBottom: 12 }}>{erro}</div>}
+      {erro && (
+        <div className="card" role="alert" style={{ color: "var(--bad)", marginBottom: 12, display: "flex", gap: 12, alignItems: "center" }}>
+          <span style={{ flex: 1 }}>{erro}</span>
+          <button type="button" className="btn ghost sm" onClick={() => setErro("")} aria-label="Fechar aviso">✕</button>
+        </div>
+      )}
 
       {aba === "topicos" && (
         <div className="list">
@@ -115,7 +120,7 @@ export default function Materia() {
               <button className="btn sm" onClick={() => abrirResumo(t.nome)} disabled={carregandoResumo !== null}>
                 {carregandoResumo === t.nome ? "Abrindo…" : "Resumo"}
               </button>
-              <button className="btn primary sm" onClick={() => { setTopicoTreino(t.nome); setAba("treino"); }}>Treinar</button>
+              <button className="btn primary sm" onClick={() => { setTopicoTreino(t.nome); setAba("treino"); setErro(""); }}>Treinar</button>
             </div>
           ))}
         </div>

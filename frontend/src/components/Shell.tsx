@@ -47,6 +47,20 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   // Fecha menu ao navegar (back/forward inclusive)
   useEffect(() => { setMenuOpen(false); }, [pathname]);
 
+  // Fecha com Esc e ao voltar para largura de desktop, para o menu nunca ficar
+  // aberto cobrindo a página depois de uma navegação ou rotação do aparelho.
+  useEffect(() => {
+    if (!menuOpen) return;
+    const aoTeclar = (e: KeyboardEvent) => { if (e.key === 'Escape') setMenuOpen(false); };
+    const aoRedimensionar = () => { if (window.innerWidth > 900) setMenuOpen(false); };
+    window.addEventListener('keydown', aoTeclar);
+    window.addEventListener('resize', aoRedimensionar);
+    return () => {
+      window.removeEventListener('keydown', aoTeclar);
+      window.removeEventListener('resize', aoRedimensionar);
+    };
+  }, [menuOpen]);
+
   useEffect(() => {
     // Quem entrou antes desta versão tem o login só no aparelho: cria o cookie de sessão que os módulos usam
     try {
@@ -95,10 +109,10 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   return (
     <div className={menuOpen ? 'menu-open' : ''}>
       <header className="topbar">
-        <button className="iconbtn only-m" onClick={() => setMenuOpen(v => !v)} aria-label="Menu">
+        <button className="iconbtn only-m" onClick={() => setMenuOpen(v => !v)} aria-label="Menu" aria-expanded={menuOpen} aria-controls="menu-lateral">
           <Icon name="menu" />
         </button>
-        <Link href="/" className="logo">
+        <Link href="/" className="logo" onClick={() => setMenuOpen(false)}>
           <span className="mark">⚖</span>
           OAB Fácil
         </Link>
@@ -125,7 +139,7 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       </header>
 
       <div className="shell">
-        <nav className="side">
+        <nav className="side" id="menu-lateral">
           {/* Usuário logado */}
           {user && (
             <div style={{
