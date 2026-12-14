@@ -232,14 +232,35 @@ async def responder(req: PerguntaReq) -> dict:
                 if fontes2:
                     texto, fontes = texto2, fontes2
             except Exception as exc:
-                logger.warning("Pergunte à IA — segunda tentativa com busca falhou: %s", exc)
+                logger.warning(
+                    "Pergunte à IA — segunda tentativa com busca falhou: %s: %s",
+                    type(exc).__name__, exc,
+                )
         if fontes:
             return {"resposta": texto, "fontes": fontes, "origem": "gemini+busca", "conferida_na_web": True}
         # Sem fontes não é resposta conferida, mesmo com a busca disponível na chamada.
         logger.warning("Pergunte à IA — resposta sem fontes; marcando como sem conferência na web")
         return {"resposta": texto, "fontes": [], "origem": "gemini", "conferida_na_web": False}
     except Exception as exc:
-        logger.warning("Pergunte à IA — Gemini com busca falhou: %s", exc)
+        # O tipo da exceção vai no log porque algumas vêm sem mensagem
+        # (ex.: timeout), e "falhou: " sozinho não diz nada. Falha passageira
+        # da chamada com busca merece uma segunda tentativa exigindo a
+        # pesquisa; erro de cota, não: repetir só gasta chamada.
+        logger.warning(
+            "Pergunte à IA — Gemini com busca falhou: %s: %s", type(exc).__name__, exc
+        )
+        if "429" not in str(exc) and "RESOURCE_EXHAUSTED" not in str(exc):
+            try:
+                texto, fontes, _buscas = await _gemini_com_busca(prompt, exigir_busca=True)
+                if fontes:
+                    return {"resposta": texto, "fontes": fontes, "origem": "gemini+busca", "conferida_na_web": True}
+                logger.warning("Pergunte à IA — segunda tentativa sem fontes; marcando como sem conferência na web")
+                return {"resposta": texto, "fontes": [], "origem": "gemini", "conferida_na_web": False}
+            except Exception as exc2:
+                logger.warning(
+                    "Pergunte à IA — segunda tentativa com busca falhou: %s: %s",
+                    type(exc2).__name__, exc2,
+                )
 
     texto, origem = await gerar_resposta(prompt, SYSTEM_PERGUNTE_IA, max_tokens=4096)
     if origem == "unavailable":

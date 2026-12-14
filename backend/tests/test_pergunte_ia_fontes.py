@@ -121,9 +121,27 @@ class TestFontesDoTiraDuvidas(unittest.TestCase):
         self.assertEqual(chamadas, [False, True])
 
     def test_busca_quebrada_cai_no_fallback_sem_conferencia(self):
-        r, _chamadas = self._responder_com([RuntimeError("modelo indisponível")])
+        r, chamadas = self._responder_com(
+            [RuntimeError("modelo indisponível"), RuntimeError("modelo indisponível")]
+        )
         self.assertFalse(r["conferida_na_web"])
         self.assertEqual(r["resposta"], "texto do fallback sem busca")
+        self.assertEqual(chamadas, [False, True])
+
+    def test_falha_passageira_da_busca_tenta_de_novo(self):
+        # Reproduz o teste ao vivo de 14/12/2026 às 18:11: a chamada com
+        # busca falhou uma vez e a resposta caiu no fallback sem fontes.
+        r, chamadas = self._responder_com(
+            [RuntimeError(""), ("resposta", [FONTE], 1)]
+        )
+        self.assertTrue(r["conferida_na_web"])
+        self.assertEqual(r["fontes"], [FONTE])
+        self.assertEqual(chamadas, [False, True])
+
+    def test_erro_de_cota_nao_repete_a_busca(self):
+        r, chamadas = self._responder_com([RuntimeError("429 RESOURCE_EXHAUSTED")])
+        self.assertFalse(r["conferida_na_web"])
+        self.assertEqual(chamadas, [False])
 
 
 class TestPriorizacaoDeFontes(unittest.TestCase):
