@@ -79,6 +79,10 @@ export default function Shell({ children }: { children: React.ReactNode }) {
       if ('serviceWorker' in navigator && navigator.serviceWorker.controller) {
         navigator.serviceWorker.controller.postMessage({ type: 'SYNC_NOW' });
       }
+      // Verifica se há nova versão do app e aplica automaticamente
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.ready.then((reg) => reg.update()).catch(() => {});
+      }
     };
 
     // Ouve mensagem do SW avisando que sincronizou
