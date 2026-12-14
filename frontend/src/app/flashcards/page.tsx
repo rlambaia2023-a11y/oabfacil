@@ -1,5 +1,5 @@
 "use client";
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, { Suspense, useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { apiGet, apiPost } from "@/lib/tego-api";
 import Link from "next/link";
@@ -11,7 +11,7 @@ interface Flashcard {
   alternativas: Alternativa[]; gabarito: string;
 }
 
-export default function FlashcardsPage() {
+function FlashcardsContent() {
   const params = useSearchParams();
   const disciplinaParam = params.get("disciplina");
   const topicoParam = params.get("topico");
@@ -173,5 +173,13 @@ export default function FlashcardsPage() {
         </div>
       )}
     </div>
+  );
+}
+
+export default function FlashcardsPage() {
+  return (
+    <Suspense fallback={<div style={{ padding: "2rem", color: "var(--muted)" }}>Carregando flashcards…</div>}>
+      <FlashcardsContent />
+    </Suspense>
   );
 }
