@@ -163,7 +163,9 @@ function LoginContent() {
   const [cRole, setCRole] = useState('aluno');
   const [cLoading, setCLoading] = useState(false);
   const [cErro, setCErro] = useState('');
-  const [cSucesso, setCSucesso] = useState('');
+  const [aviso, setAviso] = useState(params.get('cadastro') === 'aguardando'
+    ? 'Cadastro recebido! Seu cadastro está aguardando aprovação do administrador master. Avisaremos por e-mail quando for aprovado; depois disso, entre por aqui.'
+    : '');
   const [showCSenha, setShowCSenha] = useState(false);
 
   // Confirmação de e-mail por código
@@ -190,8 +192,9 @@ function LoginContent() {
       });
       const data = await res.json();
       if (!res.ok) { setConfErro(data.detail || 'Código incorreto.'); return; }
-      setConfEmail(''); setConfCodigo('');
-      setCSucesso(data.aprovado ? 'E-mail confirmado! Você já pode entrar.' : (data.message || 'E-mail confirmado!'));
+      voltarAoLogin(confEmail, data.aprovado
+        ? 'E-mail confirmado! Você já pode entrar.'
+        : 'Cadastro recebido! Seu cadastro está aguardando aprovação do administrador master. Avisaremos por e-mail quando for aprovado; depois disso, entre por aqui.');
     } catch { setConfErro('Erro de conexão. Tente novamente.'); }
     finally { setConfLoading(false); }
   }
@@ -223,6 +226,18 @@ function LoginContent() {
   function switchTab(t: 'entrar' | 'cadastro') {
     setTab(t);
     setErro(''); setCErro('');
+  }
+
+  // Cadastro concluído: volta já para a tela de login, sem tela parada,
+  // aguardando a aprovação do administrador master.
+  function voltarAoLogin(emailCadastro: string, mensagem: string) {
+    setConfEmail(''); setConfCodigo(''); setConfErro('');
+    setEmail(emailCadastro.trim().toLowerCase());
+    setSenha('');
+    setCSenha(''); setCConfirmar('');
+    setErro('');
+    setAviso(mensagem);
+    setTab('entrar');
   }
 
   // ── Login com senha ──────────────────────────────────────────────────────
@@ -282,7 +297,7 @@ function LoginContent() {
   // ── Cadastro ─────────────────────────────────────────────────────────────
   async function handleCadastro(e: React.FormEvent) {
     e.preventDefault();
-    setCErro(''); setCSucesso('');
+    setCErro(''); setAviso('');
     if (cSenha.length < 6) { setCErro('A senha deve ter pelo menos 6 caracteres.'); return; }
     if (cSenha !== cConfirmar) { setCErro('As senhas não coincidem.'); return; }
     setCLoading(true);
@@ -301,7 +316,7 @@ function LoginContent() {
         setEspera(data.enviado ? 60 : 0);
         return;
       }
-      setCSucesso(data.message || 'Cadastro enviado! Aguarde a aprovação.');
+      voltarAoLogin(data.email || cEmail, 'Cadastro recebido! Seu cadastro está aguardando aprovação do administrador master. Avisaremos por e-mail quando for aprovado; depois disso, entre por aqui.');
     } catch { setCErro('Erro de conexão. Tente novamente.'); }
     finally { setCLoading(false); }
   }
@@ -366,30 +381,6 @@ function LoginContent() {
           <button onClick={() => { setConfEmail(''); setConfErro(''); switchTab('entrar'); }}
             style={{ ...btn, background: 'transparent', color: '#0f1d4a' }}>
             Voltar
-          </button>
-        </div>
-      </div>
-    );
-  }
-
-  // ── Sucesso no cadastro ──────────────────────────────────────────────────
-  if (cSucesso) {
-    return (
-      <div style={outer}>
-        <div style={card}>
-          <div style={{ textAlign: 'center', fontSize: '3rem', marginBottom: '.75rem' }}>✅</div>
-          <h2 style={{ textAlign: 'center', color: '#0f1d4a', margin: '0 0 .75rem', fontSize: '1.1rem' }}>
-            Cadastro recebido!
-          </h2>
-          <p style={{ textAlign: 'center', color: '#555', fontSize: '.9rem', lineHeight: 1.6, margin: '0 0 1rem' }}>
-            {cSucesso}
-          </p>
-          <p style={{ textAlign: 'center', fontSize: '.82rem', color: '#999', margin: '0 0 1.5rem' }}>
-            Assim que o administrador aprovar, você recebe um e-mail avisando.
-          </p>
-          <button onClick={() => { setCSucesso(''); switchTab('entrar'); }}
-            style={{ ...btn, background: '#1e3a8a', color: '#fff' }}>
-            Ir para o login
           </button>
         </div>
       </div>
@@ -475,6 +466,7 @@ function LoginContent() {
               </span>
             </div>
 
+            {aviso && <div style={avisoBox}>{aviso}</div>}
             {erro && <div style={erroBox}>{erro}</div>}
 
             <button type="submit" disabled={loading}
@@ -583,6 +575,10 @@ const btn: React.CSSProperties = {
   width: '100%', padding: '.82rem', border: 'none', borderRadius: '.6rem',
   fontSize: '.92rem', fontWeight: 700, cursor: 'pointer', display: 'flex', alignItems: 'center',
   justifyContent: 'center', textAlign: 'center', touchAction: 'manipulation', boxSizing: 'border-box',
+};
+const avisoBox: React.CSSProperties = {
+  background: '#eff6ff', border: '1px solid #93c5fd', borderRadius: '.5rem',
+  padding: '.6rem .9rem', marginBottom: '1rem', fontSize: '.82rem', color: '#1e3a8a', lineHeight: 1.5,
 };
 const erroBox: React.CSSProperties = {
   background: '#fef2f2', border: '1px solid #fca5a5', borderRadius: '.5rem',
