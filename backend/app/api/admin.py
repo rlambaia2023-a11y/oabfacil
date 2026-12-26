@@ -9,6 +9,7 @@ from passlib.context import CryptContext
 from pydantic import BaseModel
 
 from app.api.auth import get_usuario_atual
+from app.services import auditoria as _aud
 from app.services.db import get_pool
 
 router = APIRouter()
@@ -88,6 +89,8 @@ async def aprovar_usuario(user_id: UUID, admin=Depends(require_admin)):
         "UPDATE usuarios SET ativo=true, cadastro_status='aprovado', email_confirmado=true, updated_at=NOW() WHERE id=$1",
         user_id,
     )
+    await _aud.registrar(pool, "cadastro_aprovado", usuario=admin,
+                         detalhe={"cadastro_email": row["email"]})
     _avisar_usuario(row["email"], "Seu cadastro foi aprovado 🎉",
                     f"""<p>Olá, {row['nome'].split(' ')[0]}! Seu acesso ao OAB Fácil foi liberado.</p>
                     <p><a href="{FRONTEND_URL}/login" style="background:#1e3a8a;color:#fff;padding:10px 20px;border-radius:6px;text-decoration:none">Entrar agora</a></p>""")
@@ -108,6 +111,8 @@ async def rejeitar_usuario(user_id: UUID, admin=Depends(require_admin)):
         "UPDATE usuarios SET ativo=false, cadastro_status='rejeitado', updated_at=NOW() WHERE id=$1",
         user_id,
     )
+    await _aud.registrar(pool, "cadastro_recusado", usuario=admin,
+                         detalhe={"cadastro_email": row["email"]})
     _avisar_usuario(row["email"], "Sobre o seu cadastro no OAB Fácil",
                     f"""<p>Olá, {row['nome'].split(' ')[0]}. Seu cadastro não foi aprovado.
                     Se achar que houve engano, responda para mh.cuidarsaude@gmail.com.</p>""")
@@ -172,6 +177,8 @@ async def criar_usuario(req: CriarUsuarioReq, admin=Depends(require_admin)):
                 "INSERT INTO banco_professor (usuario_id) VALUES ($1) ON CONFLICT DO NOTHING", uid
             )
 
+        await _aud.registrar(pool, "cadastro_criado", usuario=admin,
+                             detalhe={"origem": "admin", "cadastro_email": req.email.lower().strip()})
         return {"id": uid, "mensagem": "Usuário criado com sucesso"}
     except Exception as exc:
         if "unique" in str(exc).lower():

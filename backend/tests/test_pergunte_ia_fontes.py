@@ -66,6 +66,15 @@ def _instalar_dubles():
 
     ia.gerar_resposta = gerar_resposta
     sys.modules["app.services.ia"] = ia
+    auditoria = pytypes.ModuleType("app.services.auditoria")
+
+    async def _registrar(*_a, **_k):
+        return True
+
+    auditoria.registrar = _registrar
+    auditoria.normalizar_termo = lambda t: (t or "").strip().lower()
+    sys.modules["app.services.auditoria"] = auditoria
+    sys.modules["app.services"].auditoria = auditoria
 
 
 def _carregar_modulo():

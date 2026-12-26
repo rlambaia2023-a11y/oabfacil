@@ -154,6 +154,15 @@ export default function Shell({ children }: { children: React.ReactNode }) {
   }
 
   function logout() {
+    // Auditoria: registra a saída sem travar (fire-and-forget, antes de limpar o token)
+    try {
+      const tok = localStorage.getItem('mt_token');
+      if (tok) fetch('/api/auditoria/evento', {
+        method: 'POST', keepalive: true,
+        headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${tok}` },
+        body: JSON.stringify({ tipo: 'logout' }),
+      }).catch(() => {});
+    } catch { /* auditoria nunca trava a saída */ }
     localStorage.removeItem('mt_token');
     localStorage.removeItem('mt_user');
     document.cookie = 'mt_auth2=; path=/; max-age=0; SameSite=Strict';

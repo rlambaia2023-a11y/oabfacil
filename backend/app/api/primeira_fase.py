@@ -36,6 +36,7 @@ from fastapi import APIRouter, BackgroundTasks, Depends, HTTPException
 from pydantic import BaseModel, Field
 
 from app.api.auth import get_usuario_atual
+from app.services import auditoria as _aud
 from app.services.db import get_pool
 from app.services.historico import ROLES_DOCENTES, registrar_atividade
 from app.services.oab import (
@@ -219,6 +220,9 @@ async def responder_treino(questao_id: str, req: RespTreino, usuario=Depends(get
     await pool.execute(
         "UPDATE oab_questoes SET total_respostas = total_respostas + 1, total_acertos = total_acertos + $2 WHERE id = $1",
         q["id"], 1 if certa else 0)
+    await _aud.registrar(pool, "questao_respondida", usuario=usuario, detalhe={
+        "questao_id": str(q["id"]), "materia": NOMES.get(q["disciplina_id"]),
+        "topico": q["topico"], "acertou": certa, "origem": "treino"})
     taxa = _taxa(q["total_acertos"] + (1 if certa else 0), q["total_respostas"] + 1)
     return {"correta": certa, "gabarito": q["gabarito"], "explicacao": q["explicacao"],
             "comentarios": comentarios_de(q["comentarios"]),
@@ -309,6 +313,9 @@ async def criar(req: CriarSimulado, usuario=Depends(get_usuario_atual)):
            VALUES ($1,$2,$3,$4,$5,'preparando','{"etapa":"iniciando"}'::jsonb) RETURNING *""",
         usuario["id"], req.modo, disc, total, minutos)
     disparar_preparo(pool, str(row["id"]), usuario["id"])
+    await _aud.registrar(pool, "simulado_iniciado", usuario=usuario, detalhe={
+        "simulado_id": str(row["id"]), "modo": req.modo,
+        "materia": NOMES.get(disc) if disc else None, "total": total})
     return await _estado(pool, row, usuario)
 
 
@@ -442,6 +449,14 @@ async def _finalizar(pool, s):
                 s["usuario_id"], acertos, total)
     rotulo = {"completo": "Simulado completo", "materia": f"Simulado de {NOMES.get(s['disciplina_id'], '')}",
               "personalizado": "Simulado misto"}[s["modo"]]
+    _u = await pool.fetchrow("SELECT email, role FROM usuarios WHERE id = $1", s["usuario_id"])
+    await _aud.registrar(pool, "simulado_concluido",
+                         usuario={"id": s["usuario_id"],
+                                  "email": _u["email"] if _u else None,
+                                  "role": _u["role"] if _u else None},
+                         detalhe={"simulado_id": str(s["id"]), "modo": s["modo"],
+                                  "acertos": acertos, "total": total, "nota": nota,
+                                  "aprovado": aprovado})
     await registrar_atividade(pool, s["usuario_id"], "simulado", area_id=s["disciplina_id"],
                               titulo=f"{rotulo}: {acertos}/{total} ({nota}%)",
                               detalhe={"simulado_id": str(s["id"]), "nota": nota, "acertos": acertos,
@@ -624,6 +639,10 @@ async def listar_questoes(disciplina: Optional[str] = None, busca: Optional[str]
         filtros.append(f"(enunciado ILIKE ${len(args)} OR topico ILIKE ${len(args)})")
     where = ("WHERE " + " AND ".join(filtros)) if filtros else ""
     total = await pool.fetchval(f"SELECT COUNT(*) FROM oab_questoes {where}", *args)
+    if busca and busca.strip():
+        await _aud.registrar(pool, "busca_banco", usuario=usuario, detalhe={
+            "termo": _aud.normalizar_termo(busca), "resultados": int(total or 0),
+            "materia": NOMES.get(_disc(disciplina)) if disciplina else None})
     pagina = max(1, pagina)
     args += [30, (pagina - 1) * 30]
     rows = await pool.fetch(

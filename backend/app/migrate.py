@@ -11,6 +11,7 @@ MODELS_DIR = Path(__file__).parent / "models"
 SQL_FILES = [
     "schema_base.sql",   # usuários, turmas, mentoria, histórico, sistema
     "schema_oab.sql",    # 1ª e 2ª fase do Exame de Ordem
+    "schema_auditoria.sql",  # auditoria de acesso e uso (aditivo)
 ]
 
 # (todos os arquivos são idempotentes — rodam a cada inicialização)

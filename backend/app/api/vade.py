@@ -15,6 +15,7 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 from pydantic import BaseModel, Field
 
 from app.api.auth import get_usuario_atual
+from app.services import auditoria as _aud
 from app.services.db import get_pool
 from app.services.oab import DATA_DIR
 
@@ -174,6 +175,9 @@ async def questoes_relacionadas(area: str, tema: str = Query("", max_length=200)
         disc_id,
         f"%{busca}%" if busca else "%%",
     )
+    if busca:
+        await _aud.registrar(pool, "busca_vade", usuario=usuario, detalhe={
+            "termo": _aud.normalizar_termo(busca), "resultados": len(rows), "area": area})
     questoes = []
     for q in rows:
         alts = [

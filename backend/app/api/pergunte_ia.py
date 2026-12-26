@@ -18,6 +18,7 @@ from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field
 
 from app.api.auth import get_usuario_atual
+from app.services import auditoria as _aud
 from app.services.db import get_pool
 from app.services.historico import ROLES_DOCENTES
 from app.services.ia import gerar_resposta
@@ -275,6 +276,11 @@ async def perguntar(req: PerguntaReq, usuario=Depends(require_docente)):
     r = await responder(req)
 
     pool = await get_pool()
+    if pool:
+        # Só o tema resumido da pergunta (primeiras palavras), nunca a conversa.
+        await _aud.registrar(pool, "pergunta_ia", usuario=usuario, detalhe={
+            "termo": _aud.normalizar_termo(" ".join(req.pergunta.split()[:8])),
+            "resultados": len(r.get("fontes") or []), "origem": r.get("origem")})
     if pool:
         try:
             row = await pool.fetchrow(

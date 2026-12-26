@@ -14,6 +14,7 @@ from jwt import PyJWTError as JWTError
 from passlib.context import CryptContext
 from pydantic import BaseModel
 
+from app.services import auditoria as _aud
 from app.services.db import get_pool
 
 # WebAuthn
@@ -158,15 +159,21 @@ async def login(req: LoginReq, request: Request):
     )
     if not row or not pwd_ctx.verify(req.senha, row["senha_hash"]):
         _registrar_falha(ch_email)
+        await _aud.registrar(pool, "login_falha", email=req.email.lower().strip(),
+                             detalhe={"motivo": "credencial_incorreta", "via": "senha"}, request=request)
         raise HTTPException(status_code=401, detail="Email ou senha incorretos")
     _FALHAS.pop(ch_email, None)
     if not row["email_confirmado"]:
+        await _aud.registrar(pool, "login_falha", usuario=dict(row),
+                             detalhe={"motivo": "email_nao_confirmado", "via": "senha"}, request=request)
         raise HTTPException(
             status_code=403,
             detail="Confirme seu e-mail: digite o código de 6 números que enviamos para a sua caixa de entrada.",
         )
     if not row["ativo"]:
         status = row.get("cadastro_status", "pendente")
+        await _aud.registrar(pool, "login_falha", usuario=dict(row),
+                             detalhe={"motivo": f"cadastro_{status}", "via": "senha"}, request=request)
         if status == "pendente":
             raise HTTPException(
                 status_code=403,
@@ -174,7 +181,10 @@ async def login(req: LoginReq, request: Request):
             )
         raise HTTPException(status_code=403, detail="Acesso negado. Entre em contato com o administrador.")
 
-    return _build_response(dict(row))
+    resp = _build_response(dict(row))
+    await _aud.registrar(pool, "login_sucesso", usuario=dict(row),
+                         detalhe={"via": "senha"}, request=request, token=resp["access_token"])
+    return resp
 
 
 # ---------------------------------------------------------------------------
@@ -262,6 +272,8 @@ async def register(req: RegisterReq):
            VALUES ($1, $2, $3, $4, false, 'pendente', false) RETURNING id""",
         req.nome.strip(), email_norm, h, req.role,
     )
+    await _aud.registrar(pool, "cadastro_criado", email=email_norm, papel=req.role,
+                         detalhe={"origem": "publico", "cadastro_email": email_norm})
     enviado, detalhe = await _enviar_codigo(pool, row["id"], req.nome, email_norm)
     if not enviado:
         logger.error("Código de confirmação não enviado para %s: %s", email_norm, detalhe)
@@ -356,12 +368,18 @@ async def login_form(form: OAuth2PasswordRequestForm = Depends()):
     )
     if not row or not pwd_ctx.verify(form.password, row["senha_hash"]):
         _registrar_falha(ch_email)
+        await _aud.registrar(pool, "login_falha", email=form.username.lower().strip(),
+                             detalhe={"motivo": "credencial_incorreta", "via": "formulario"})
         raise HTTPException(status_code=401, detail="Credenciais incorretas")
     if not row["ativo"] or not row["email_confirmado"]:
+        await _aud.registrar(pool, "login_falha", usuario=dict(row),
+                             detalhe={"motivo": "sem_acesso", "via": "formulario"})
         raise HTTPException(status_code=401, detail="Credenciais incorretas")
     _FALHAS.pop(ch_email, None)
 
     data = _build_response(dict(row))
+    await _aud.registrar(pool, "login_sucesso", usuario=dict(row),
+                         detalhe={"via": "formulario"}, token=data["access_token"])
     return {"access_token": data["access_token"], "token_type": "bearer"}
 
 
@@ -547,6 +565,9 @@ async def webauthn_login(body: dict):
         "role": row["role"],
         "nome": row["nome"],
     })
+    await _aud.registrar(pool, "login_sucesso",
+                         usuario={"id": row["usuario_id"], "email": row["email"], "role": row["role"]},
+                         detalhe={"via": "biometria"}, token=token)
     return {
         "access_token": token,
         "token_type": "bearer",

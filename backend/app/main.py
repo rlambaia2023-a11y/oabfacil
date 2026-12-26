@@ -6,7 +6,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from app.api import auth, admin, video, mentoria, historico, cronograma, turmas, pergunte_ia, primeira_fase, segunda_fase, plano, vade, provas_antigas
+from app.api import auth, admin, auditoria, video, mentoria, historico, cronograma, turmas, pergunte_ia, primeira_fase, segunda_fase, plano, vade, provas_antigas
 from app.migrate import run_migrations
 
 import sys
@@ -78,6 +78,12 @@ async def _trocar_para_banco_novo():
 async def lifespan(app: FastAPI):
     await _trocar_para_banco_novo()
     await run_migrations()
+    try:
+        from app.services import auditoria as _auditoria
+        from app.services.db import get_pool as _gp_aud
+        await _auditoria.garantir_tabela(await _gp_aud())
+    except Exception as exc:
+        logger.warning("Auditoria: garantia da tabela na subida falhou: %s", exc)
     await _seed_admin()
     from app.services.db import get_pool as _gp
     pool = await _gp()
@@ -123,6 +129,7 @@ app.add_middleware(
 
 app.include_router(auth.router,       prefix="/api/auth",        tags=["autenticação"])
 app.include_router(admin.router,      prefix="/api/admin",       tags=["admin"])
+app.include_router(auditoria.router,  prefix="/api/auditoria",   tags=["auditoria"])
 app.include_router(video.router,      prefix="/api/video",       tags=["mentoria vídeo"])
 app.include_router(mentoria.router,   prefix="/api/mentoria",    tags=["mentoria"])
 app.include_router(historico.router,  prefix="/api/historico",   tags=["histórico"])

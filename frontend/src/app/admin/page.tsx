@@ -3,6 +3,7 @@ import React, { useCallback, useEffect, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import BackupPainel from '@/components/BackupPainel';
 import BotaoBackupCompleto from '@/components/BotaoBackupCompleto';
+import AuditoriaUsoAdmin from '@/components/AuditoriaUsoAdmin';
 
 interface Usuario {
   id: string;
@@ -42,7 +43,7 @@ export default function AdminPage() {
   const [usuarios, setUsuarios] = useState<Usuario[]>([]);
   const [loading, setLoading] = useState(true);
   const [erro, setErro] = useState('');
-  const [tab, setTab] = useState<'lista' | 'novo'>('lista');
+  const [tab, setTab] = useState<'lista' | 'novo' | 'auditoria'>('lista');
   const [form, setForm] = useState({ nome: '', email: '', senha: '', role: 'aluno', bio: '' });
   const [salvando, setSalvando] = useState(false);
   const [msg, setMsg] = useState('');
@@ -221,6 +222,16 @@ export default function AdminPage() {
           >
             + Novo usuário
           </button>
+          <button
+            onClick={() => { setTab('auditoria'); setMsg(''); }}
+            style={{
+              padding: '.5rem 1rem', borderRadius: '.5rem', fontWeight: 600, fontSize: '.85rem', cursor: 'pointer',
+              background: tab === 'auditoria' ? '#1e3a8a' : '#f3f4f6',
+              color: tab === 'auditoria' ? '#fff' : '#444', border: 'none',
+            }}
+          >
+            📊 Auditoria e Uso
+          </button>
         </div>
       </div>
 
@@ -236,6 +247,8 @@ export default function AdminPage() {
       )}
 
       {tab === 'lista' && <BackupPainel />}
+
+      {tab === 'auditoria' && <AuditoriaUsoAdmin />}
 
       {/* Novo usuário */}
       {tab === 'novo' && (
